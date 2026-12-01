@@ -1,0 +1,6 @@
+﻿product_id,reason,classification,required
+WASHTREET_W_B_physical,control identity/water plane unresolved; MC sensitivity cannot certify unknown inputs,PHYSICAL_IDENTIFIABILITY,"independently checked identities,local distances andwater plane"
+Tiber_physical_velocity,actual acquisition interval and scale/radar-support conflict not resolved,TIME_GEOMETRY_REFERENCE,"raw timestamp/geometry/footprint evidence, not sensor-fitted correction"
+All_V2_V3_claims,insufficient complete material-motion/geometry or instrument-supported evidence for such claims,CLAIM_SCOPE,only needed if claiming these higher grades
+All_full_window_population_means_when_missing,selection bias remains not identifiable,STATISTICAL_IDENTIFIABILITY,"missingness/model evidence, not a largerN alone"
+Leitao_USGS_paired_accuracy,no new scale/clock/support evidence,REFERENCE_INFORMATION,targeted source metadata; no repeated tuning

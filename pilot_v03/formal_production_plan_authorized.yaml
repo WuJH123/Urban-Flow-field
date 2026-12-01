@@ -1,0 +1,320 @@
+status: AUTHORIZED_LIMITED
+reason: Physical provenance/time/units and reuse evidence evaluated by product scope;
+  numerical targets are diagnostics, not global vetoes; no full production performed
+source_order:
+- WASHTREET Test1 W-A conditional V1; Test4 pattern/Q
+- Liege BU/P1/A1 conditional V1
+- Perks Bradano/Noce conditional V1; Tiber frame-indexed Q
+- Bodart fixed orthographic conditional reference; perspective V0
+batches:
+- product_id: liege_BU_P1_A1
+  classification: V1
+  path: revised/velocity_fields/liege_BU_P1_A1/fudaa_source_ncc
+  authorized: true
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: washtreet_test1_downstream
+  classification: V1
+  path: revised/velocity_fields/washtreet_test1_downstream/deformation_piv
+  authorized: true
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: washtreet_test1_regression
+  classification: V1
+  path: revised/velocity_fields/washtreet_test1_regression/deformation_piv
+  authorized: true
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: washtreet_test1_upstream
+  classification: V1
+  path: revised/velocity_fields/washtreet_test1_upstream/deformation_piv
+  authorized: true
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: washtreet_test4_downstream
+  classification: Q
+  path: revised/velocity_fields/washtreet_test4_downstream/deformation_piv
+  authorized: true
+  allowed_use: image-pattern observability and failure analysis
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: washtreet_test4_regression
+  classification: Q
+  path: revised/velocity_fields/washtreet_test4_regression/deformation_piv
+  authorized: true
+  allowed_use: image-pattern observability and failure analysis
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: washtreet_test4_upstream
+  classification: Q
+  path: revised/velocity_fields/washtreet_test4_upstream/deformation_piv
+  authorized: true
+  allowed_use: image-pattern observability and failure analysis
+  excluded: V2/V3 truth,dense instantaneous supervision,full-window population mean
+    when missing,wet-road topology
+- product_id: bodart_01_particles
+  classification: V1
+  path: references/bodart_fair_01_particles_ncc.npz
+  authorized: true
+  allowed_use: controlled image-velocity benchmark and reference-qualified reconstruction
+  excluded: independent hydrodynamic scenarios,real-water uncertainty calibration
+- product_id: bodart_01_mesh
+  classification: V1
+  path: references/bodart_fair_01_mesh_ncc.npz
+  authorized: true
+  allowed_use: controlled image-velocity benchmark and reference-qualified reconstruction
+  excluded: independent hydrodynamic scenarios,real-water uncertainty calibration
+- product_id: bodart_02_cloudy_pixel_only
+  classification: V0
+  path: velocity_fields/02_cloudy_pixel_only
+  authorized: true
+  allowed_use: pixel motion and optical robustness
+  excluded: unconditional physical velocity
+- product_id: bodart_02_sunny_pixel_only
+  classification: V0
+  path: velocity_fields/02_sunny_pixel_only
+  authorized: true
+  allowed_use: pixel motion and optical robustness
+  excluded: unconditional physical velocity
+- product_id: perks_Bradano
+  classification: V1
+  path: references/perks_Bradano_visual.npz
+  authorized: true
+  allowed_use: conditional local visual estimates and disclosed point-reference contrasts
+  excluded: V3 accuracy claim,dense city instantaneous truth
+- product_id: perks_Noce
+  classification: V1
+  path: references/perks_Noce_visual.npz
+  authorized: true
+  allowed_use: conditional local visual estimates and disclosed point-reference contrasts
+  excluded: V3 accuracy claim,dense city instantaneous truth
+- product_id: perks_Tiber_challenge
+  classification: Q
+  path: revised/references/Tiber_frame_indexed_challenge.npz
+  authorized: true
+  allowed_use: failure/pairing challenge; displacement by frame index only
+  excluded: physical or px/s velocity certified from6.95Hz
+- product_id: sparse_reconstruction
+  classification: R
+  path: revised/reconstruction
+  authorized: true
+  allowed_use: offline frozen sparse completion benchmark; history dev-only
+  excluded: instrument truth,real-time prediction without causal redesign
+- product_id: quality_failures
+  classification: Q
+  path: revised/quality;quality;audit
+  authorized: true
+  allowed_use: rejection,missingness,uncertainty limitations and failure research
+  excluded: uncalibrated95%CI; geometry residual treated as displacement
+actual_files: sources/perks/file_inventory.csv; pilot_v02/sources/washtreet/frame_inventory.parquet;
+  source DOI versions in metadata
+download_budget_gb: 5
+new_required_downloads: none for frozen pilot; full-source byte counts must use original
+  record manifests before future authorization
+parallelism:
+  workers: 2
+  max_pilot_workers: 6
+  streaming: true
+  shared_frame_cache: true
+resume: SHA256 of inputs,algorithm,configuration,scientific protocol; failed scientific
+  prerequisites isolate dependent product
+storage_estimate:
+  method: measure actual complete pilot product bytes divided by acquisition duration,
+    scale only matched certified cases; include2xworking/ZIPspace
+  pilot_product_bytes: 790492006
+  pilot_independent_city_acquisitions: 3
+  unqualified_scope_not_extrapolated: true
+  frozen_scope_product_and_release_working_bytes: 1580984012
+  reference_support_s: 174.88
+  roi_count: 7
+  revised_product_bytes: 157172654
+  revised_working_release_reserve_bytes: 314345308
+quality_gates: revised mandatoryphysical/provenance/no-leakage rules plus product-level
+  restrictions; no universal2px/70%/80%
+independent_recalculation: standalone verify_release.py in clean isolated extraction
+release_structure:
+- metadata
+- velocity_fields
+- references
+- quality
+- reconstruction
+- validation
+- reports
+- figures
+- processing_code
+not_started_full_production: true
+source_file_batches:
+- source: WASHTREET
+  fixed_doi: 10.5281/zenodo.3239401
+  archive: 4_ProcessedFrames_SteadyFlow.zip
+  whole_archive_bytes: 8947518228
+  frozen_local_frames: 3000
+  local_frame_bytes: 4478947162
+  additional_download_bytes: 0
+  exact_member_inventory: sources/washtreet_original_frame_inventory.parquet (in package)
+  experiments:
+  - Test1
+  - Test4
+  rois:
+    regression:
+    - 666
+    - 2657
+    - 768
+    - 512
+    upstream:
+    - 450
+    - 850
+    - 768
+    - 512
+    downstream:
+    - 450
+    - 4400
+    - 768
+    - 512
+  geometry: W-A only
+  parameters: metadata/frozen_velocity_config.yaml
+  observed_duration_s: 59.96
+  authorized: true
+  scope_limitation: 'Product-level whitelist governs: W-A Test1 conditionalSI, Test4pixel/Q;
+    LiegeV1; Bradano/NoceV1,TiberQ;Bodartconditionalreference/pixel. No rawWB orV2/V3.'
+  authorization_basis: product whitelist and scope_limitation override inherited historical
+    gate descriptions
+  new_acquisitions_require: own provenance, time, scale, motion interpretation and
+    reference-support checks; no automatic extrapolation
+  allowed_scaleup: 'Only demonstrated W-A conditions/ROIs: Test1 V1, Test4 Q; human
+    trajectories constrain higher claims, not V1 eligibility'
+- source: Liege
+  fixed_doi: 10.5281/zenodo.5254164
+  archive: LSPIV_VideoData_BU.rar
+  whole_archive_bytes: 2108358686
+  actual_video: LSPIV_VideoData_BU/P1/BU_P1_P2490406.MOV
+  source_interval_s:
+  - 8
+  - 63
+  actual_pair_support_s: 54.96
+  additional_download_bytes: 0
+  view: BU/P1/A1 only
+  parameters: IA20; left18/right5/top18/bottom5 px; correlation[0.6,0.98]; source
+    z=0.1 m
+  authorized: true
+  scope_limitation: 'Product-level whitelist governs: W-A Test1 conditionalSI, Test4pixel/Q;
+    LiegeV1; Bradano/NoceV1,TiberQ;Bodartconditionalreference/pixel. No rawWB orV2/V3.'
+  authorization_basis: product whitelist and scope_limitation override inherited historical
+    gate descriptions
+  new_acquisitions_require: own provenance, time, scale, motion interpretation and
+    reference-support checks; no automatic extrapolation
+- source: Perks
+  fixed_doi: 10.4121/uuid:014d56f7-06dd-49ad-a48c-2282ab10428e
+  version: 2
+  whole_archive_bytes: 32898766708
+  selective_bytes: 568974616
+  additional_download_bytes: 0
+  cases:
+  - Tiber
+  - Bradano
+  - Noce
+  exact_members: sources/perks/file_inventory.csv
+  authorized: true
+  scope_limitation: 'Product-level whitelist governs: W-A Test1 conditionalSI, Test4pixel/Q;
+    LiegeV1; Bradano/NoceV1,TiberQ;Bodartconditionalreference/pixel. No rawWB orV2/V3.'
+  authorization_basis: product whitelist and scope_limitation override inherited historical
+    gate descriptions
+  new_acquisitions_require: own provenance, time, scale, motion interpretation and
+    reference-support checks; no automatic extrapolation
+- source: Bodart
+  fixed_doi: 10.5281/zenodo.6956608
+  archive: 00_article_cases.zip
+  whole_archive_bytes: 91668368
+  additional_download_bytes: 0
+  physical_groups: 1
+  authorized: true
+  scope_limitation: 'Product-level whitelist governs: W-A Test1 conditionalSI, Test4pixel/Q;
+    LiegeV1; Bradano/NoceV1,TiberQ;Bodartconditionalreference/pixel. No rawWB orV2/V3.'
+  authorization_basis: product whitelist and scope_limitation override inherited historical
+    gate descriptions
+  new_acquisitions_require: own provenance, time, scale, motion interpretation and
+    reference-support checks; no automatic extrapolation
+authorized_scope:
+- product_id: liege_BU_P1_A1
+  certification_level: V1
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: washtreet_test1_downstream
+  certification_level: V1
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: washtreet_test1_regression
+  certification_level: V1
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: washtreet_test1_upstream
+  certification_level: V1
+  allowed_use: conditional visual velocity/local comparison/sparse observed-mean completion
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: washtreet_test4_downstream
+  certification_level: Q
+  allowed_use: image-pattern observability and failure analysis
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: washtreet_test4_regression
+  certification_level: Q
+  allowed_use: image-pattern observability and failure analysis
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: washtreet_test4_upstream
+  certification_level: Q
+  allowed_use: image-pattern observability and failure analysis
+  excluded_use: V2/V3 truth,dense instantaneous supervision,full-window population
+    mean when missing,wet-road topology
+- product_id: bodart_01_particles
+  certification_level: V1
+  allowed_use: controlled image-velocity benchmark and reference-qualified reconstruction
+  excluded_use: independent hydrodynamic scenarios,real-water uncertainty calibration
+- product_id: bodart_01_mesh
+  certification_level: V1
+  allowed_use: controlled image-velocity benchmark and reference-qualified reconstruction
+  excluded_use: independent hydrodynamic scenarios,real-water uncertainty calibration
+- product_id: bodart_02_cloudy_pixel_only
+  certification_level: V0
+  allowed_use: pixel motion and optical robustness
+  excluded_use: unconditional physical velocity
+- product_id: bodart_02_sunny_pixel_only
+  certification_level: V0
+  allowed_use: pixel motion and optical robustness
+  excluded_use: unconditional physical velocity
+- product_id: perks_Bradano
+  certification_level: V1
+  allowed_use: conditional local visual estimates and disclosed point-reference contrasts
+  excluded_use: V3 accuracy claim,dense city instantaneous truth
+- product_id: perks_Noce
+  certification_level: V1
+  allowed_use: conditional local visual estimates and disclosed point-reference contrasts
+  excluded_use: V3 accuracy claim,dense city instantaneous truth
+- product_id: perks_Tiber_challenge
+  certification_level: Q
+  allowed_use: failure/pairing challenge; displacement by frame index only
+  excluded_use: physical or px/s velocity certified from6.95Hz
+- product_id: sparse_reconstruction
+  certification_level: R
+  allowed_use: offline frozen sparse completion benchmark; history dev-only
+  excluded_use: instrument truth,real-time prediction without causal redesign
+- product_id: quality_failures
+  certification_level: Q
+  allowed_use: rejection,missingness,uncertainty limitations and failure research
+  excluded_use: uncalibrated95%CI; geometry residual treated as displacement
+revised_primary_time_statistic: observed accepted interval weighted means with duration/gaps/neff,
+  historical80 retained separately
+version: v0.3-revised-operational-export-1
+authority: independently verified product whitelist; frozen reports are not overwritten
+input_sha256:
+  revised/reports/formal_production_plan_revised.yaml: 5851fa662531f644941ccd3feee922a3fade74f6f45e062a2293b6d4e20d0c79
+  revised/validation/release_reverification.json: 96fdad8bc37eff2ad5a18c70b5ad5a68f247da741a94d4109d62866a663639d2
+  revised/reports/production_whitelist.csv: 02954e16cfdbc3189beab6f4d674aa01d12930d6b323c7b05c1b208fe0541086

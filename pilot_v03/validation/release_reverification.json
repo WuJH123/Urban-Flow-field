@@ -1,0 +1,279 @@
+{
+  "engineering_status": "PASS",
+  "checks": 24101,
+  "failures": [],
+  "gates": [
+    {
+      "gate": "G0",
+      "status": "PASS",
+      "reason": "Fixed original DOI/version/license and SHA inventory; ranged extraction verifies member CRC, not full archive MD5",
+      "evidence": "sources/perks/file_inventory.csv;metadata/source_licenses.json",
+      "threshold": "100% packaged manifest hashes"
+    },
+    {
+      "gate": "G1",
+      "status": "PASS_LIMITED",
+      "reason": "Relative frame times and clipped unique interval supports verified; simulation reference index and some source mean windows conditional",
+      "evidence": "velocity_fields/*;metadata/development_test_split.json",
+      "threshold": "support>=.8; actual59.96/54.96s"
+    },
+    {
+      "gate": "G2",
+      "status": "PASS_LIMITED",
+      "reason": "W-A source1mm coordinate inheritance checked; W-B fails 9.30845293950147px and independent distance/water-plane evidence absent",
+      "evidence": "calibration/washtreet/projective_model.json;calibration/washtreet_geometry_scope.json",
+      "threshold": "rawRMSE<=2px AND distance<=2%"
+    },
+    {
+      "gate": "G3",
+      "status": "PASS_LIMITED",
+      "reason": "Particle same-support thresholds recomputed; coverage below70% is retained as failure of full-domain target, not passed",
+      "evidence": "references/bodart_fair_01_particles_ncc.npz;validation/bodart_same_support_metrics.csv",
+      "threshold": "bias<=5%;EE<1px>=70%;coverage>=70%"
+    },
+    {
+      "gate": "G4",
+      "status": "PASS_LIMITED",
+      "reason": "All ROI author mean errors retained; W-A mean exact interval not anchored; Liège same55s visual mean with failed geometry",
+      "evidence": "validation/washtreet_v03_mean_reference_metrics.csv;references/liege_v03_mean_comparison.npz",
+      "threshold": "EPE/mean(reference_speed)<=15%;same spatial/time/quantity"
+    },
+    {
+      "gate": "G5",
+      "status": "BLOCKED",
+      "reason": "Actual independently human-reviewed trajectories=0; automatic feature candidates are not manual material-motion references",
+      "evidence": "references/manual_annotation_tasks/annotation_tasks.csv;validation/time_support_validation.csv",
+      "threshold": "support>=80%,corecoverage>=50%;60 reviewed track target"
+    },
+    {
+      "gate": "G6",
+      "status": "BLOCKED",
+      "reason": "Three actual river instrument comparisons are recomputable; frozen complete instrument/support error budget remains unspecified. Tiber source geometry/footprint and frame timing have a published dispute, so its large error is diagnostic, not a successful precision validation. No V3 accepted acquisition",
+      "evidence": "references/perks_*_operator.npz;validation/perks_*_validation.csv;literature/tiber_pairing_conflict.json",
+      "threshold": "at least1 valid scoped acquisition with pre-frozen source-based error budget; current budget=null, not invented after errors"
+    },
+    {
+      "gate": "G7",
+      "status": "PASS_LIMITED",
+      "reason": "Synthetic regression quality-risk and observed real aggregate errors exist; real city vector error calibration absent",
+      "evidence": "quality/quality_risk_coverage.csv;quality/real_domain_quality_validation.csv",
+      "threshold": "development-frozen selection; no false95%CI"
+    },
+    {
+      "gate": "G8",
+      "status": "PASS_LIMITED",
+      "reason": "Both city facilities attempted with unified schema; Liège3D holdout=3.375533345662538px fails2px. No certified quantitative cross-facility expansion",
+      "evidence": "calibration/liege/camera.json;metadata/product_catalog.csv",
+      "threshold": "two facilities with corresponding geometry/quality certification"
+    },
+    {
+      "gate": "G9",
+      "status": "PASS_LIMITED",
+      "reason": "Actual synthetic and real visual holdouts, frozen masks, predictions and development-only history verified; unknown topology and offline bidirectionality stated",
+      "evidence": "reconstruction/*.npz;benchmark/leakage_audit.json",
+      "threshold": "zero detected leakage; physical truth claims restricted"
+    },
+    {
+      "gate": "G10",
+      "status": "PASS_LIMITED",
+      "reason": "C1-C4 have actual new products but core city short-time quality and cross-facility physical certification incomplete; no first-short-window claim",
+      "evidence": "metadata/product_catalog.csv;reports/scientific_novelty_evidence_v03.csv",
+      "threshold": "C1+C2 must hold within authorized production whitelist"
+    },
+    {
+      "gate": "G11",
+      "status": "PASS",
+      "reason": "Independent numeric recomputation and exact SHA/member manifest in isolated package",
+      "evidence": "release_manifest.json;verify_release.py",
+      "threshold": "100% integrity; no hidden production imports"
+    }
+  ],
+  "details": {
+    "geometry": {
+      "washtreet_rmse_px": 9.30845293950147,
+      "liege_rmse_px": 3.375533345662538
+    },
+    "bodart_particle": {
+      "epe": 0.04881344735622406,
+      "bias_percent": 0.5635678768157959,
+      "coverage": 0.6821559392987965,
+      "endpoint_pass": 0.9360616753605401
+    },
+    "liege_mean": {
+      "n": 1450,
+      "epe": 0.002945947609282572
+    },
+    "human_trajectories": 0,
+    "sensor_comparisons": [
+      {
+        "case": "Tiber",
+        "point": "SVR_mean",
+        "visual": 1.213517427444458,
+        "reference": 2.33,
+        "coverage": 0.44954434318737496
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert1",
+        "visual": 1.0438189506530762,
+        "reference": 0.84,
+        "coverage": 0.014639784255810967
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert2",
+        "visual": 1.3153882026672363,
+        "reference": 1.48,
+        "coverage": 0.08597662771285476
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert3",
+        "visual": 0.9841259717941284,
+        "reference": 1.04,
+        "coverage": 0.07078464106844741
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert4",
+        "visual": 0.7959226965904236,
+        "reference": 0.77,
+        "coverage": 0.19165275459098496
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert5",
+        "visual": 0.6437351107597351,
+        "reference": 0.53,
+        "coverage": 0.10851419031719532
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert6",
+        "visual": 0.7184256315231323,
+        "reference": 0.43,
+        "coverage": 0.05063995548135782
+      },
+      {
+        "case": "Bradano",
+        "point": "Vert7",
+        "visual": 0.9798496961593628,
+        "reference": 0.63,
+        "coverage": 0.02434613244296049
+      },
+      {
+        "case": "Noce",
+        "point": "Vert1",
+        "visual": 0.11283476650714874,
+        "reference": 0.25,
+        "coverage": 0.028985507246376812
+      },
+      {
+        "case": "Noce",
+        "point": "Vert2",
+        "visual": 0.6048195362091064,
+        "reference": 0.38,
+        "coverage": 0.028985507246376812
+      },
+      {
+        "case": "Noce",
+        "point": "Vert3",
+        "visual": 0.4663356840610504,
+        "reference": 0.47,
+        "coverage": 0.1826086956521739
+      },
+      {
+        "case": "Noce",
+        "point": "Vert4",
+        "visual": 0.5408347845077515,
+        "reference": 0.44,
+        "coverage": 0.6231884057971014
+      },
+      {
+        "case": "Noce",
+        "point": "Vert5",
+        "visual": 0.4729427397251129,
+        "reference": 0.48,
+        "coverage": 0.1289855072463768
+      },
+      {
+        "case": "Noce",
+        "point": "Vert6",
+        "visual": 0.4856051504611969,
+        "reference": 0.48,
+        "coverage": 0.1292270531400966
+      },
+      {
+        "case": "Noce",
+        "point": "Vert7",
+        "visual": 0.3706975281238556,
+        "reference": 0.46,
+        "coverage": 0.22342995169082125
+      },
+      {
+        "case": "Noce",
+        "point": "Vert8",
+        "visual": 0.5549257397651672,
+        "reference": 0.47,
+        "coverage": 0.25
+      },
+      {
+        "case": "Noce",
+        "point": "Vert9",
+        "visual": 0.5357964634895325,
+        "reference": 0.48,
+        "coverage": 0.5483091787439613
+      },
+      {
+        "case": "Noce",
+        "point": "Vert10",
+        "visual": 0.5402772426605225,
+        "reference": 0.47,
+        "coverage": 0.16666666666666666
+      },
+      {
+        "case": "Noce",
+        "point": "Vert11",
+        "visual": 0.27259328961372375,
+        "reference": 0.44,
+        "coverage": 0.10386473429951691
+      },
+      {
+        "case": "Noce",
+        "point": "Vert12",
+        "visual": 0.19256635010242462,
+        "reference": 0.42,
+        "coverage": 0.04468599033816425
+      },
+      {
+        "case": "Noce",
+        "point": "Vert13",
+        "visual": 0.12296906113624573,
+        "reference": 0.34,
+        "coverage": 0.2
+      }
+    ],
+    "sparse_trials": 960,
+    "products": 61
+  },
+  "scientific_status": "GO_CONDITIONAL",
+  "production_authorized": false,
+  "publication_readiness": "NOT_READY",
+  "authorized_scope": [],
+  "excluded_scope": [
+    "certified real city instantaneous flow",
+    "raw W-B geometry",
+    "blanket V3",
+    "full production"
+  ],
+  "mandatory_remaining_evidence": [
+    "actual independently reviewed tracer/material reference",
+    "RP identities and independent distance/water plane",
+    "source sensor precision and matched temporal/spatial support",
+    "Liège independent lens/holdout geometry"
+  ],
+  "zip_sha256": "87623d0a68c98676bcec5551edc6c4d13bbd34e49067293411522eb4780bd624",
+  "zip_bytes": 914535102,
+  "isolated_python": true,
+  "production_imports": false
+}

@@ -1,0 +1,11 @@
+﻿metric,historical_value,origin,revised_role,hard_scientific_necessity
+raw_reprojection_rmse_px,2.0,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+distance_relative_error,0.02,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+synthetic_bias_percent,5.0,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+pixel_endpoint_error_px,1.0,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+synthetic_endpoint_fraction,0.7,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+spatial_coverage,0.7,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+temporal_support,0.8,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+core_spatial_coverage,0.5,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+author_mean_relative_difference,0.15,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False
+manual_trajectory_count,60.0,"internal project risk target/source comparison, not Scientific Data universal threshold",continuous quality/distribution and optional use-specific filter,False

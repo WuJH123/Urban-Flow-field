@@ -1,0 +1,118 @@
+status: NOT_AUTHORIZED
+reason: PSAT core short-window/instrument accuracy and city geometry evidence incomplete;
+  no full production performed
+source_order:
+- WASHTREET qualified inherited geometry conditions
+- Liège only aftergeometryqualification
+- Perks only matched quantities
+- Bodart qualified fixed references
+batches:
+- source: WASHTREET
+  actual_experiments: Test1,Test4
+  scope: pixel displacement; V1 conditionally scaled velocities and quality
+  authorized: false
+- source: Bodart
+  actual_experiments: one orthographic simulation; fixed particle grid
+  scope: simulationC reference, visualD estimates, conditional field_i error
+  authorized: false
+actual_files: sources/perks/file_inventory.csv; pilot_v02/sources/washtreet/frame_inventory.parquet;
+  source DOI versions in metadata
+download_budget_gb: 5
+new_required_downloads: none for frozen pilot; full-source byte counts must use original
+  record manifests before future authorization
+parallelism:
+  workers: 2
+  max_pilot_workers: 6
+  streaming: true
+  shared_frame_cache: true
+resume: SHA256 of inputs,algorithm,configuration,scientific protocol; failed scientific
+  prerequisites isolate dependent product
+storage_estimate:
+  method: measure actual complete pilot product bytes divided by acquisition duration,
+    scale only matched certified cases; include2xworking/ZIPspace
+  pilot_product_bytes: 790492006
+  pilot_independent_city_acquisitions: 3
+  unqualified_scope_not_extrapolated: true
+  frozen_scope_product_and_release_working_bytes: 1580984012
+  reference_support_s: 174.88
+  roi_count: 7
+quality_gates: metadata/acceptance_protocol_v03.yaml + product whitelist; no unverified
+  V2/V3
+independent_recalculation: standalone verify_release.py in clean isolated extraction
+release_structure:
+- metadata
+- velocity_fields
+- references
+- quality
+- reconstruction
+- validation
+- reports
+- figures
+- processing_code
+not_started_full_production: true
+source_file_batches:
+- source: WASHTREET
+  fixed_doi: 10.5281/zenodo.3239401
+  archive: 4_ProcessedFrames_SteadyFlow.zip
+  whole_archive_bytes: 8947518228
+  frozen_local_frames: 3000
+  local_frame_bytes: 4478947162
+  additional_download_bytes: 0
+  exact_member_inventory: sources/washtreet_original_frame_inventory.parquet (in package)
+  experiments:
+  - Test1
+  - Test4
+  rois:
+    regression:
+    - 666
+    - 2657
+    - 768
+    - 512
+    upstream:
+    - 450
+    - 850
+    - 768
+    - 512
+    downstream:
+    - 450
+    - 4400
+    - 768
+    - 512
+  geometry: W-A only
+  parameters: metadata/frozen_velocity_config.yaml
+  observed_duration_s: 59.96
+  allowed_scaleup: only demonstrated source conditions and ROIs after G5 evidence;
+    no automatic whole-road/other-test extrapolation
+  authorized: false
+- source: Liege
+  fixed_doi: 10.5281/zenodo.5254164
+  archive: LSPIV_VideoData_BU.rar
+  whole_archive_bytes: 2108358686
+  actual_video: LSPIV_VideoData_BU/P1/BU_P1_P2490406.MOV
+  source_interval_s:
+  - 8
+  - 63
+  actual_pair_support_s: 54.96
+  additional_download_bytes: 0
+  view: BU/P1/A1 only
+  parameters: IA20,SA5/18/18/5,corr[.6,.98],z.1m; camera.json
+  authorized: false
+- source: Perks
+  fixed_doi: 10.4121/uuid:014d56f7-06dd-49ad-a48c-2282ab10428e
+  version: 2
+  whole_archive_bytes: 32898766708
+  selective_bytes: 568974616
+  additional_download_bytes: 0
+  cases:
+  - Tiber
+  - Bradano
+  - Noce
+  exact_members: sources/perks/file_inventory.csv
+  authorized: false
+- source: Bodart
+  fixed_doi: 10.5281/zenodo.6956608
+  archive: 00_article_cases.zip
+  whole_archive_bytes: 91668368
+  additional_download_bytes: 0
+  physical_groups: 1
+  authorized: false

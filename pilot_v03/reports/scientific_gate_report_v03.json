@@ -1,0 +1,98 @@
+{
+  "gates": [
+    {
+      "gate": "G0",
+      "status": "PASS",
+      "reason": "Fixed original DOI/version/license and SHA inventory; ranged extraction verifies member CRC, not full archive MD5",
+      "evidence": "sources/perks/file_inventory.csv;metadata/source_licenses.json",
+      "threshold": "100% packaged manifest hashes"
+    },
+    {
+      "gate": "G1",
+      "status": "PASS_LIMITED",
+      "reason": "Relative frame times and clipped unique interval supports verified; simulation reference index and some source mean windows conditional",
+      "evidence": "velocity_fields/*;metadata/development_test_split.json",
+      "threshold": "support>=.8; actual59.96/54.96s"
+    },
+    {
+      "gate": "G2",
+      "status": "PASS_LIMITED",
+      "reason": "W-A source1mm coordinate inheritance checked; W-B fails 9.30845293950147px and independent distance/water-plane evidence absent",
+      "evidence": "calibration/washtreet/projective_model.json;calibration/washtreet_geometry_scope.json",
+      "threshold": "rawRMSE<=2px AND distance<=2%"
+    },
+    {
+      "gate": "G3",
+      "status": "PASS_LIMITED",
+      "reason": "Particle same-support thresholds recomputed; coverage below70% is retained as failure of full-domain target, not passed",
+      "evidence": "references/bodart_fair_01_particles_ncc.npz;validation/bodart_same_support_metrics.csv",
+      "threshold": "bias<=5%;EE<1px>=70%;coverage>=70%"
+    },
+    {
+      "gate": "G4",
+      "status": "PASS_LIMITED",
+      "reason": "All ROI author mean errors retained; W-A mean exact interval not anchored; Liège same55s visual mean with failed geometry",
+      "evidence": "validation/washtreet_v03_mean_reference_metrics.csv;references/liege_v03_mean_comparison.npz",
+      "threshold": "EPE/mean(reference_speed)<=15%;same spatial/time/quantity"
+    },
+    {
+      "gate": "G5",
+      "status": "BLOCKED",
+      "reason": "Actual independently human-reviewed trajectories=0; automatic feature candidates are not manual material-motion references",
+      "evidence": "references/manual_annotation_tasks/annotation_tasks.csv;validation/time_support_validation.csv",
+      "threshold": "support>=80%,corecoverage>=50%;60 reviewed track target"
+    },
+    {
+      "gate": "G6",
+      "status": "BLOCKED",
+      "reason": "Three actual river instrument comparisons are recomputable; frozen complete instrument/support error budget remains unspecified. Tiber source geometry/footprint and frame timing have a published dispute, so its large error is diagnostic, not a successful precision validation. No V3 accepted acquisition",
+      "evidence": "references/perks_*_operator.npz;validation/perks_*_validation.csv;literature/tiber_pairing_conflict.json",
+      "threshold": "at least1 valid scoped acquisition with pre-frozen source-based error budget; current budget=null, not invented after errors"
+    },
+    {
+      "gate": "G7",
+      "status": "PASS_LIMITED",
+      "reason": "Synthetic regression quality-risk and observed real aggregate errors exist; real city vector error calibration absent",
+      "evidence": "quality/quality_risk_coverage.csv;quality/real_domain_quality_validation.csv",
+      "threshold": "development-frozen selection; no false95%CI"
+    },
+    {
+      "gate": "G8",
+      "status": "PASS_LIMITED",
+      "reason": "Both city facilities attempted with unified schema; Liège3D holdout=3.375533345662538px fails2px. No certified quantitative cross-facility expansion",
+      "evidence": "calibration/liege/camera.json;metadata/product_catalog.csv",
+      "threshold": "two facilities with corresponding geometry/quality certification"
+    },
+    {
+      "gate": "G9",
+      "status": "PASS_LIMITED",
+      "reason": "Actual synthetic and real visual holdouts, frozen masks, predictions and development-only history verified; unknown topology and offline bidirectionality stated",
+      "evidence": "reconstruction/*.npz;benchmark/leakage_audit.json",
+      "threshold": "zero detected leakage; physical truth claims restricted"
+    },
+    {
+      "gate": "G10",
+      "status": "PASS_LIMITED",
+      "reason": "C1-C4 have actual new products but core city short-time quality and cross-facility physical certification incomplete; no first-short-window claim",
+      "evidence": "metadata/product_catalog.csv;reports/scientific_novelty_evidence_v03.csv",
+      "threshold": "C1+C2 must hold within authorized production whitelist"
+    },
+    {
+      "gate": "G11",
+      "status": "PASS",
+      "reason": "Independent numeric recomputation and exact SHA/member manifest in isolated package",
+      "evidence": "release_manifest.json;verify_release.py",
+      "threshold": "100% integrity; no hidden production imports"
+    }
+  ],
+  "engineering_status": "PASS",
+  "checks": 24101,
+  "failures": [],
+  "scientific_status": "GO_CONDITIONAL",
+  "counts": {
+    "PASS": 2,
+    "PASS_LIMITED": 8,
+    "FAIL": 0,
+    "BLOCKED": 2
+  }
+}

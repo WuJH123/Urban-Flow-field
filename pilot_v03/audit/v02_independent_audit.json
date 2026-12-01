@@ -1,0 +1,55 @@
+{
+  "results": {
+    "01_particles_NCC": {
+      "n": 72034,
+      "epe": 0.04963146015535624,
+      "coverage": 0.6860380952380952,
+      "median_bias_percent": 0.44290744925300496,
+      "relative_vector_error": 0.036087047842998904,
+      "direction_deg": 1.2868274206818517,
+      "ee_under_1px": 0.9296026876197351
+    },
+    "01_mesh_NCC": {
+      "n": 102510,
+      "epe": 0.1131616128211487,
+      "coverage": 0.9762857142857143,
+      "median_bias_percent": 2.845845436281025,
+      "relative_vector_error": 0.07992231430250687,
+      "direction_deg": 2.803422510162224,
+      "ee_under_1px": 0.4933274802458297
+    },
+    "particle_1s": {
+      "n": 3014,
+      "epe": 0.02828428391620004,
+      "coverage": 0.6976851851851852,
+      "median_bias_percent": -0.9206179802923597,
+      "relative_vector_error": 0.020098013681063297,
+      "direction_deg": 0.7552624701370663
+    },
+    "liege_openpiv": {
+      "n": 79,
+      "epe": 0.013336023635765604,
+      "coverage": 0.47023809523809523,
+      "median_bias_percent": -2.966855750109254,
+      "relative_vector_error": 0.06837675217955626,
+      "direction_deg": 2.963549427149677
+    },
+    "liege_farneback": {
+      "n": 140,
+      "epe": 0.022949640741200476,
+      "coverage": 0.8333333333333334,
+      "median_bias_percent": 0.0005347473012062842,
+      "relative_vector_error": 0.10884477258240158,
+      "direction_deg": 4.27727996794361
+    },
+    "zip": {
+      "members": 12759,
+      "hashed": 12758,
+      "all_hashes_match": true,
+      "sha256": "b9da8414ab2a17117893f10299006bc18380849831f716d3d7715a04f7224a62"
+    }
+  },
+  "sparse_recomputed": 168,
+  "sparse_all_match": true,
+  "historical_results_not_used_as_numeric_inputs": true
+}

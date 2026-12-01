@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "contexts": [
+    {
+      "context": "bodart_A",
+      "evidence": "C_SYNTHETIC_CONDITIONAL_FORWARD_I",
+      "points": 120,
+      "test_times": 30,
+      "development_times": 60,
+      "max_development_end_s": 2.0,
+      "min_test_start_s": 2.0,
+      "history_uses_test": false
+    },
+    {
+      "context": "bodart_B",
+      "evidence": "C_SYNTHETIC_CONDITIONAL_FORWARD_I",
+      "points": 120,
+      "test_times": 30,
+      "development_times": 60,
+      "max_development_end_s": 2.0,
+      "min_test_start_s": 2.0,
+      "history_uses_test": false
+    },
+    {
+      "context": "washtreet_test1_V1_visual_diagnostic",
+      "evidence": "D_VISUAL_HOLDOUT_NOT_PHYSICAL_TRUTH",
+      "points": 120,
+      "test_times": 30,
+      "development_times": 10,
+      "max_development_end_s": 10.0,
+      "min_test_start_s": 10.0,
+      "history_uses_test": false
+    },
+    {
+      "context": "washtreet_test4_V1_visual_diagnostic",
+      "evidence": "D_VISUAL_HOLDOUT_NOT_PHYSICAL_TRUTH",
+      "points": 120,
+      "test_times": 30,
+      "development_times": 10,
+      "max_development_end_s": 10.0,
+      "min_test_start_s": 10.0,
+      "history_uses_test": false
+    },
+    {
+      "context": "liege_V1_visual_diagnostic",
+      "evidence": "D_VISUAL_HOLDOUT_NOT_PHYSICAL_TRUTH",
+      "points": 120,
+      "test_times": 30,
+      "development_times": 10,
+      "max_development_end_s": 10.0,
+      "min_test_start_s": 10.0,
+      "history_uses_test": false
+    }
+  ],
+  "observed_target_disjoint": true,
+  "overlapping_windows": "nonoverlapping1s windows; crossing dev/test excluded; Bodart rawdisjoint intervals",
+  "same_original_video_variants": "same physical group, not independent cross-source generalization",
+  "test_targets_not_used_for_fit": true
+}

@@ -1,0 +1,6 @@
+# Byte-stable v0.3 scientific producer signatures on Windows and other platforms.
+scripts/pilot_v03/*.py text eol=lf
+run_pilot_v03.py text eol=lf
+configs/pilot_v03.yaml text eol=lf
+tests/test_pilot_v03.py text eol=lf
+requirements-pilot-v03.txt text eol=lf

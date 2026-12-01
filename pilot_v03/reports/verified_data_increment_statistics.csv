@@ -1,0 +1,9 @@
+﻿item,count,unit,evidence
+new_city_temporal_products,42,city product-window layers,metadata/product_catalog.csv
+new_city_temporal_fields,1585,actual aggregated city fields,velocity_fields
+new_finite_city_window_vectors,464328,"finite vectors, not independent samples",metadata/product_catalog.csv
+harmonized_reference_product_layers,19,"reference/synthetic layers, not new independent city data",references/;metadata/product_catalog.csv
+independent_city_facilities_attempted,2,facilities; not both certified,validation/cross_facility_compatibility_report.json
+human_reviewed_trajectories,0,trajectories,validation/manual_tracer_status.json
+independent_river_acquisitions,3,source acquisitions; scoped mean comparisons,validation/independent_real_reference_report.json
+sparse_trials,960,frozen trials,reconstruction/sparse_final_metrics.csv

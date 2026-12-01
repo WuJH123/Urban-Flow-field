@@ -1,0 +1,7 @@
+{
+  "reused_synthetic_trials": 384,
+  "new_real_trials": 576,
+  "source_protocol": "two frozen seeds,4rates,4tasks,6methods; target is observed-support visual mean",
+  "historical_3360_not_rerun": true,
+  "no_changed_Bodart_native_inputs": true
+}

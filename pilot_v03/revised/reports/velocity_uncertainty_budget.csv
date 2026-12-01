@@ -1,0 +1,7 @@
+﻿source,scale_m_px,nominal_dt_s,one_px_velocity_sensitivity_m_s,displacement_uncertainty_px,timing_uncertainty_s,scale_uncertainty_fraction,velocity_uncertainty_m_s,scope,interpretation
+WASHTREET_W_A,0.001,0.04,0.025,,,,,source inherited metric visual velocity,unit sensitivity is not measurement error or confidence interval
+Liege_rectified,0.001,0.04,0.025,,,,,conditional new camera rectification,unit sensitivity is not measurement error or confidence interval
+Perks_Bradano,0.009,0.041666666666666664,0.216,,,,,source stabilized image scale,unit sensitivity is not measurement error or confidence interval
+Perks_Noce,0.009,0.08333333333333333,0.108,,,,,source nominal image scale,unit sensitivity is not measurement error or confidence interval
+Tiber_nominal_only,0.016,0.14388489208633093,0.11120000000000001,,,,,known acquisition timing/scale limitations; not certified velocity,unit sensitivity is not measurement error or confidence interval
+Bodart_ortho_actual_camera,0.0033974403141083056,0.033333333333333215,0.10192320942324953,,,,,"source camera, reference time convention conditional","actual processed scale, not paper-wide universal number"

@@ -1,0 +1,15 @@
+﻿issue,old_role,new_role,historical_failure_cause,evidence
+raw_reprojection_rmse_px,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+distance_relative_error,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+synthetic_bias_percent,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+pixel_endpoint_error_px,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+synthetic_endpoint_fraction,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+spatial_coverage,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+temporal_support,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+core_spatial_coverage,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+author_mean_relative_difference,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+manual_trajectory_count,global numerical gate,continuous quality/distribution and optional use-specific filter,INTERNAL_TARGET_NOT_UNIVERSAL_SCIENTIFIC_NECESSITY,original reports and revised actual metrics
+W-Bcontrol_identity,geometryblock,"still blocks new raw metric geometry, notW-A",REAL_REFERENCE_INFORMATION_GAP,calibration/washtreet_control_identity_audit.csv
+Tiber_acquisition_and_radar_support,independentinstrumentgate,"challengeQ,not a globalprerequisite",REAL_PHYSICAL_PAIRING_LIMIT,literature/tiber_pairing_conflict.json
+No_human_tracks,global60trackgate,"limits higher accuracy/material-validation claims, not source-supportedV1",EVIDENCE_LIMIT_DEPENDS_ON_CLAIM,user confirmation/manualtasks
+geometry_valid_semantics_and_Fudaa_search_direction,implementation,"corrected and regressiontested, not excused by revised gates",REAL_CODE_ERROR,audit/v02_issue_root_cause_matrix.csv;liege_source_direction_correction.json

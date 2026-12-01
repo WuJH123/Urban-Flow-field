@@ -1,0 +1,13 @@
+﻿issue,classification,diagnosis
+geometry_valid,CODE_ERROR,"production.py defines ROI & finite raw velocity, not certified geometry; v03 replaces semantic field"
+water domain,DATA_LIMITATION,rectangular ROI; source water/obstacle identity not independently verified
+FB boundary,CODE_ERROR,backward queries leave coarse grid; NaN conflates boundary with match failure; halo and separate flags
+PIV coverage,METHOD_MISMATCH,single64 nooverlap differs from two-pass half-window50%
+time aggregation,NO_ISSUE,v02 stride1 intervals disjoint; overlapping multi-stride would double count without v03 union
+reference transpose,NO_ISSUE,author64x181 transpose and one-based coordinate relation explicit
+sensor physical quantity,DATA_LIMITATION,Leitao/USGS geometry clock footprint unresolved; not adjusted
+development test,NO_ISSUE,history uses development only; v02 test now historical regression
+WASHTREET mean window,DATA_LIMITATION,same experiment but original exact cropped mean interval unanchored
+perspective surface,NOT_IDENTIFIABLE,mean Z does not define dense instantaneous moving water
+Liège camera,METHOD_MISMATCH,linearDLT with uncalibrated lens vs source Fudaa photogrammetry
+real short window truth,DATA_LIMITATION,independent human trajectories absent; software cannot replace annotation

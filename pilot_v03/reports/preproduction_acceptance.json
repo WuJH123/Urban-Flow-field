@@ -1,0 +1,26 @@
+{
+  "engineering_status": "PASS",
+  "checks": 24101,
+  "failures": [],
+  "scientific_status": "GO_CONDITIONAL",
+  "production_authorized": false,
+  "publication_readiness": "NOT_READY",
+  "zip_sha256": "4357b27715d69eecaa876d36b6ea75e5575d5e64ebc5bce72b6d053ba65d498b",
+  "zip_bytes": 914534957,
+  "isolated_python": true,
+  "production_imports": false,
+  "authorized_scope": [],
+  "excluded_scope": [
+    "certified real city instantaneous flow",
+    "raw W-B geometry",
+    "blanket V3",
+    "full production"
+  ],
+  "mandatory_remaining_evidence": [
+    "actual independently reviewed tracer/material reference",
+    "RP identities and independent distance/water plane",
+    "source sensor precision and matched temporal/spatial support",
+    "Liège independent lens/holdout geometry"
+  ],
+  "production_not_started": true
+}

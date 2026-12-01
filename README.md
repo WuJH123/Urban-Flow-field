@@ -1,5 +1,7 @@
 # HydroFlow-Bench: first data acquisition pilot
 
+最新阶段为v0.3科学前验验收及用户修订协议。原协议结果与修订结果分开保存；使用方法见[运行说明](docs/pilot_v03_usage_zh.md)。最新产品资格和限定生产范围以`pilot_v03/revised/reports/preproduction_acceptance_revised.json`和`production_whitelist.csv`为准。V0/V1/R/Q不应被解释为V2/V3物理真值；新增派生包尚未获得正式数据仓库DOI。
+
 本仓库对应当前研究的第一步：下载、核验和整理 Leitão 城市径流与 Bodart 合成视频，建立后续二维水面速度生产所需的可追溯输入。研究框架见 [docs/research_framework_zh.md](docs/research_framework_zh.md)。
 
 ## 数据来源

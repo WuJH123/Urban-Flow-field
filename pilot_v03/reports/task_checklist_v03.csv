@@ -1,0 +1,15 @@
+﻿task,status,outcome
+P00,PASS,Historical byte manifest and prospective protocol frozen
+P01,PASS,"Actual arrays, reference controls, sparse trials and all v02ZIP members independently read"
+P02,PASS_LIMITED,"W-A inherited1mm pixel/grid relation verified; W-B9.308px fails, identities/distances missing; finite models stopped"
+P03,PASS_LIMITED,True2pass48->24 deformation50%overlap; source preprocessed input;2019/2020 vs2021 methods explicitly differ; no exact author software claim
+P04,BLOCKED,Full60s actual sequences produced but manual/material trajectory reference0; no certified minimum short window
+P05,PASS_LIMITED,Three actual instrument acquisitions; Tiber polygon and all7+13sourcepoints; precision/exact interval unknown and errors retained
+P06,PASS_LIMITED,Common546-node grid and historicaltest; particleNCC coverage68.2% below70% target
+P07,PASS_LIMITED,"Source-parameterNCC IA20/asymmetricsearch on2300points,54.96s; corrected meanEPE.002946,DLT3.376px exceeds historical target"
+P08,PASS_LIMITED,"Separate geometry/water/motion; unknown semantic labels; actual rejection and syntheticrisk, real probabilities uncalibrated"
+P09,PASS_LIMITED,Changed-product two-seed regression with exact observations/targets/predictions; real visual diagnostic and no topology claim
+P10,PASS,"V1 scope, blacklist and nonauthorizedproduction whitelist; no false V2/V3"
+P11,PASS_LIMITED,Measured incrementsC1-C4; main physical evidence incomplete
+P12,PASS,Eight actual EnglishSVG/PDF/PNGfigures with source data and failure labels
+P13,PASS,Independent numeric and package checks separate from conditional science decision

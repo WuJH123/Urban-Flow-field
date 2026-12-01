@@ -1,0 +1,5 @@
+﻿contribution,status,evidence,claim,limitation
+C1,SUPPORTED_LIMITED,metadata/product_catalog.csv; velocity_fields/*,"new explicit-support time-resolved estimates, not first short-window method",V1 only; G5 material-motion quality awaits human or equivalent reference
+C2,SUPPORTED_LIMITED,metadata/data_dictionary.yaml; metadata/product_catalog.csv; references/perks_sensor_observation_operator.json,unified physical semantics and evidence/pairing interface,cross-facility quantitative geometry certification incomplete
+C3,SUPPORTED_LIMITED,quality/velocity_rejection_waterfall.csv; quality/quality_risk_coverage.csv; quality/real_domain_quality_validation.csv,actual rejection and conditional error/coverage; high coverage failure exposed,real city per-vector probabilities and semantic water masks uncalibrated
+C4,SUPPORTED_LIMITED,reconstruction/sparse_final_metrics.csv; benchmark/leakage_audit.json; reconstruction/*.npz,"frozen observed values,targets,predictions and independent recomputation",single simulation; real visual completion only; offline not realtime

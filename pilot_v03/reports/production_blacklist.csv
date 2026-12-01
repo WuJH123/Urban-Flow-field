@@ -1,0 +1,8 @@
+﻿product,reason,required
+WASHTREET raw W-B,"9.308px>2px; RP identities,distance,water-plane unverified","independently checked RP identities,distance andwater-level geometry"
+WASHTREET V2 short-time velocity,0 human-reviewed trajectories; unknown water mask; mean reference is insufficient,independent manual/repeat annotations or verified dense visual reference
+Liège V2,DLT3.376px>2px; source-method approximation,independent lens/geometry andholdout scale
+Perks blanket V3 field,only integrated regional/point speed; precision/time support unspecified and measured errors nonzero,"source instrument uncertainty,exact interval/support; accepted target error tied to intended use"
+Leitao/USGS paired accuracy,no new scale/clock/footprint evidence,specified missing source metadata; no further parameter tuning
+Bodart perspective certifiedSI,meanZ cannot define denseinstantaneous geometry,time-resolved water surface and vertical motion
+offline interpolation as realtime prediction,future observations used by bidirectional methods,separate causal input protocol

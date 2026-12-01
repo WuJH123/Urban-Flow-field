@@ -1,0 +1,451 @@
+{
+  "engineering_status": "PASS",
+  "checks": 24837,
+  "failures": [],
+  "decision": "GO_LIMITED",
+  "production_authorized": true,
+  "authorized_scope": [
+    {
+      "product_id": "liege_BU_P1_A1",
+      "certification_level": "V1",
+      "allowed_use": "conditional visual velocity/local comparison/sparse observed-mean completion",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "washtreet_test1_downstream",
+      "certification_level": "V1",
+      "allowed_use": "conditional visual velocity/local comparison/sparse observed-mean completion",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "washtreet_test1_regression",
+      "certification_level": "V1",
+      "allowed_use": "conditional visual velocity/local comparison/sparse observed-mean completion",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "washtreet_test1_upstream",
+      "certification_level": "V1",
+      "allowed_use": "conditional visual velocity/local comparison/sparse observed-mean completion",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "washtreet_test4_downstream",
+      "certification_level": "Q",
+      "allowed_use": "image-pattern observability and failure analysis",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "washtreet_test4_regression",
+      "certification_level": "Q",
+      "allowed_use": "image-pattern observability and failure analysis",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "washtreet_test4_upstream",
+      "certification_level": "Q",
+      "allowed_use": "image-pattern observability and failure analysis",
+      "excluded_use": "V2/V3 truth,dense instantaneous supervision,full-window population mean when missing,wet-road topology"
+    },
+    {
+      "product_id": "bodart_01_particles",
+      "certification_level": "V1",
+      "allowed_use": "controlled image-velocity benchmark and reference-qualified reconstruction",
+      "excluded_use": "independent hydrodynamic scenarios,real-water uncertainty calibration"
+    },
+    {
+      "product_id": "bodart_01_mesh",
+      "certification_level": "V1",
+      "allowed_use": "controlled image-velocity benchmark and reference-qualified reconstruction",
+      "excluded_use": "independent hydrodynamic scenarios,real-water uncertainty calibration"
+    },
+    {
+      "product_id": "bodart_02_cloudy_pixel_only",
+      "certification_level": "V0",
+      "allowed_use": "pixel motion and optical robustness",
+      "excluded_use": "unconditional physical velocity"
+    },
+    {
+      "product_id": "bodart_02_sunny_pixel_only",
+      "certification_level": "V0",
+      "allowed_use": "pixel motion and optical robustness",
+      "excluded_use": "unconditional physical velocity"
+    },
+    {
+      "product_id": "perks_Bradano",
+      "certification_level": "V1",
+      "allowed_use": "conditional local visual estimates and disclosed point-reference contrasts",
+      "excluded_use": "V3 accuracy claim,dense city instantaneous truth"
+    },
+    {
+      "product_id": "perks_Noce",
+      "certification_level": "V1",
+      "allowed_use": "conditional local visual estimates and disclosed point-reference contrasts",
+      "excluded_use": "V3 accuracy claim,dense city instantaneous truth"
+    },
+    {
+      "product_id": "perks_Tiber_challenge",
+      "certification_level": "Q",
+      "allowed_use": "failure/pairing challenge; displacement by frame index only",
+      "excluded_use": "physical or px/s velocity certified from6.95Hz"
+    },
+    {
+      "product_id": "sparse_reconstruction",
+      "certification_level": "R",
+      "allowed_use": "offline frozen sparse completion benchmark; history dev-only",
+      "excluded_use": "instrument truth,real-time prediction without causal redesign"
+    },
+    {
+      "product_id": "quality_failures",
+      "certification_level": "Q",
+      "allowed_use": "rejection,missingness,uncertainty limitations and failure research",
+      "excluded_use": "uncalibrated95%CI; geometry residual treated as displacement"
+    }
+  ],
+  "publication_readiness": "LIMITED_SCOPE_DATA_READY_FOR_SCALING; fullarchive/DataDescriptor still required",
+  "V2_V3_supported": false,
+  "temporal_details": [
+    {
+      "sequence": "liege_BU_P1_A1",
+      "window_s": 0.5,
+      "finite_vectors": 224579,
+      "analysis_vectors": 253000,
+      "coverage": 0.8876640316205534,
+      "low_support_retained": 51380
+    },
+    {
+      "sequence": "liege_BU_P1_A1",
+      "window_s": 1,
+      "finite_vectors": 115222,
+      "analysis_vectors": 126500,
+      "coverage": 0.9108458498023715,
+      "low_support_retained": 29934
+    },
+    {
+      "sequence": "liege_BU_P1_A1",
+      "window_s": 2,
+      "finite_vectors": 60144,
+      "analysis_vectors": 64400,
+      "coverage": 0.9339130434782609,
+      "low_support_retained": 18063
+    },
+    {
+      "sequence": "liege_BU_P1_A1",
+      "window_s": 5,
+      "finite_vectors": 24324,
+      "analysis_vectors": 25300,
+      "coverage": 0.9614229249011857,
+      "low_support_retained": 8145
+    },
+    {
+      "sequence": "liege_BU_P1_A1",
+      "window_s": 10,
+      "finite_vectors": 13464,
+      "analysis_vectors": 13800,
+      "coverage": 0.9756521739130435,
+      "low_support_retained": 4767
+    },
+    {
+      "sequence": "liege_BU_P1_A1",
+      "window_s": 60,
+      "finite_vectors": 2286,
+      "analysis_vectors": 2300,
+      "coverage": 0.9939130434782608,
+      "low_support_retained": 836
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "window_s": 0.5,
+      "finite_vectors": 95668,
+      "analysis_vectors": 330240,
+      "coverage": 0.2896923449612403,
+      "low_support_retained": 91335
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "window_s": 1,
+      "finite_vectors": 61177,
+      "analysis_vectors": 165120,
+      "coverage": 0.370500242248062,
+      "low_support_retained": 60452
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "window_s": 2,
+      "finite_vectors": 38160,
+      "analysis_vectors": 82560,
+      "coverage": 0.4622093023255814,
+      "low_support_retained": 38120
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "window_s": 5,
+      "finite_vectors": 19754,
+      "analysis_vectors": 33024,
+      "coverage": 0.5981710271317829,
+      "low_support_retained": 19754
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "window_s": 10,
+      "finite_vectors": 11686,
+      "analysis_vectors": 16512,
+      "coverage": 0.7077277131782945,
+      "low_support_retained": 11686
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "window_s": 60,
+      "finite_vectors": 2529,
+      "analysis_vectors": 2752,
+      "coverage": 0.918968023255814,
+      "low_support_retained": 2529
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "window_s": 0.5,
+      "finite_vectors": 253519,
+      "analysis_vectors": 330240,
+      "coverage": 0.7676810804263566,
+      "low_support_retained": 229355
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "window_s": 1,
+      "finite_vectors": 142511,
+      "analysis_vectors": 165120,
+      "coverage": 0.8630753391472868,
+      "low_support_retained": 134848
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "window_s": 2,
+      "finite_vectors": 77341,
+      "analysis_vectors": 82560,
+      "coverage": 0.9367853682170543,
+      "low_support_retained": 75557
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "window_s": 5,
+      "finite_vectors": 32551,
+      "analysis_vectors": 33024,
+      "coverage": 0.9856770833333334,
+      "low_support_retained": 32275
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "window_s": 10,
+      "finite_vectors": 16468,
+      "analysis_vectors": 16512,
+      "coverage": 0.9973352713178295,
+      "low_support_retained": 16418
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "window_s": 60,
+      "finite_vectors": 2752,
+      "analysis_vectors": 2752,
+      "coverage": 1.0,
+      "low_support_retained": 2752
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "window_s": 0.5,
+      "finite_vectors": 240182,
+      "analysis_vectors": 330240,
+      "coverage": 0.7272953003875969,
+      "low_support_retained": 181975
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "window_s": 1,
+      "finite_vectors": 134237,
+      "analysis_vectors": 165120,
+      "coverage": 0.8129663275193798,
+      "low_support_retained": 109645
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "window_s": 2,
+      "finite_vectors": 73837,
+      "analysis_vectors": 82560,
+      "coverage": 0.8943435077519379,
+      "low_support_retained": 64335
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "window_s": 5,
+      "finite_vectors": 31914,
+      "analysis_vectors": 33024,
+      "coverage": 0.9663880813953488,
+      "low_support_retained": 28983
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "window_s": 10,
+      "finite_vectors": 16339,
+      "analysis_vectors": 16512,
+      "coverage": 0.9895227713178295,
+      "low_support_retained": 15030
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "window_s": 60,
+      "finite_vectors": 2752,
+      "analysis_vectors": 2752,
+      "coverage": 1.0,
+      "low_support_retained": 2679
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "window_s": 0.5,
+      "finite_vectors": 168032,
+      "analysis_vectors": 330240,
+      "coverage": 0.5088178294573643,
+      "low_support_retained": 167861
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "window_s": 1,
+      "finite_vectors": 113239,
+      "analysis_vectors": 165120,
+      "coverage": 0.685798207364341,
+      "low_support_retained": 113234
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "window_s": 2,
+      "finite_vectors": 69014,
+      "analysis_vectors": 82560,
+      "coverage": 0.8359253875968993,
+      "low_support_retained": 69014
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "window_s": 5,
+      "finite_vectors": 31217,
+      "analysis_vectors": 33024,
+      "coverage": 0.9452822189922481,
+      "low_support_retained": 31217
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "window_s": 10,
+      "finite_vectors": 16233,
+      "analysis_vectors": 16512,
+      "coverage": 0.9831031976744186,
+      "low_support_retained": 16233
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "window_s": 60,
+      "finite_vectors": 2751,
+      "analysis_vectors": 2752,
+      "coverage": 0.9996366279069767,
+      "low_support_retained": 2751
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "window_s": 0.5,
+      "finite_vectors": 172755,
+      "analysis_vectors": 330240,
+      "coverage": 0.5231195494186046,
+      "low_support_retained": 172676
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "window_s": 1,
+      "finite_vectors": 121211,
+      "analysis_vectors": 165120,
+      "coverage": 0.734078246124031,
+      "low_support_retained": 121211
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "window_s": 2,
+      "finite_vectors": 75206,
+      "analysis_vectors": 82560,
+      "coverage": 0.9109253875968992,
+      "low_support_retained": 75206
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "window_s": 5,
+      "finite_vectors": 32804,
+      "analysis_vectors": 33024,
+      "coverage": 0.9933381782945736,
+      "low_support_retained": 32804
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "window_s": 10,
+      "finite_vectors": 16504,
+      "analysis_vectors": 16512,
+      "coverage": 0.999515503875969,
+      "low_support_retained": 16504
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "window_s": 60,
+      "finite_vectors": 2752,
+      "analysis_vectors": 2752,
+      "coverage": 1.0,
+      "low_support_retained": 2752
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "window_s": 0.5,
+      "finite_vectors": 273060,
+      "analysis_vectors": 330240,
+      "coverage": 0.8268531976744186,
+      "low_support_retained": 271573
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "window_s": 1,
+      "finite_vectors": 157454,
+      "analysis_vectors": 165120,
+      "coverage": 0.9535731589147287,
+      "low_support_retained": 157411
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "window_s": 2,
+      "finite_vectors": 82100,
+      "analysis_vectors": 82560,
+      "coverage": 0.9944282945736435,
+      "low_support_retained": 82100
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "window_s": 5,
+      "finite_vectors": 33021,
+      "analysis_vectors": 33024,
+      "coverage": 0.9999091569767442,
+      "low_support_retained": 33021
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "window_s": 10,
+      "finite_vectors": 16512,
+      "analysis_vectors": 16512,
+      "coverage": 1.0,
+      "low_support_retained": 16512
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "window_s": 60,
+      "finite_vectors": 2752,
+      "analysis_vectors": 2752,
+      "coverage": 1.0,
+      "low_support_retained": 2752
+    }
+  ],
+  "sparse_trials": 960,
+  "reason": "Physical provenance/time/units and reuse evidence evaluated by product scope; numerical targets are diagnostics, not global vetoes; no full production performed",
+  "zip_sha256": "b3d0c1f58bd25ad91692fcb36430f0a2792466d021cfbb8eb3c6d0e74295a7c8",
+  "zip_bytes": 996021004,
+  "isolated_python": true,
+  "production_imports": false
+}

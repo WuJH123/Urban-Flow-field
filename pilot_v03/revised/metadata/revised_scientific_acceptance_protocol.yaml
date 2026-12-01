@@ -1,0 +1,73 @@
+protocol_version: 'v0.3-revised-1'
+purpose: physical_identifiability_uncertainty_and_fitness_for_use
+authority: explicit_user_revision_2026_12_02
+historical_protocol: pilot_v03/metadata/acceptance_protocol_v03.yaml
+historical_results: preserve_without_overwrite
+mandatory:
+  - source_version_license_and_checksums
+  - reliable_time_basis_for_claimed_velocity
+  - source_scale_for_metric_variables
+  - correct_coordinate_units_and_directions
+  - distinguish_camera_pattern_material_motion
+  - match_reference_quantity_space_and_time
+  - missing_is_not_zero
+  - distinguish_estimation_simulation_and_reconstruction
+  - zero_target_leakage
+  - independently_recomputable_release
+  - claims_limited_to_actual_evidence
+diagnostics_not_universal_gates:
+  raw_reprojection_rmse_px: 2
+  distance_relative_error: 0.02
+  synthetic_bias_percent: 5
+  pixel_endpoint_error_px: 1
+  synthetic_endpoint_fraction: 0.7
+  spatial_coverage: 0.7
+  temporal_support: 0.8
+  core_spatial_coverage: 0.5
+  author_mean_relative_difference: 0.15
+  manual_trajectory_count: 60
+primary_temporal_product:
+  retain_all_locally_accepted_observations: true
+  mean_definition: duration_weighted_mean_of_observed_accepted_intervals_only
+  never_claim_full_window_population_mean_when_missing: true
+  numerical_comparison_epsilon: 1.0e-10
+  sensitivity_support_filters: [0.5, 0.7, 0.8, 0.9]
+  windows_s: [0.5, 1, 2, 5, 10, 60]
+  windows_reason: reuse_already_computed_frozen_levels_not_required_count
+  effective_samples:
+    method: pairwise_complete_acf_initial_positive_sequence
+    max_lag: 25
+    minimum_finite_for_estimation: 8
+    minimum_paired_at_lag: 4
+    clipping: '[1,N], negative-correlation gains not assumed'
+    interpretation: approximate_random_sampling_precision_conditional_on_stationarity_and_observability
+    not_total_measurement_uncertainty: true
+geometry:
+  fixed_translation_velocity_cancels: true
+  unknown_identity_or_water_plane_cannot_be_certified_by_mc: true
+  bootstrap_replicates: 200
+  seed: 20261202
+  assumed_pixel_perturbation_sd: [0.5, 1.0, 2.0]
+  perturbation_interpretation: sensitivity_scenarios_not_measured_covariance_or_95percent_CI
+  liege_water_height_offsets_m: [-0.01, -0.005, 0, 0.005, 0.01]
+  washtreet_water_height: NOT_IDENTIFIABLE_WITHOUT_CAMERA_HEIGHT_OR_3D_SURFACE
+classification:
+  V0: time_supported_pixel_motion
+  V1: source_scale_conditional_visual_velocity
+  V2: sufficiently_supported_metric_visual_velocity
+  V3: independent_instrument_supported_with_exact_validated_scope
+  R: explicit_reconstruction_inference
+  Q: quality_failure_and_unidentifiability
+source_scopes:
+  washtreet_W_A: conditional_source_rectification_inheritance_only
+  washtreet_W_B: diagnostic_until_control_identity_and_water_plane_resolved
+  liege: conditional_single_BU_P1_A1_only
+  perks_priority: [Bradano, Noce, Tiber_challenge]
+  tiber: frame_indexed_motion_and_Q_only_without_actual_acquisition_intervals
+decision_rules:
+  GO_FULL: all_declared_core_categories_supported_in_frozen_scope
+  GO_LIMITED: at_least_one_traceable_recomputable_product_has_nonempty_explicit_eligible_scope
+  GO_CONDITIONAL: only_candidate_scope_and_missing_irreplaceable_evidence
+  NO_GO: no_scientifically_reusable_increment_or_fatal_integrity_failure
+  instrument_and_second_facility_not_global_prerequisites: true
+  do_not_start_full_production_in_this_run: true

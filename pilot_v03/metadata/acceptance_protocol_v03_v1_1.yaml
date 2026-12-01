@@ -1,0 +1,33 @@
+original_protocol_sha256: 461f3aebd978177b0f5c1117fe4c7d30c51dc609fdee9059e825d9465c8fc8c8
+amendment_version: '1.1'
+reason: 'Primary Fudaa interface direction audit: S1down,S2up,S3left,S4right. Correct
+  horizontal rangeleft18right5. No camera/scale/threshold fitting.'
+evidence:
+- literature/fudaa_tracers_velocity_computation.md
+- calibration/liege/Fudaa_manual_image63.png
+thresholds:
+  reprojection_rmse_px: 2
+  independent_distance_relative: 0.02
+  support_fraction: 0.8
+  core_spatial_coverage: 0.5
+  synthetic_bias_percent: 5
+  synthetic_ee_1px_fraction: 0.7
+  synthetic_coverage: 0.7
+  source_mean_relative_error: 0.15
+  manual_trajectory_target: 60
+  sensor_error_threshold: null
+  sensor_threshold_reason: source instrument precision must be established; no assumed
+    precision
+unchanged_sources:
+- WASHTREET
+- Bodart
+- Perks
+validation_scope: same already exposed LiègeBU/P1/A1 historical regression; no new
+  unseen claim
+previous_results: audit/superseded_liege_search_order_v1
+manual_gate: User confirms no human annotations; remains BLOCKED
+mean_reference_statistic: EPE over finite accepted/reference matched vectors divided
+  by mean reference speed on exactly those vectors; coverage against full reference/analysis
+  reported separately; near-zero threshold1e-8, absolute error retained
+preregistration_limit: v02 and initial v03 Liege record already exposed; this is source-corrected
+  historical regression, not a new unseen validation claim

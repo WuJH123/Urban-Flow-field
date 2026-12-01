@@ -1,0 +1,8 @@
+{
+  "source_paper": "10.5194/gi-5-241-2016,p242",
+  "nominal_accuracy_m_s": 0.02,
+  "actual_run_calibration_certificate_available": false,
+  "current_manufacturer": "https://www.cae.it/upload/products/pdf/rvm20/Speed_surface_sensor_RVM20.pdf",
+  "full_comparison_error_budget": null,
+  "not_used_as_posthoc_acceptance_threshold": true
+}

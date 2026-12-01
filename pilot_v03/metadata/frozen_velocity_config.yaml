@@ -1,0 +1,27 @@
+version: 1
+chosen:
+  1:
+    initial_ia: 48
+    stride: 1
+    development_coverage: 0.2823764534883721
+    selection: maximum quality-accepted development coverage; no velocity reference
+      used
+  4:
+    initial_ia: 48
+    stride: 1
+    development_coverage: 0.1321220930232558
+    selection: maximum quality-accepted development coverage; no velocity reference
+      used
+development_end_s: 10
+source_reproduction: SOURCE_INSPIRED_REPRODUCTION
+source_preprocessing: Author preprocessed TIFFs inherited; cannot claim re-execution
+  of raw SLB/binarization
+overlap: 0.5
+window_deformation: coarse FFT predictor -> symmetric image deformation -> fine residual
+  FFT
+postfilter: 4sigma; normalized median epsilon=.15 threshold3; SNR1.05; FB1.5px; no
+  final-vector filling
+halo_px: 48
+code_sha256: f99d4c8fd0e871bc7122c5bbb16d7335f7fcbe6b1fbe9857c4f38abb29b009c3
+algorithm_sha256: 0951733b3cb06714b1544aaaf0f12c82043a68f823c6ca6effdde5794f78b260
+protocol_sha256: 461f3aebd978177b0f5c1117fe4c7d30c51dc609fdee9059e825d9465c8fc8c8

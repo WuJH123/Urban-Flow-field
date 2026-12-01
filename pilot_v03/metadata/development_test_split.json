@@ -1,0 +1,22 @@
+{
+  "washtreet_development": [
+    0,
+    10
+  ],
+  "washtreet_regression": [
+    10,
+    59.96
+  ],
+  "bodart_development": [
+    0,
+    2
+  ],
+  "bodart_regression": [
+    2,
+    6.6666667
+  ],
+  "perks_development": "Tiber/Bradano; fixed algorithm and source geometry, no reference-tuned scaling",
+  "perks_unseen": "Noce",
+  "manual_annotation": "all new independently reviewed tracks; not yet collected",
+  "same_simulation_all_visual_versions": true
+}

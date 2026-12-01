@@ -1,0 +1,10 @@
+{
+  "status": "PASS_LIMITED_V1_CANDIDATES; G5_BLOCKED",
+  "minimum_reliable_short_window_s": null,
+  "actual_support_s": 59.96,
+  "support_threshold": 0.8,
+  "human_reviewed_trajectories": 0,
+  "author_mean_only_cannot_validate_instantaneous": true,
+  "records": 36,
+  "exact_mean_window_unanchored": true
+}

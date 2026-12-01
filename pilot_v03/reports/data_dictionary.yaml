@@ -1,0 +1,59 @@
+version: '0.3'
+missing: NaN/null; tri-state-1UNKNOWN,0REJECT,1SCOPE_ACCEPT; never missing=0
+fields:
+  source_id: source dataset
+  source_version: fixed original version
+  source_doi: original DOI, not new data DOI
+  license: original and derivative licenses
+  facility_id: physical experimental facility
+  experiment_id: experiment
+  acquisition_id: independent acquisition
+  physical_group_id: shared hydrodynamic group, prevents same-video leakage
+  video_id: source video/mosaic
+  camera_id: camera or source author mosaic
+  coordinate_system_id: explicit axes and origin
+  pixel_x: source column px
+  pixel_y: source row px
+  world_x_m: source native world_x in m; V1 conditional
+  world_y_m: source native world_y in m; V1 conditional
+  t_start_s: actual pair/window start, stored t_start
+  t_end_s: actual end, t_end; no fabricated tail
+  time_basis: source relative frame time; absolute unknown
+  time_support_fraction: unique union duration / clipped actual window, support_fraction
+  spatial_support: final IA footprint and overlap, not independent node spacing
+  displacement_x_px: displacement[...,0], image-column positive
+  displacement_y_px: displacement[...,1], image-row positive
+  u_surface_m_s: velocity[...,0], conditionally scaled visual pattern; surface-material
+    identity unverified
+  v_surface_m_s: velocity[...,1], same scope; Liege paper axes swapped
+  geometry_certification: separate inherited W-A and failed raw W-B
+  motion_valid: motion_valid or valid; image algorithm QC only
+  observation_valid: -1 unknown physical prerequisites
+  water_mask_verified: -1 unknown,0outside,1 independently verified
+  reference_comparable: -1unknown or explicit source-specific operator scope
+  observation_type: D estimate, not instrument truth
+  reference_type: A instrument,Bvisual,Csimulation,Dinference
+  pairing_level: source-specific relative support, not blanket synchrony
+  certification_level: V0pixel,V1conditional,V2quality-verified,V3instrument-supported
+    scoped quantity
+  uncertainty_status: proxy/sensitivity, no uncalibrated probability
+  qc_flag: individual boolean reasons retained; no silent filling
+  in_analysis_domain: rectangle only
+  projection_finite: finite transformation only
+  geometry_certified: independent physical geometry gate
+  metric_velocity_eligible: geometry & material/water & motion criteria, false if
+    unknown
+  temporal_support_valid: union support>=.8
+  interpolation_mask: false native; predicted values explicit in reconstruction
+array_mapping:
+  world_x_m: world_x
+  world_y_m: world_y
+  t_start_s: t_start
+  t_end_s: t_end
+  time_support_fraction: support_fraction
+  u_surface_m_s: velocity component0
+  v_surface_m_s: velocity component1
+native_formats: WASHTREET Zarr,Liège/Bodart/Perks NPZ; exact per-product mapping in
+  catalog
+physical_claim: V1 is conditional estimate and not G5 accepted real short-window material
+  velocity

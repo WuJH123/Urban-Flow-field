@@ -1,0 +1,14 @@
+amendment_version: '1.2'
+previous_protocol: acceptance_protocol_v03_v1_1.yaml
+previous_sha256: eeace03bf98f7207dfcc3cf9cc55021ad4c066c3eeb17525720d912b405cf5d9
+change: Numeric comparison epsilon1e-10 for unchanged >=.8 temporal support gate
+reason: Exact20/25 acceptance was spuriously rejected as.79999999999998 at10s under
+  binary sums; actual finite-vector probe found mismatches between equivalent interval
+  implementations
+threshold: 0.8
+tolerance: 1.0e-10
+measurement_parameters_unchanged: true
+piv_native_vectors_unchanged: true
+old_new_boundary_evidence: audit/float_boundary_*.npz
+validation_scope: historical regression; no new unseen claim
+manual_reference: user explicitly confirmed0; G5BLOCKED

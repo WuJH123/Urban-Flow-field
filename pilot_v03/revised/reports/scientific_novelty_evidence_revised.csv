@@ -1,0 +1,5 @@
+﻿contribution,status,claim,evidence
+C1,SUPPORTED_LIMITED,"actual time-resolved conditional city visual velocities and observed-support statistics, notinstantaneoustruth",revised/velocity_fields;validation/time_retention_comparison.csv
+C2,SUPPORTED_LIMITED,same dictionary/scopedmeaning onWASHTREET andLiège; source-scale inheritance separatefromnewgeometry,metadata/data_dictionary.yaml;revised/reports/product_level_certification.csv
+C3,SUPPORTED_LIMITED,"actualerror distributions,conditionalgeometrypropagation,gaps/Neff/proxyquality; nofalseCI",revised/reports/*uncertainty_budget.csv;quality/native_vector_qc.zarr
+C4,SUPPORTED_LIMITED,"frozen observedvalues,target,masks,actualpredictions; actual changed-input recalculation",revised/reconstruction;revised/validation/sparse_incremental_recalculation.json

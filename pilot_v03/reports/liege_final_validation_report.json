@@ -1,0 +1,32 @@
+{
+  "status": "PASS_LIMITED",
+  "holdout_rmse_px": 3.375533345662538,
+  "p95_px": 5.025194444500256,
+  "max_px": 5.229208523103171,
+  "threshold_px": 2,
+  "geometry_certified": false,
+  "source_pixel_origin": "top-left verified by visible surveyed yellow targets, contrary to prose PDF",
+  "axis_mapping": "paperX=FudaaY,paperY=FudaaX",
+  "water_z_m": 0.1,
+  "model_scale": "laboratory model metres; no prototype rescaling",
+  "distance_validation": "no new independent distance",
+  "lens": "not independently calibrated",
+  "reference": "B same-view visual mean, not instrument",
+  "stopping_rule": "No velocity-tuned camera fit",
+  "actual_frames": 1375,
+  "pairs": 1374,
+  "actual_support_s": 54.96,
+  "mean_comparison": {
+    "n": 1450,
+    "epe": 0.002945947609282572,
+    "coverage": 0.6304347826086957,
+    "median_bias_percent": 0.10901061491010999,
+    "relative_vector_error": 0.014460372483591267,
+    "direction_deg": 0.7429700710417039
+  },
+  "method": "SOURCE_INSPIRED_NCC_IA20_SAleft18_right5_top18_bottom5_corr06to098",
+  "source_differences": "new 3D DLT raster not Fudaa engine; Gaussian peak fit and halo implementation explicit",
+  "full_reference_grid_points": 2300,
+  "geometry_pass": false,
+  "search_direction_evidence": "Official Fudaa manual image63: S1down,S2up,S3left,S4right; v1.1 correction preserves superseded results"
+}

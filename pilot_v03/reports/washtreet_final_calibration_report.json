@@ -1,0 +1,42 @@
+{
+  "status": "PASS_LIMITED_W_A_FAIL_W_B",
+  "controls": 27,
+  "training": 21,
+  "heldout": 6,
+  "holdout_rmse_px": 9.30845293950147,
+  "holdout_p95_px": 15.436846292874101,
+  "holdout_max_px": 17.962610259815815,
+  "world_holdout_rmse_m": 0.015580893306917384,
+  "radial_holdout_rmse_px": 7.696189485822783,
+  "threshold_px": 2,
+  "raw_certified": false,
+  "scope": {
+    "W_A": {
+      "status": "V1_AUTHOR_SCALE_INHERITED",
+      "scale_m_px": 0.001,
+      "shape": [
+        5827,
+        2101
+      ],
+      "reference_shape": [
+        181,
+        64
+      ],
+      "x_registration_max_error_m": 2.220446049250313e-16,
+      "y_registration_max_error_m": 8.881784197001252e-16,
+      "coordinate_mapping": "X=(source_column+1)*.001;Y=(source_row+1)*.001; u column-positive, v row-positive",
+      "global_axis_identity": "SOURCE_NATIVE_AXES; physical compass directions unverified",
+      "water_mask": "UNKNOWN",
+      "mosaic_seams": "unverified; ROI cannot certify all stitched boundaries",
+      "certified_raw_geometry": false
+    },
+    "W_B": {
+      "status": "FAIL",
+      "identity": "UNCONFIRMED",
+      "water_plane": "UNKNOWN",
+      "independent_distance": "MISSING"
+    },
+    "model_C": "NOT_APPLICABLE_NO_INDEPENDENT_HEIGHTS",
+    "stopping_rule": "No further model search; requires external identity/distance/water-plane evidence"
+  }
+}

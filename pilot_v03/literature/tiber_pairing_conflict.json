@@ -1,0 +1,14 @@
+{
+  "doi": "10.1029/2020WR027833",
+  "sections": [
+    "4.1",
+    "4.2",
+    "4.3"
+  ],
+  "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020WR027833",
+  "evidence": "Primary published reanalysis identifies Tiber nonfronto-parallel scale inconsistencies, variable acquisition frame intervals and radar support downstream/outside original field. Perks source workbook supplies an approximate in-image polygon; these source-support interpretations require reconciliation.",
+  "status": "SOURCE_CONFLICT_REQUIRES_RESOLUTION",
+  "request_status": "direct publisher HTTP403; primary article readable through web search/open",
+  "action": "Keep actual supplied polygon and source nominal6.95Hz, label resulting1.2135vs2.33 diagnostic. Do not recalibrate scale or select parameters using radar. No V3 acceptance.",
+  "independent_sensor_gate": "BLOCKED: no pre-frozen complete support/error budget or reconciled radar footprint"
+}

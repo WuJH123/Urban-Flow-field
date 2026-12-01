@@ -1,0 +1,117 @@
+utc: '2026-12-01T16:50:27Z'
+head: ebcc7ddb58ca6a6612b45dc75f24589abfb41829
+git_status: '?? configs/pilot_v03.yaml
+
+  ?? scripts/pilot_v03/'
+configuration:
+  version: '0.3'
+  freeze_commit_v02: ebcc7ddb58ca6a6612b45dc75f24589abfb41829
+  resources:
+    download_budget_gb: 5
+    workers: 2
+  development_interval_s:
+  - 0
+  - 10
+  historical_regression_test_interval_s:
+  - 10
+  - 59.96
+  windows_s:
+  - 0.5
+  - 1
+  - 2
+  - 5
+  - 10
+  - 60
+  thresholds:
+    reprojection_rmse_px: 2
+    independent_distance_relative: 0.02
+    support_fraction: 0.8
+    core_spatial_coverage: 0.5
+    synthetic_bias_percent: 5
+    synthetic_ee_1px_fraction: 0.7
+    synthetic_coverage: 0.7
+    source_mean_relative_error: 0.15
+    manual_trajectory_target: 60
+    sensor_error_threshold: null
+    sensor_threshold_reason: source instrument precision must be established; no assumed
+      precision
+  seeds:
+  - 20261201
+  - 20261202
+  retention:
+  - 0.1
+  - 0.2
+  - 0.5
+  - 0.8
+  washtreet:
+    tests:
+    - 1
+    - 4
+    fps: 25
+    scale_m_per_pixel: 0.001
+    rois:
+      regression:
+      - 666
+      - 2657
+      - 768
+      - 512
+      upstream:
+      - 450
+      - 850
+      - 768
+      - 512
+      downstream:
+      - 450
+      - 4400
+      - 768
+      - 512
+    candidates:
+    - - 32
+      - 1
+    - - 16
+      - 1
+    - - 48
+      - 1
+    - - 32
+      - 2
+    - - 32
+      - 4
+    - - 48
+      - 2
+    development_sample_pair_indices:
+    - 0
+    - 25
+    - 50
+    - 75
+    - 100
+    - 125
+    - 150
+    - 175
+    - 200
+    - 225
+    selection_rule: maximum quality-accepted domain coverage; no source-mean velocity
+      errors used
+    snr_min: 1.05
+    median_threshold: 3
+    median_epsilon_px: 0.15
+    sigma_limit: 4
+    fb_max_px: 1.5
+  perks:
+    heldout_acquisition: Noce
+    initial_window_px: 64
+    frame_stride: 1
+    point_radii_px:
+    - 16
+    - 32
+    - 64
+    primary_point_radius_px: 32
+protocol_version: 1
+historical_test: v0.2-exposed regression, not unseen
+manual_reference: requires actual independent human annotation; automated tracks cannot
+  pass G5
+decision: no full production in this run
+models:
+- A source projective
+- B radial sensitivity only without independent intrinsics
+- C only if independent height evidence exists
+source_error_selection_forbidden: true
