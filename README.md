@@ -56,3 +56,11 @@ Bodart 的参考保存作者 `ref_velNNNN` 索引；索引到视频时间、视�
 下一步依次核实几何标定、参考时间偏移、测量空间支持，再运行测速与分层误差分析；之后才能冻结稀疏观测协议。所有视觉变体应按同一物理实验分组，禁止相邻时间窗或共用模拟泄漏。
 
 GitHub 仅保存代码、研究框架与说明。原始数据和处理产物保存在本地，并由脚本重建，避免把 GB 级视频推入 Git。
+
+## HydroFlow-Bench v0.1 物理可行性 Pilot
+
+已新增并实际运行小范围科学数据试生产入口 `run_pilot.py`。本轮结论为 **GO_CONDITIONAL**，未通过全部独立物理验证，不启动全量科学数据生产。
+
+实际结果、阻塞原因及证据见 [执行报告](pilot_v01/validation/pilot_execution_report_zh.md)、[科学闸门](pilot_v01/validation/scientific_gate_report.json) 与 [运行说明](docs/pilot_v01_usage_zh.md)。Bodart 粒子局部试验通过内部数值门槛；Leitao 新测速的仪器验证仍受独立标定/同步/观测支持限制；WASHTREET 已生成两组短时候选流场，原始几何链和独立精度尚未通过。
+
+新增依赖单独记录在 `requirements-pilot.txt`。所有大型 Pilot 数据产物保存在本地 `pilot_v01/`，GitHub 仅发布代码、配置、测试、读取示例及脱敏报告。上文原始数据获取与预处理验收保留为历史阶段记录。

@@ -1,0 +1,13 @@
+{
+  "status": "BLOCKED",
+  "physical_velocity_published_as_observation": false,
+  "source_pixel_motion_produced": true,
+  "scenario_location": "diagnostics/perspective_plane_z0",
+  "reason": "water elevation unresolved; source camera matrix alone does not define physical surface displacement",
+  "source_pixel_roi": [
+    640,
+    600,
+    384,
+    256
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "status": "CANDIDATE_NOT_INDEPENDENTLY_REVIEWED",
+  "source_still": "pilot_v01/calibration/washtreet/3.3_Particles_80mmh_Cam2.tif",
+  "source_raw_clip": "pilot_v01/references/washtreet/raw/Particles_80mmh_Cam2_Calibration.MP4",
+  "raw_frame": {
+    "decoded_index": 0,
+    "pts": 0,
+    "time_base_num": 1,
+    "time_base_den": 90000,
+    "time_s": 0.0,
+    "packet_pts": 54000,
+    "packet_dts": 54000,
+    "packet_pos": 9989950,
+    "image_sha256": "7f1158683b3a0805e44e9a7a29974c7e1a5ba4fc1fc0e2c3bc004fcc31576814"
+  },
+  "source_scale": "survey coordinates in mm converted to m; never fit to velocity",
+  "survey_control_count": 20,
+  "heldout_control_count": 5,
+  "heldout_reprojection_rmse_px": 29.568578072996623,
+  "homography_photo_pixels_to_world_m": [
+    [
+      2.059840875191379e-05,
+      0.0006664366153643427,
+      -0.20820674128363723
+    ],
+    [
+      -0.0006672077544028539,
+      -0.0006683006591261787,
+      5.247911259632716
+    ],
+    [
+      -2.5038082621217698e-05,
+      -0.00015951543195148808,
+      1.0
+    ]
+  ],
+  "source_photo_to_video_homography": [
+    [
+      1.0001488572972583,
+      -0.00015132542625841258,
+      0.04672094364515264
+    ],
+    [
+      -1.1898463336021016e-05,
+      0.9998927136393925,
+      -0.45746699828722726
+    ],
+    [
+      2.949832035976286e-08,
+      3.194267542866993e-09,
+      1.0
+    ]
+  ],
+  "feature_matches": 242,
+  "feature_holdout_median_px": 0.8430152535438538,
+  "note": "raw test3 calibration clip is not dynamic test1/test4; this does not certify their raw-to-field chain or water height"
+}

@@ -1,0 +1,13 @@
+{
+  "decision": "GO_CONDITIONAL",
+  "allow_full_production": false,
+  "allow_targeted_followup": true,
+  "required_before_full": [
+    "independent city GCP geometry and clock anchors",
+    "radar measurement direction, footprint and temporal averaging support",
+    "Bodart v3 export time-boundary confirmation",
+    "perspective water-level evidence",
+    "reviewed water/occlusion/reflection masks",
+    "WASHTREET global image/reference registration and longer representative raw-video dynamic validation"
+  ]
+}

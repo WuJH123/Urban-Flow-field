@@ -1,0 +1,58 @@
+version: '0.1'
+seed: 20261201
+split:
+  development_end_s: 2.0
+  validation_start_s: 2.0
+  policy: temporal_within_one_simulation_only_no_cross_scene_generalization_claim
+bodart:
+  cases: [01_particles, 01_mesh, 02_cloudy]
+  world_roi: [23.0, 25.0, -1.0, 1.0]
+  methods: [openpiv, farneback]
+  window_case1: 60
+  overlap_case1: 0
+  window_case2: 32
+  overlap_case2: 16
+  stride_case1: 1
+  stride_case2: 2
+  case2_plane_z_candidates_m: [0.0, 0.25, 0.5]
+  case2_plane_status: NOT_IDENTIFIABLE
+  case2_rectified_m_per_pixel: 0.0115
+  signal_to_noise_min: 1.05
+  forward_backward_max_px: 2.0
+  farneback_image_scale: 1.0
+  reference_temporal_offset: 0
+  reference_temporal_status: SOURCE_SUPPORTED_FORWARD_INTERVAL_CONVENTION_WITH_BOUNDARY_CHECK_PENDING
+  sensitivity:
+    development_pair_indices: [0, 15, 30, 45]
+    frame_gaps: [1, 2, 3, 5]
+    windows: [48, 60, 64]
+    overlaps: [0.5, 0.75]
+leitao:
+  selected: [E1_Cam1, E1_Cam2, E6_Cam1]
+  motion_interval_s: [120.0, 122.0]
+  geometry_status: NOT_IDENTIFIABLE
+  synchronization_status: NOT_IDENTIFIABLE
+aggregation_windows_s: [0.5, 1.0, 2.0]
+sparse:
+  retention: [0.1, 0.2, 0.5, 0.8]
+  tasks: [random_space, spatial_block, temporal_gap, moving_fov]
+  methods: [idw, rbf, spacetime_idw]
+  reference_time_stride: 10
+  reference_spatial_stride: 2
+  time_metric_m_per_s: 1.0
+  neighbors: 24
+washtreet:
+  record: '3239401'
+  enabled: true
+  processed_frames_per_case: 51
+  selected_test_ids: [1, 4]
+  max_selected_member_bytes: 2500000000
+gates:
+  projection_roundtrip_max_px: 0.000001
+  source_gcp_max_px: 2.0
+  particle_median_abs_relative_bias_max: 0.05
+  particle_valid_coverage_min: 0.70
+  particle_epe_under_1px_fraction_min: 0.70
+  published_particle_median_rme_percent: 0.33
+  published_particle_epe_under_1px_fraction: 0.90
+  rationale: internal_pilot_thresholds_frozen_before_velocity_results_not_journal_standards

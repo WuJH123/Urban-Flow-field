@@ -1,0 +1,60 @@
+{
+  "gates": [
+    {
+      "id": "G0",
+      "status": "PASS",
+      "reason": "Pinned original inputs, source hashes, configuration and sample registry exist",
+      "evidence": "metadata/frozen_inputs.json"
+    },
+    {
+      "id": "G1",
+      "status": "BLOCKED",
+      "reason": "Same-decode PTS and orthographic calibration pass; perspective water plane, city geometry/capture clock and radar footprint remain unidentified",
+      "evidence": "calibration/geometry_validation.json"
+    },
+    {
+      "id": "G2",
+      "status": "PASS",
+      "reason": "Case1 particle numerical pilot thresholds passed under declared forward interval convention; exact original paper reproduction and v3 boundary convention not independently certified",
+      "evidence": "validation/pilot_metrics.csv"
+    },
+    {
+      "id": "G3",
+      "status": "BLOCKED",
+      "reason": "Leitao new estimates lack independently defined scale, sensor observation support and clock mapping. Published SSIV/radar comparison is descriptive only.",
+      "evidence": "validation/leitao_physical_report.json"
+    },
+    {
+      "id": "G4",
+      "status": "PASS",
+      "reason": "At least one candidate short window meets internal numerical criteria; WASHTREET temporal novelty remains candidate, not independently validated",
+      "evidence": "validation/time_product_metrics.csv"
+    },
+    {
+      "id": "G5",
+      "status": "PASS",
+      "reason": "Reference-only and visual end-to-end masked benchmarks run; prediction coverage and heldout counts reported. Single water component and one simulation only.",
+      "evidence": "reconstruction/sparse_metrics.csv"
+    },
+    {
+      "id": "G6",
+      "status": "PASS",
+      "reason": "Parquet/Zarr candidate products and independent reader are available; publication-ready status not implied",
+      "evidence": "release/data_product_inventory.csv"
+    },
+    {
+      "id": "G7",
+      "status": "PASS",
+      "reason": "Six computed-result figures including explicit blocked physical claims",
+      "evidence": "figures/"
+    },
+    {
+      "id": "G8",
+      "status": "PASS",
+      "reason": "Evidence-based production decision explicitly excludes full-scale production",
+      "evidence": "validation/next_stage_decision.json"
+    }
+  ],
+  "decision": "GO_CONDITIONAL",
+  "all_scientific_conditions_passed": false
+}

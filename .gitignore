@@ -4,3 +4,6 @@ data/
 outputs/
 *.part
 *.log
+.venv-pilot/
+pilot_v01/
+.pytest_cache/

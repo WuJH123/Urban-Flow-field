@@ -1,0 +1,15 @@
+{
+  "velocity": "candidate quality-filtered vector (u,v), m/s; NaN for invalid observations; geometry status mandatory",
+  "raw_velocity": "unfiltered direct visual motion transformed by declared camera geometry, m/s",
+  "displacement_px": "direct estimated image displacement, columns right and rows down, source or rectified pixels as declared",
+  "water_mask": "selected interior water analysis ROI; false outside does not establish semantic non-water",
+  "reference": "author synthetic simulation velocity sampled onto native measurement support; not an instrument observation",
+  "valid": "measurement quality mask, does not assert calibrated physical accuracy",
+  "time_coverage": "valid duration divided by window duration for each vector component; missing support preserved",
+  "world_x/world_y": "Bodart world coordinates in m; perspective height assumption mandatory",
+  "local_x_m/local_y_m": "WASHTREET relative image-plane metric coordinates; author global registration unresolved",
+  "match_snr": "cross-correlation peak-to-peak ratio, proxy only; undefined for Farneback",
+  "forward_backward_px": "forward/backward consistency at advected position, pixels; proxy only",
+  "temporal_std": "empirical short-sequence variability, never interpreted as turbulence intensity",
+  "decoder_time": "image-associated PTS times source stream time_base; not independently calibrated acquisition clock"
+}

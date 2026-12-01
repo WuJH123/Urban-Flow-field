@@ -1,0 +1,10 @@
+{
+  "physical_validation_passed": false,
+  "bodart_particle_numerical_pilot_passed": true,
+  "bodart_exact_paper_replication": false,
+  "bodart_time_alignment_certified": false,
+  "leitao_independent_new_measurement_validation_passed": false,
+  "washtreet_independent_physical_validation_passed": false,
+  "decision": "GO_CONDITIONAL",
+  "gate_report": "scientific_gate_report.json"
+}

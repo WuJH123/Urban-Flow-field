@@ -1,0 +1,2933 @@
+{
+  "software_products_verified": true,
+  "physical_validation_passed": false,
+  "allow_full_production": false,
+  "checks": [
+    {
+      "check": "frozen_configuration_matches",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/bodart/00_article_cases.zip",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/bodart/01_dev.zip",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/bodart/02_dataset.zip",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/bodart/README",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E1_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E1_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E1_Cam2.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E1_Cam2.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E2_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E2_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E3_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E3_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E4_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E4_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E4_Cam2.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E4_Cam2.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E5_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E5_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E6_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E6_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E7_Cam1.avi",
+      "passed": true
+    },
+    {
+      "check": "source_sha256:data/raw/leitao/E7_Cam1.txt",
+      "passed": true
+    },
+    {
+      "check": "reference_deduplication",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\farneback_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\farneback_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\farneback_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\farneback_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\openpiv_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\openpiv_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\openpiv_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test4\\openpiv_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\farneback_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\farneback_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\farneback_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\farneback_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\openpiv_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\openpiv_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\openpiv_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\washtreet_test1\\openpiv_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\farneback_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\farneback_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\farneback_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\farneback_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\openpiv_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\openpiv_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\openpiv_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\02_cloudy_pixel_motion\\openpiv_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\farneback_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\farneback_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\farneback_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\farneback_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\openpiv_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\openpiv_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\openpiv_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_particles\\openpiv_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\farneback_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\farneback_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\farneback_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\farneback_units",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\openpiv_nonempty",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\openpiv_invalid_remains_nan",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\openpiv_positive_time_support",
+      "passed": true
+    },
+    {
+      "check": "velocity_fields\\01_mesh\\openpiv_units",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_PTS_image_binding",
+      "passed": true
+    },
+    {
+      "check": "01_particles_PTS_image_binding",
+      "passed": true
+    },
+    {
+      "check": "02_cloudy_PTS_image_binding",
+      "passed": true
+    },
+    {
+      "check": "E1_Cam1_PTS_image_binding",
+      "passed": true
+    },
+    {
+      "check": "E1_Cam2_PTS_image_binding",
+      "passed": true
+    },
+    {
+      "check": "E6_Cam1_PTS_image_binding",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_moving_fov_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_random_space_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_spatial_block_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "reference_only_temporal_gap_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_moving_fov_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_random_space_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_spatial_block_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.1_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.1_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.1_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.1_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.1_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.1_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.2_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.2_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.2_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.2_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.2_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.2_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.5_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.5_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.5_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.5_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.5_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.5_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.8_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.8_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.8_rbf_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.8_rbf_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.8_spacetime_idw_holdout_disjoint",
+      "passed": true
+    },
+    {
+      "check": "visual_end_to_end_temporal_gap_0.8_spacetime_idw_unobserved_input_nan",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test4_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test4_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test4_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test4_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test4_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test4_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test1_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test1_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test1_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test1_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test1_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "washtreet_test1_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_particles_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_particles_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_particles_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_particles_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_particles_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_particles_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_velocity_0p5s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_velocity_1p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "01_mesh_velocity_2p0s.zarr_explicit_window_support",
+      "passed": true
+    },
+    {
+      "check": "96_sparse_experiments",
+      "passed": true
+    },
+    {
+      "check": "no_radar_circular_calibration",
+      "passed": true
+    },
+    {
+      "check": "city_metric_gate_blocked",
+      "passed": true
+    },
+    {
+      "check": "02_cloudy_farneback_pixel_motion_no_false_metric_units",
+      "passed": true
+    },
+    {
+      "check": "02_cloudy_openpiv_pixel_motion_no_false_metric_units",
+      "passed": true
+    },
+    {
+      "check": "E1_Cam1_pixel_motion_no_false_metric_units",
+      "passed": true
+    },
+    {
+      "check": "E1_Cam2_pixel_motion_no_false_metric_units",
+      "passed": true
+    },
+    {
+      "check": "E6_Cam1_pixel_motion_no_false_metric_units",
+      "passed": true
+    },
+    {
+      "check": "release_physical_validation.json",
+      "passed": true
+    },
+    {
+      "check": "release_scientific_gate_report.json",
+      "passed": true
+    },
+    {
+      "check": "release_next_stage_decision.json",
+      "passed": true
+    },
+    {
+      "check": "release_pilot_execution_report_zh.md",
+      "passed": true
+    },
+    {
+      "check": "release_data_dictionary.json",
+      "passed": true
+    },
+    {
+      "check": "release_source_provenance.json",
+      "passed": true
+    },
+    {
+      "check": "release_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:calibration/01z_ref_blender.dat",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:calibration/02z_GRP.dat",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:calibration/02z_ref_blender.dat",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:calibration/geometry_validation.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:calibration/perspective_plane_sensitivity.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/displacement_px/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/displacement_px/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/displacement_px/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/forward_backward_px/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/forward_backward_px/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/forward_backward_px/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/match_snr/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/match_snr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/match_snr/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/pixel_x/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/pixel_x/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/pixel_x/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/pixel_y/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/pixel_y/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/pixel_y/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/raw_velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/raw_velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/raw_velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/reference/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/reference/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/reference/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/reference_valid_mask/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/reference_valid_mask/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/reference_valid_mask/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/valid/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/valid/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/valid/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/water_mask/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/water_mask/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/water_mask/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/world_x/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/world_x/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/world_x/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/world_y/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/world_y/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/pairs.zarr/world_y/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/reference/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/reference/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/reference/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_0p5s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/reference/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/reference/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/reference/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_1p0s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/reference/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/reference/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/reference/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_2p0s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/temporal_std/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/temporal_std/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/temporal_std/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/valid_fraction/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/valid_fraction/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/valid_fraction/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles/openpiv/velocity_mean.zarr/velocity/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/01_particles_openpiv.parquet",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/bodart_reference.npz",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/displacement_px/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/displacement_px/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/displacement_px/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/local_x_m/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/local_x_m/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/local_x_m/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/local_y_m/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/local_y_m/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/local_y_m/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/match_snr/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/match_snr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/match_snr/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/valid/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/valid/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/valid/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/pairs.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_0p5s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_1p0s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1/openpiv/velocity_2p0s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1_farneback.parquet",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test1_openpiv.parquet",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/displacement_px/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/displacement_px/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/displacement_px/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/local_x_m/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/local_x_m/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/local_x_m/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/local_y_m/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/local_y_m/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/local_y_m/0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/match_snr/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/match_snr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/match_snr/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/valid/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/valid/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/valid/0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/pairs.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_0p5s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_1p0s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/.zgroup",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/.zmetadata",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/col/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/col/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/col/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/component/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/component/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/component/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/row/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/row/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/row/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/t_end/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/t_end/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/t_end/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/t_start/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/t_start/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/t_start/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/time/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/time/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/time/0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/time_coverage/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/time_coverage/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/time_coverage/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/velocity/.zarray",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/velocity/.zattrs",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4/openpiv/velocity_2p0s.zarr/velocity/0.0.0.0",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4_farneback.parquet",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data/washtreet_test4_openpiv.parquet",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data_dictionary.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:data_product_inventory.csv",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:LICENSING.md",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:masks/01_mesh_native_support.npz",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:masks/01_particles_native_support.npz",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:masks/02_cloudy_native_support.npz",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:masks/mask_registry.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:next_stage_decision.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:physical_validation.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:pilot_execution_report_zh.md",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:README.md",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:scientific_gate_report.json",
+      "passed": true
+    },
+    {
+      "check": "release_sha256:source_provenance.json",
+      "passed": true
+    },
+    {
+      "check": "six_figures_svg",
+      "passed": true
+    },
+    {
+      "check": "six_figures_pdf",
+      "passed": true
+    },
+    {
+      "check": "six_figures_png",
+      "passed": true
+    },
+    {
+      "check": "physical_not_falsely_passed",
+      "passed": true
+    }
+  ],
+  "check_count": 731,
+  "decision": "GO_CONDITIONAL"
+}

@@ -1,0 +1,9 @@
+﻿sequence,frame_start,frame_end,median_displacement_px,p95_displacement_px,roi,units
+01_particles,0,1,4.405421350384131e-05,0.0008523588185198605,source top4percent static bank candidate,source pixels
+01_particles,20,21,4.761201489600353e-05,0.0005238746525719762,source top4percent static bank candidate,source pixels
+01_particles,40,41,4.761201489600353e-05,0.0005238746525719762,source top4percent static bank candidate,source pixels
+01_particles,60,61,4.7609504690626636e-05,0.0005238746525719762,source top4percent static bank candidate,source pixels
+01_mesh,0,1,4.6410568756982684e-05,0.00026126517332158983,source top4percent static bank candidate,source pixels
+01_mesh,20,21,1.6246118339502402e-10,3.9248032408067957e-05,source top4percent static bank candidate,source pixels
+01_mesh,40,41,1.6246118339502402e-10,3.9248032408067957e-05,source top4percent static bank candidate,source pixels
+01_mesh,60,61,1.6246118339502402e-10,3.9248032408067957e-05,source top4percent static bank candidate,source pixels

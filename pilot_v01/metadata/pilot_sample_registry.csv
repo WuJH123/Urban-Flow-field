@@ -1,0 +1,7 @@
+﻿id,source,dataset,independence_group,selection,split,exclusion
+01_particles,data/extracted/bodart/00_article_cases/00_article_cases/01_particles.mp4,bodart,single_simulation,source paper case,within_sequence_time_dev_0_2s_test_2_6p67s,none
+01_mesh,data/extracted/bodart/00_article_cases/00_article_cases/01_mesh.mp4,bodart,single_simulation,source paper case,within_sequence_time_dev_0_2s_test_2_6p67s,none
+02_cloudy,data/extracted/bodart/00_article_cases/00_article_cases/02_cloudy.mp4,bodart,single_simulation,source paper case,within_sequence_time_dev_0_2s_test_2_6p67s,none; perspective plane unresolved
+E1_Cam1,data/raw/leitao/E1_Cam1.avi,leitao,E1,geometry and sensor feasibility audit,diagnostic_only_no_tuning,metric validation blocked if geometry or observation support absent
+E1_Cam2,data/raw/leitao/E1_Cam2.avi,leitao,E1,geometry and sensor feasibility audit,diagnostic_only_no_tuning,metric validation blocked if geometry or observation support absent
+E6_Cam1,data/raw/leitao/E6_Cam1.avi,leitao,E6,geometry and sensor feasibility audit,diagnostic_only_no_tuning,metric validation blocked if geometry or observation support absent
