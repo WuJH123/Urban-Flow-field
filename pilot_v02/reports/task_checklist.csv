@@ -1,0 +1,14 @@
+﻿task,status,outcome
+P00,PASS,v0.1 immutable inventory and environment frozen
+P01,PASS,v0.1 metrics/ZIP independently audited
+P02,PASS_LIMITED,expanded/native/source-parameter baseline and perspective downgrade computed
+P03,FAIL,same-condition Cam1 control holdout exceeds2px; no certification
+P04,PASS_LIMITED,"two1500-frame experiments,3ROIs,2methods,6windows; support limits explicit"
+P05,BLOCKED,Leitao and USGS new instrument pairing unresolved
+P06,PASS_LIMITED,synthetic risk/coverage calibrated; real transfer/CI unvalidated
+P07,PASS_LIMITED,COMPUTED_CONDITIONAL_SINGLE_SUBVIEW
+P08,PASS_LIMITED,3360 reproducible frozen sparse trials; topology/cross-simulation claims excluded
+P09,PASS,typed native/window/reference/evidence products and source licenses
+P10,PASS,six-source competitor matrix and C1-C4 measured increments
+P11,PASS,8actual SVG/PDF/600dpi PNG figures with caveats
+P12,PASS,independent local and standalone extracted package verification

@@ -7,3 +7,4 @@ outputs/
 .venv-pilot/
 pilot_v01/
 .pytest_cache/
+/pilot_v02/

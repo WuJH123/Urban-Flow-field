@@ -64,3 +64,11 @@ GitHub 仅保存代码、研究框架与说明。原始数据和处理产物保�
 实际结果、阻塞原因及证据见 [执行报告](pilot_v01/validation/pilot_execution_report_zh.md)、[科学闸门](pilot_v01/validation/scientific_gate_report.json) 与 [运行说明](docs/pilot_v01_usage_zh.md)。Bodart 粒子局部试验通过内部数值门槛；Leitao 新测速的仪器验证仍受独立标定/同步/观测支持限制；WASHTREET 已生成两组短时候选流场，原始几何链和独立精度尚未通过。
 
 新增依赖单独记录在 `requirements-pilot.txt`。所有大型 Pilot 数据产物保存在本地 `pilot_v01/`，GitHub 仅发布代码、配置、测试、读取示例及脱敏报告。上文原始数据获取与预处理验收保留为历史阶段记录。
+
+## HydroFlow-Bench v0.2 完整时序 Pilot
+
+新增实际运行入口 `run_pilot_v02.py`，保留v0.1全部历史成果。WASHTREET两组1500帧序列各处理三块固定区域，生成相邻帧向量和0.5/1/2/5/10/60秒产品；增加Bodart Case1源参数750点基线、高程先验条件敏感性、Liège单一街段55秒结果、USGS替代参考审查及3360组可复算稀疏试验。
+
+本轮仍为 **GO_CONDITIONAL**：同工况WASHTREET原始几何未过内部门槛，独立视觉—仪器配对仍阻塞；作者视觉均值、模拟参考和新视觉估计分开标记。参考原点冲突、低覆盖及拒测均保留实际证据，不把工程复算通过当成物理验证通过。
+
+见[运行与读取示例](docs/pilot_v02_usage_zh.md)及本地 `pilot_v02/reports/`。派生数据和独立复算候选ZIP保存在本地 `pilot_v02/`；GitHub只提交代码、配置、测试、说明及小型验收记录。新代码许可见 `LICENSE-v0.2.txt`，派生数据许可及原作者引用保存在候选包中。

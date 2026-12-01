@@ -1,0 +1,43 @@
+{
+  "trials": 3360,
+  "mask_files": 480,
+  "distinct_mask_arrays": 370,
+  "seeds": [
+    20261201,
+    20261202,
+    20261203,
+    20261204,
+    20261205
+  ],
+  "retention": [
+    0.1,
+    0.2,
+    0.5,
+    0.8
+  ],
+  "contexts": [
+    "01_particles_expanded_A",
+    "01_particles_expanded_B",
+    "01_mesh_expanded_A",
+    "01_mesh_expanded_B",
+    "washtreet_test1_visual_holdout",
+    "washtreet_test4_visual_holdout"
+  ],
+  "physical_simulations": 1,
+  "real_experiments": 2,
+  "seed_variation": "random nodes; random block orientation/position; random gap start; random FOV direction/offset",
+  "temporal_mode": "offline_bidirectional",
+  "historical_mean": "development_only_no_test_mean",
+  "rbf": {
+    "kernel": "thin_plate_spline",
+    "smoothing": 1e-07,
+    "neighbors": 24,
+    "coordinate_normalization": "center and observed per-axis range",
+    "rank_tolerance": 1e-08,
+    "finite_output_guard": "max abs prediction <=100*max abs observed velocity; otherwise explicit IDW fallback",
+    "guard_uses_test_reference": false
+  },
+  "topology_status": "UNVERIFIED_obstacles_not_encoded_no_topology_claim",
+  "confidence_intervals": "not_calibrated",
+  "cache_warning": "resume only under unchanged context/config; CLI signatures enforce invalidation"
+}

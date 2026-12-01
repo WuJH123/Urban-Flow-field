@@ -1,0 +1,80 @@
+{
+  "gates": [
+    {
+      "gate": "G0",
+      "status": "PASS",
+      "reason": "Original source DOI/version and SHA/CRC inventories retained; ranged ZIP extraction verifies member CRC, not whole archive MD5.",
+      "evidence": "sources/washtreet/frame_inventory.parquet; metadata/source_licenses.json"
+    },
+    {
+      "gate": "G1",
+      "status": "PARTIAL",
+      "reason": "Source-local time chains explicit; 1500 frames provide59.96s pair support. Source reference field convention and instrument clock remain conditional.",
+      "evidence": "metadata/product_catalog.csv; validation/perspective_reference_status.json"
+    },
+    {
+      "gate": "G2",
+      "status": "FAIL",
+      "reason": "Test4 Cam1 held-out reprojection RMSE=9.30845293950147px exceeds2px. Author-rectified1mm path is inherited and explicitly restricted; raw chain is not certified.",
+      "evidence": "calibration/washtreet/test4_cam1_control_hypothesis.json; calibration/washtreet/test4_radial_sensitivity.json"
+    },
+    {
+      "gate": "G3",
+      "status": "PASS_LIMITED",
+      "reason": "Local regression remains reproducible and expanded OpenPIV is evaluated. Source Case1 NCC uses750points andcorr>.85; particle filtered coverage=0.6860380952380952 must be read against70% internal coverage gate. Native perspective is px/s; source elevation statistics support conditional SI sensitivity only.",
+      "evidence": "validation/bodart_source_parameter_baseline.csv; validation/perspective_height_evidence_update.json"
+    },
+    {
+      "gate": "G4",
+      "status": "PASS_LIMITED",
+      "reason": "Two complete nominal60s source sequences, three ROIs each, six aggregation windows and author mean comparison computed; low retained areas and inherited/provisional geometry limit interpretation.",
+      "evidence": "benchmark/time_product_increment.csv; validation/washtreet_author_mean_comparison.csv"
+    },
+    {
+      "gate": "G5",
+      "status": "BLOCKED",
+      "reason": "No new visual record establishes independent instrument geometry, time and footprint simultaneously. USGS fallback metadata/video and radar examined; not synchronous city shallow-flow validation.",
+      "evidence": "validation/instrument_reference_status.json; references/usgs_file_inventory.csv"
+    },
+    {
+      "gate": "G6",
+      "status": "PASS_LIMITED",
+      "reason": "Synthetic held-out risk/coverage, high-coverage failure cases and explicit abstention computed. Transfer to real-water physical risk and statistical CIs unvalidated.",
+      "evidence": "uncertainty/quality_comparison.csv; uncertainty/risk_coverage.csv"
+    },
+    {
+      "gate": "G7",
+      "status": "PASS_LIMITED",
+      "reason": "3360 actual reference/visual sparse trials with exact heldout masks and predictions; one simulation, unverified obstacle topology, offline temporal interpolation.",
+      "evidence": "reconstruction/protocol.json; reconstruction/sparse_metrics.csv"
+    },
+    {
+      "gate": "G8",
+      "status": "PASS_LIMITED",
+      "reason": "Second-facility outcome: COMPUTED_CONDITIONAL_SINGLE_SUBVIEW. Different camera viewpoints are never merged into a synchronous field.",
+      "evidence": "validation/cross_facility_validation_report.json"
+    },
+    {
+      "gate": "G9",
+      "status": "PASS",
+      "reason": "Standalone extracted-ZIP hash and numeric recomputation PASS. Reproducibility is separate from physical validity.",
+      "evidence": "validation/release_reverification.json (external final-package receipt)"
+    }
+  ],
+  "strict_pass": 2,
+  "limited_pass": 5,
+  "failed": 1,
+  "blocked": 1,
+  "partial": 1,
+  "pending": 0,
+  "blocked_counted_as_pass": false,
+  "decision": "GO_CONDITIONAL",
+  "engineering_status": "PASS",
+  "scientific_status": "PARTIAL_WITH_GEOMETRY_FAILURE_AND_INSTRUMENT_BLOCK",
+  "data_maturity": "CONDITIONAL_CANDIDATE_NOT_VALIDATED",
+  "allow_unconditional_scale_up": false,
+  "allowed_scope": "continue bounded author-rectified visual products and qualified synthetic benchmarks; retain unknown/failed regions",
+  "not_allowed": "full physically certified city velocity production, real moving-camera reconstruction, cross-hydrodynamic-generalization or calibrated95%CI claims",
+  "reason": "New time-resolved products and reproducible sparse tasks exist, but raw geometry/instrument pairing and cross-facility certification have critical gaps.",
+  "scientific_data_ready": false
+}

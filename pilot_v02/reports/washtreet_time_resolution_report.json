@@ -1,0 +1,584 @@
+{
+  "experiments": 2,
+  "unique_frames": 3000,
+  "products": [
+    {
+      "sequence": "washtreet_test1_downstream",
+      "method": "farneback",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 1.0,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test1_downstream",
+      "method": "openpiv",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.16638870358016455,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.05546875,
+          "median_support_fraction": 0.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.027777777777777776,
+          "median_support_fraction": 0.0560000017285347
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.049305555555555554,
+          "median_support_fraction": 0.03999999910593033
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.04652777777777778,
+          "median_support_fraction": 0.03999999910593033
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.03732638888888889,
+          "median_support_fraction": 0.04800000041723251
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 0.020833333333333332,
+          "median_support_fraction": 0.05637091398239136
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "method": "farneback",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.9996664442961974,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test1_regression",
+      "method": "openpiv",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.5799004892150322,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.4001736111111111,
+          "median_support_fraction": 0.6800000071525574
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.3680555555555556,
+          "median_support_fraction": 0.6620000004768372
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.3940972222222222,
+          "median_support_fraction": 0.6399999856948853
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.3923611111111111,
+          "median_support_fraction": 0.6600000262260437
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.3776041666666667,
+          "median_support_fraction": 0.656000018119812
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 0.3333333333333333,
+          "median_support_fraction": 0.6871247291564941
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "method": "farneback",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 1.0,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test1_upstream",
+      "method": "openpiv",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.6113589615299089,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.4348958333333333,
+          "median_support_fraction": 0.7200000286102295
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.390625,
+          "median_support_fraction": 0.6840000152587891
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.42256944444444444,
+          "median_support_fraction": 0.7200000286102295
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.4125,
+          "median_support_fraction": 0.699999988079071
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.4071180555555556,
+          "median_support_fraction": 0.6800000071525574
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 0.34375,
+          "median_support_fraction": 0.5787191390991211
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "method": "farneback",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.9516552701801201,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.9540798611111111,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.9965277777777778,
+          "median_support_fraction": 0.9559999704360962
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.9793402777777778,
+          "median_support_fraction": 0.9599999785423279
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.9916666666666667,
+          "median_support_fraction": 0.9599999785423279
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.9965277777777778,
+          "median_support_fraction": 0.9599999785423279
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 0.9556370973587036
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test4_downstream",
+      "method": "openpiv",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.33263842561707807,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.06979166666666667,
+          "median_support_fraction": 0.2800000011920929
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.012152777777777778,
+          "median_support_fraction": 0.3140000104904175
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.044270833333333336,
+          "median_support_fraction": 0.2800000011920929
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.021527777777777778,
+          "median_support_fraction": 0.30000001192092896
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.012152777777777778,
+          "median_support_fraction": 0.30799999833106995
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 0.010416666666666666,
+          "median_support_fraction": 0.3165443539619446
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "method": "farneback",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.9553799755392484,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.9558159722222223,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 0.9639999866485596
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.9776041666666667,
+          "median_support_fraction": 0.9599999785423279
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.9899305555555555,
+          "median_support_fraction": 0.9599999785423279
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.9973958333333334,
+          "median_support_fraction": 0.9679999947547913
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 0.9659773111343384
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test4_regression",
+      "method": "openpiv",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.3612269290638203,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.07230902777777778,
+          "median_support_fraction": 0.3199999928474426
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.0,
+          "median_support_fraction": 0.3959999978542328
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.03697916666666667,
+          "median_support_fraction": 0.36000001430511475
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.015277777777777777,
+          "median_support_fraction": 0.3799999952316284
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.003472222222222222,
+          "median_support_fraction": 0.3919999897480011
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 0.0,
+          "median_support_fraction": 0.3952634930610657
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "method": "farneback",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.9822590060040026,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.9914930555555556,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 0.9879758954048157
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.9986111111111111,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 1.0
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 0.984000027179718
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 1.0,
+          "median_support_fraction": 0.9866577982902527
+        }
+      ]
+    },
+    {
+      "sequence": "washtreet_test4_upstream",
+      "method": "openpiv",
+      "source_frames": 1500,
+      "pairs": 1499,
+      "nominal_exposure_s": 60,
+      "measured_pair_support_s": 59.96,
+      "unmeasured_tail_s": 0.04,
+      "pair_valid_fraction": 0.6217825772737381,
+      "windows": [
+        {
+          "window": "window_0.5s",
+          "count": 120,
+          "finite_fraction": 0.3723958333333333,
+          "median_support_fraction": 0.7200000286102295
+        },
+        {
+          "window": "window_10s",
+          "count": 6,
+          "finite_fraction": 0.2586805555555556,
+          "median_support_fraction": 0.7279999852180481
+        },
+        {
+          "window": "window_1s",
+          "count": 60,
+          "finite_fraction": 0.34600694444444446,
+          "median_support_fraction": 0.7200000286102295
+        },
+        {
+          "window": "window_2s",
+          "count": 30,
+          "finite_fraction": 0.31354166666666666,
+          "median_support_fraction": 0.699999988079071
+        },
+        {
+          "window": "window_5s",
+          "count": 12,
+          "finite_fraction": 0.2821180555555556,
+          "median_support_fraction": 0.7200000286102295
+        },
+        {
+          "window": "window_60s",
+          "count": 1,
+          "finite_fraction": 0.3020833333333333,
+          "median_support_fraction": 0.7374916672706604
+        }
+      ]
+    }
+  ],
+  "quality_support_threshold": 0.8,
+  "mean_reference_is_not_instantaneous_truth": true
+}

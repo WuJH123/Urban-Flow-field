@@ -1,0 +1,77 @@
+{
+  "status": "PARTIAL_CORRUPT_PACKETS_SKIPPED_WITH_GAPS",
+  "corrupt_packet_count": 10,
+  "records": [
+    {
+      "source": "data/raw/leitao/E1_Cam1.avi",
+      "packet_pts": 1,
+      "packet_dts": 0,
+      "packet_position": 334,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E1_Cam1.avi",
+      "packet_pts": 2,
+      "packet_dts": 1,
+      "packet_position": 368,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E1_Cam1.avi",
+      "packet_pts": 53,
+      "packet_dts": 52,
+      "packet_position": 475312,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E1_Cam1.avi",
+      "packet_pts": 54,
+      "packet_dts": 53,
+      "packet_position": 475346,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E5_Cam1.avi",
+      "packet_pts": 1,
+      "packet_dts": 0,
+      "packet_position": 334,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E5_Cam1.avi",
+      "packet_pts": 2,
+      "packet_dts": 1,
+      "packet_position": 368,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E5_Cam1.avi",
+      "packet_pts": 53,
+      "packet_dts": 52,
+      "packet_position": 454048,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E5_Cam1.avi",
+      "packet_pts": 54,
+      "packet_dts": 53,
+      "packet_position": 454082,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E7_Cam1.avi",
+      "packet_pts": 1,
+      "packet_dts": 0,
+      "packet_position": 334,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    },
+    {
+      "source": "data/raw/leitao/E7_Cam1.avi",
+      "packet_pts": 2,
+      "packet_dts": 1,
+      "packet_position": 368,
+      "error": "[Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'"
+    }
+  ],
+  "policy": "never fabricate/repeat missing frames; reset tracking/intensity continuity after corrupt packets; retain actual same-decode frame PTS"
+}

@@ -1,0 +1,11 @@
+{
+  "decision": "GO_CONDITIONAL",
+  "engineering_status": "PASS",
+  "scientific_status": "PARTIAL_WITH_GEOMETRY_FAILURE_AND_INSTRUMENT_BLOCK",
+  "data_maturity": "CONDITIONAL_CANDIDATE_NOT_VALIDATED",
+  "allow_unconditional_scale_up": false,
+  "allowed_scope": "continue bounded author-rectified visual products and qualified synthetic benchmarks; retain unknown/failed regions",
+  "not_allowed": "full physically certified city velocity production, real moving-camera reconstruction, cross-hydrodynamic-generalization or calibrated95%CI claims",
+  "reason": "New time-resolved products and reproducible sparse tasks exist, but raw geometry/instrument pairing and cross-facility certification have critical gaps.",
+  "scientific_data_ready": false
+}

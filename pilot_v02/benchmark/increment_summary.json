@@ -1,0 +1,15 @@
+{
+  "real_experiments": 2,
+  "real_region_sequences": 6,
+  "source_frames_unique": 3000,
+  "pair_intervals_unique": 2998,
+  "roi_pairs": 8994,
+  "algorithm_roi_pairs": 17988,
+  "new_window_fields": 2748,
+  "valid_window_vectors": 159542,
+  "sparse_trials": 3360,
+  "independent_hydrodynamic_simulations": 1,
+  "city_facilities_processed": 2,
+  "cross_facility_additional_experiments": 1,
+  "independent_city_facilities_verified": false
+}

@@ -1,0 +1,16 @@
+{
+  "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022WR032251",
+  "section": "2.5, reported mesh water levels",
+  "source_mean_water_z_m": 0.428,
+  "source_range_m": [
+    0.407,
+    0.447
+  ],
+  "source_standard_deviation_m": 0.0095,
+  "source_version_bridge": "v3 README states same fluid simulation as article; world vertical origin agrees with camera/domain and GRP metadata",
+  "status": "MEAN_AND_RANGE_SOURCE_SUPPORTED_TIME_RESOLVED_Z_NOT_IDENTIFIED",
+  "height_values_selected_before_error_evaluation": true,
+  "what_changed": "Full primary methods confirm elevation statistics exist; earlier statement that no elevation information exists is superseded. Exact Z(x,y,t) remains absent from small video package.",
+  "physical_claim": "SI estimates are conditional on flat source mean plane; range is sensitivity, not confidence interval. Main perspective benchmark remains native image space.",
+  "raw_large_simulation_downloaded": false
+}

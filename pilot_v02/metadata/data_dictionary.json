@@ -1,0 +1,44 @@
+{
+  "evidence_class": {
+    "A": "independent physical instrument",
+    "B": "verified visual/trajectory reference; inherited author visual mean explicitly qualified",
+    "C": "numerical simulation reference",
+    "D": "new visual estimate or reconstructed inference"
+  },
+  "pairing_class": {
+    "S1": "same location, synchronous, same physical quantity",
+    "S2": "synchronous but different spatial/temporal support",
+    "S3": "same steady condition, non-synchronous",
+    "S4": "independent repeat under same condition",
+    "S5": "no reliable physical pairing"
+  },
+  "L0": "immutable externally archived original media, source SHA/CRC and DOI inventory; not duplicated in candidate ZIP",
+  "L1": "camera/scale/time metadata and explicit non-identifiability",
+  "L2": "native vectors and quality masks; missing values remain NaN",
+  "L3": "duration-weighted windows with finite support, count and exact start/end",
+  "L4": "references, sparse masks/observations/predictions and error recomputation arrays",
+  "L5": "reports, metrics, figures, manifest and independent verifier",
+  "velocity": "estimated water-surface pattern motion; no depth-average coefficient or mass-conservation claim",
+  "valid": "engineering visual QC accepted; does not prove independent physical accuracy",
+  "analysis_domain": "declared rectangle; not a manually verified water/obstacle/occlusion segmentation",
+  "support_fraction": "finite contributing interval duration divided by actual clipped window duration",
+  "reference": "simulation velocity interpolated spatially to native centers where present; temporal convention explicitly conditional",
+  "raw_velocity": "unfiltered visual estimates, including failed or invalid measurements",
+  "uncertainty": "quality proxies, not calibrated confidence intervals",
+  "coordinate_status": "processed WASHTREET coordinate mapping derived from author grid dimensions and one-based centering; raw homography independent certification separate",
+  "calibrated_acceptance": "-1: no validated transfer/risk calibration,0: development-calibrated rule abstains,1: rule accepts. This does not define a statistical confidence interval. Visual-QC velocity fields and window products retain their original visual masks; inspect this separate risk flag.",
+  "semantic_mask_encoding": "-1 unknown,0 rejection/outside,1 scope-qualified acceptance; raw_motion_valid is not physical velocity_valid",
+  "semantic_masks": [
+    "water_mask",
+    "static_background_mask",
+    "tracer_mask",
+    "reflection_mask",
+    "occlusion_mask",
+    "valid_geometry_mask",
+    "raw_motion_valid_mask",
+    "velocity_valid_mask",
+    "reference_valid_mask",
+    "interpolation_mask"
+  ],
+  "relative_errors": "reference speed <=1e-8 excluded from relative magnitude; direction requires both speeds>1e-8; absolute EPE retains zero-speed references"
+}

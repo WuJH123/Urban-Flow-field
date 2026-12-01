@@ -1,0 +1,5 @@
+﻿claim,status,new_content,evidence,unsupported
+C1,CONDITIONAL,"6 region sequences from 2 experiments, 1500 frames each, 1499 pairs per region",metadata/product_catalog.csv; benchmark/time_product_increment.csv,independent instantaneous water velocity accuracy and all-area observability
+C2,PARTIAL,"native units, coordinate provenance, exposure support and source grouping standardized",metadata/data_dictionary.json; metadata/product_catalog.csv,independent raw geometry for all datasets; cross-facility physical scale certification
+C3,PARTIAL,held-out synthetic risk-coverage and explicit abstention for high-risk texture,uncertainty/quality_comparison.csv; uncertainty/risk_coverage.csv,calibrated statistical confidence intervals or verified real-water risk transfer
+C4,SUPPORTED_LIMITED,"3360 actual trials, 5 seeds, four rates, four mechanisms, seven baselines; exact masks and predictions",reconstruction/protocol.json; reconstruction/sparse_metrics.csv,"cross-simulation hydrodynamic generalization, true moving-camera reconstruction or certified road topology"

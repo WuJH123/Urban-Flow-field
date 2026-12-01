@@ -1,0 +1,33 @@
+{
+  "engineering_status": "PASS",
+  "checks": 51765,
+  "check_groups": {
+    "manifest": 25517,
+    "sparse": 21713,
+    "mean": 24,
+    "legacy": 8,
+    "bodart_baseline": 36,
+    "perspective": 24,
+    "bodart_levels": 24,
+    "temporal": 352,
+    "field": 78,
+    "catalog": 44,
+    "coordinates": 22,
+    "window": 3402,
+    "masks": 484,
+    "quality": 8,
+    "geometry": 2,
+    "liege": 3,
+    "features": 24
+  },
+  "failures": [],
+  "physical_validation_passed": false,
+  "physical_status": "Read scientific gates; numerical reproducibility does not establish physical validity.",
+  "standalone": true,
+  "returncode": 0,
+  "zip_sha256": "b9da8414ab2a17117893f10299006bc18380849831f716d3d7715a04f7224a62",
+  "zip_bytes": 359539131,
+  "isolated_python": true,
+  "temp_directory_outside_project_products": true,
+  "stderr": ""
+}

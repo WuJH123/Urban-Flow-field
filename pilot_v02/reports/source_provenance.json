@@ -1,0 +1,85 @@
+{
+  "source_records": [
+    "sources\\liege_record.json"
+  ],
+  "frame_inventory": "sources/washtreet/frame_inventory.parquet",
+  "bulk_network": {
+    "bytes": 7105729745,
+    "requests": 419,
+    "retries": 17,
+    "failures": 17
+  },
+  "secondary": [
+    {
+      "source": "3.4_NoParticles_30mmh_Cam1.tif",
+      "path": "(WindowsPath('E:/城市流量场重建/pilot_v02/sources/washtreet/raw/3.4_NoParticles_30mmh_Cam1.tif'), {'name': '3_Spatial_calibration/3.4_NoParticles_30mmh_Cam1.tif', 'compressed': 16436488, 'bytes': 25077670, 'offset': 99137038, 'crc32': 1473221441, 'method': 8})",
+      "status": "DOWNLOADED"
+    },
+    {
+      "source": "NoParticles_30mmh_Cam1 (2).MP4",
+      "path": "(WindowsPath('E:/城市流量场重建/pilot_v02/sources/washtreet/raw/NoParticles_30mmh_Cam1 (2).MP4'), {'name': '2.4_RawVideos_NoParticles_30mmh/NoParticles_30mmh_Cam1 (2).MP4', 'compressed': 2100851350, 'bytes': 2106470135, 'offset': 4260367166, 'crc32': 2046437717, 'method': 8})",
+      "status": "DOWNLOADED"
+    },
+    {
+      "source": "LSPIV_VideoData_BU.rar",
+      "path": "E:\\城市流量场重建\\pilot_v02\\sources\\liege\\LSPIV_VideoData_BU",
+      "status": "DOWNLOADED_AND_EXTRACTED"
+    },
+    {
+      "source": "USGS_ACS",
+      "status": "BLOCKED",
+      "error": "Unreliable HTTP Range; whole archive fallback requires separate budget plan"
+    }
+  ],
+  "v01_preservation": {
+    "status": "PASS",
+    "checked_files": 2483,
+    "changed_or_missing": [],
+    "historical_v01_not_rewritten": true
+  },
+  "source_licenses": {
+    "licenses": [
+      {
+        "record": 6956608,
+        "doi": "10.5281/zenodo.6956608",
+        "license": {
+          "id": "cc-by-4.0"
+        },
+        "rights": null,
+        "source": "data/metadata/6956608.json"
+      },
+      {
+        "record": 1256007,
+        "doi": "10.5281/zenodo.1256007",
+        "license": {
+          "id": "cc-by-4.0"
+        },
+        "rights": null,
+        "source": "data/metadata/1256007.json"
+      },
+      {
+        "record": 3239401,
+        "doi": "10.5281/zenodo.3239401",
+        "license": {
+          "id": "cc-by-4.0"
+        },
+        "rights": null,
+        "source": "pilot_v01/metadata/washtreet_record.json"
+      },
+      {
+        "record": 5254164,
+        "doi": "10.5281/zenodo.5254164",
+        "license": {
+          "id": "cc-by-4.0"
+        },
+        "rights": null,
+        "source": "pilot_v02/sources/liege_record.json"
+      }
+    ],
+    "usgs": "U.S. Government works; preserve USGS metadata and disclaimer",
+    "derived_data_license": "CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/",
+    "attribution_required": true,
+    "code_license": "MIT for new v0.2 files only"
+  },
+  "original_v01_inputs": "metadata/v01_frozen_files.json"
+}

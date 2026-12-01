@@ -1,0 +1,66 @@
+version: '0.2'
+seed: 20261201
+sources:
+  bodart: '6956608'
+  leitao: '1256007'
+  washtreet: '3239401'
+  liege: '5254164'
+resources:
+  download_budget_gb: 20
+  network_workers: 4
+  compute_workers: 2
+  memory_limit_gb: 3
+  range_block_mb: 16
+washtreet:
+  tests: [1, 4]
+  frames: 1500
+  fps: 25
+  scale_m_per_pixel: 0.001
+  rois:
+    regression: [666, 2657, 768, 512]
+    upstream: [450, 850, 768, 512]
+    downstream: [450, 4400, 768, 512]
+  pair_stride: 1
+  window_px: 64
+  overlap_px: 0
+  farneback_scale: 0.5
+  development_end_s: 10
+  test_start_s: 10
+  snr_min: 1.05
+  normalized_median_threshold: 3
+  reference_grid_registration: SOURCE_GRID_DIMENSION_AND_MATLAB_ONE_BASED_HYPOTHESIS_REQUIRES_IMAGE_CHECK
+  raw_archive: 2.4_RawVideos_NoParticles_30mmh.zip
+  raw_member_contains: NoParticles_30mmh_Cam1 (2).MP4
+bodart:
+  orthographic: [01_particles, 01_mesh]
+  perspective: [02_cloudy, 02_sunny]
+  expanded_roi: [20.7, 27.3, -2.8, 2.8]
+  regression_roi: [23, 25, -1, 1]
+  window_px: 60
+  overlap_px: 0
+  pair_stride: 1
+  development_end_s: 2
+  plane_height_status: NOT_IDENTIFIABLE
+windows_s: [0.5, 1, 2, 5, 10, 60]
+quality:
+  development_fraction: 0.16666666666666666
+  support_thresholds: [0.5, 0.7, 0.8, 0.9]
+  production_support_threshold: 0.8
+  confidence_interval_calibrated: false
+sparse:
+  seeds: [20261201, 20261202, 20261203, 20261204, 20261205]
+  retention: [0.1, 0.2, 0.5, 0.8]
+  tasks: [random_space, spatial_block, temporal_gap, moving_fov]
+  methods: [none, nearest, idw, rbf, spacetime_idw, temporal_linear, historical_mean]
+  max_spatial_points: 150
+  max_time_steps: 30
+  neighbors: 24
+  time_scale_m_s: 1
+thresholds:
+  holdout_reprojection_rmse_px_max: 2
+  distance_relative_error_max: 0.02
+  particle_regression_median_bias_percent_max: 5
+  particle_regression_epe_under_1px_min: 0.7
+  particle_coverage_min: 0.7
+  mean_reference_relative_error_max: 0.15
+  note: internal_pilot_thresholds_not_Scientific_Data_official_standards

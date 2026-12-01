@@ -1,0 +1,44 @@
+{
+  "licenses": [
+    {
+      "record": 6956608,
+      "doi": "10.5281/zenodo.6956608",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "rights": null,
+      "source": "data/metadata/6956608.json"
+    },
+    {
+      "record": 1256007,
+      "doi": "10.5281/zenodo.1256007",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "rights": null,
+      "source": "data/metadata/1256007.json"
+    },
+    {
+      "record": 3239401,
+      "doi": "10.5281/zenodo.3239401",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "rights": null,
+      "source": "pilot_v01/metadata/washtreet_record.json"
+    },
+    {
+      "record": 5254164,
+      "doi": "10.5281/zenodo.5254164",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "rights": null,
+      "source": "pilot_v02/sources/liege_record.json"
+    }
+  ],
+  "usgs": "U.S. Government works; preserve USGS metadata and disclaimer",
+  "derived_data_license": "CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/",
+  "attribution_required": true,
+  "code_license": "MIT for new v0.2 files only"
+}

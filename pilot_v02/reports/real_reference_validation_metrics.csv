@@ -1,0 +1,3 @@
+﻿source,reference,new_comparison,EPE_m_s,reason
+Leitao,radar,BLOCKED,,scale/clock/footprint not established
+USGS_ACS,radar,BLOCKED,,"source times differ, only2 scale points, radar pixel footprint absent; no invalid RMS produced"
