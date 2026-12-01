@@ -1,0 +1,1382 @@
+{
+  "local_commit": "52129b53c6af1602c35373d57ffbc08f541b0230",
+  "remote_commit": "d6a2156617da6ab552f4ead457407dd09f64e92a",
+  "inputs": [
+    {
+      "path": "data/raw/bodart/00_article_cases.zip",
+      "bytes": 91668368,
+      "sha256": "a6c1bc89461d6da4022bc874943f1fd46f0f399c5b9b18cebf9ae00f2a3cf21b"
+    },
+    {
+      "path": "data/raw/bodart/01_dev.zip",
+      "bytes": 1624763,
+      "sha256": "f2e3e2290d003a2b0261f85890acb2f7a45966b022bff2c5c6250d79fd64ff14"
+    },
+    {
+      "path": "data/raw/bodart/02_dataset.zip",
+      "bytes": 99529107,
+      "sha256": "6693ae8965c3fb37cdc0ab971988d291d79cb77cdc3679a067afadf0de7cf807"
+    },
+    {
+      "path": "data/raw/bodart/README",
+      "bytes": 1868,
+      "sha256": "6189c6df996968426fd477f12ab723a857778cbbd23eeb709bd618e25642b8c3"
+    },
+    {
+      "path": "data/raw/leitao/E1_Cam1.avi",
+      "bytes": 138355746,
+      "sha256": "cd929978ca8fbce4371a859093598b21fd735584b9d28aba0e5427f8164bfd5b"
+    },
+    {
+      "path": "data/raw/leitao/E1_Cam1.txt",
+      "bytes": 4872,
+      "sha256": "731afe9f9fdf57b8585cb93e278f9a5475772dc76203ee85238f2f8dfc62d8ca"
+    },
+    {
+      "path": "data/raw/leitao/E1_Cam2.avi",
+      "bytes": 228420128,
+      "sha256": "44a8ab667f733a51bcc1d030fd0748bdaa68def993e29307bb30440459d60d64"
+    },
+    {
+      "path": "data/raw/leitao/E1_Cam2.txt",
+      "bytes": 4262,
+      "sha256": "5bbc65ac649f3faa5efa90426763aac3d584f6c34176730b5304372d546d7197"
+    },
+    {
+      "path": "data/raw/leitao/E2_Cam1.avi",
+      "bytes": 128430918,
+      "sha256": "94baaa854418175eec307a328773326bdda856bec577e81cfb16e6387248a30f"
+    },
+    {
+      "path": "data/raw/leitao/E2_Cam1.txt",
+      "bytes": 801,
+      "sha256": "c70db489e6125c5f8667bef1bdf57eeca2dbc5151b7543aa2ad37f26f92ac219"
+    },
+    {
+      "path": "data/raw/leitao/E3_Cam1.avi",
+      "bytes": 308079806,
+      "sha256": "b3f15af62b6f02cd0e7a7255b42308709be90e9428b55709b03dce973bf63f70"
+    },
+    {
+      "path": "data/raw/leitao/E3_Cam1.txt",
+      "bytes": 4497,
+      "sha256": "45e2ea1f09d42bb653947123779c2a3fb39a87c1f0a780732b0beb0863401737"
+    },
+    {
+      "path": "data/raw/leitao/E4_Cam1.avi",
+      "bytes": 44899252,
+      "sha256": "4a2d883aaabba16bf4f92ccb73992c92f4d28278fa1bd61f32e6b5e61670ba7a"
+    },
+    {
+      "path": "data/raw/leitao/E4_Cam1.txt",
+      "bytes": 1476,
+      "sha256": "2a8146015a47eed7e3c3d7ae4884cd1b6404eb0a121afe80c4f40e68651ef31f"
+    },
+    {
+      "path": "data/raw/leitao/E4_Cam2.avi",
+      "bytes": 121269612,
+      "sha256": "e98df4d193ea0adfb6de8f500264677b5aba302a15c4dccfdc1a45f1661a6ff6"
+    },
+    {
+      "path": "data/raw/leitao/E4_Cam2.txt",
+      "bytes": 1681,
+      "sha256": "ea5d5fcaaa82f1198c607157041cb21bc008f1b1e1c725895866652cdc575305"
+    },
+    {
+      "path": "data/raw/leitao/E5_Cam1.avi",
+      "bytes": 135854210,
+      "sha256": "61ecd1f2109ceb3f2bef766afa257f2a958e8c4b4e36dd96202caacf4297dbe1"
+    },
+    {
+      "path": "data/raw/leitao/E5_Cam1.txt",
+      "bytes": 5633,
+      "sha256": "d54acdb4ce207b96c7e0bd192b48854024355df12bac09efb84a8f27f056bc31"
+    },
+    {
+      "path": "data/raw/leitao/E6_Cam1.avi",
+      "bytes": 70088944,
+      "sha256": "27bd335c1621416bc17a2c48c532273cdf39869b5ddaca19e4ca74c0585942db"
+    },
+    {
+      "path": "data/raw/leitao/E6_Cam1.txt",
+      "bytes": 1119,
+      "sha256": "b13750e961d623c2ed9ee93d9563d36a3173bbd450d0ca6126a5e5e142375e98"
+    },
+    {
+      "path": "data/raw/leitao/E7_Cam1.avi",
+      "bytes": 70722840,
+      "sha256": "132fd7022a71d40e6256dd32fab4aca56dd929d968f640ec030f882983c48c2f"
+    },
+    {
+      "path": "data/raw/leitao/E7_Cam1.txt",
+      "bytes": 6983,
+      "sha256": "5a341ab84e08ba9277a3587fb2b6850b365ec15e0d134e214f10c500721c3003"
+    }
+  ],
+  "configuration": {
+    "version": "0.1",
+    "seed": 20261201,
+    "split": {
+      "development_end_s": 2.0,
+      "validation_start_s": 2.0,
+      "policy": "temporal_within_one_simulation_only_no_cross_scene_generalization_claim"
+    },
+    "bodart": {
+      "cases": [
+        "01_particles",
+        "01_mesh",
+        "02_cloudy"
+      ],
+      "world_roi": [
+        23.0,
+        25.0,
+        -1.0,
+        1.0
+      ],
+      "methods": [
+        "openpiv",
+        "farneback"
+      ],
+      "window_case1": 60,
+      "overlap_case1": 0,
+      "window_case2": 32,
+      "overlap_case2": 16,
+      "stride_case1": 1,
+      "stride_case2": 2,
+      "case2_plane_z_candidates_m": [
+        0.0,
+        0.25,
+        0.5
+      ],
+      "case2_plane_status": "NOT_IDENTIFIABLE",
+      "case2_rectified_m_per_pixel": 0.0115,
+      "signal_to_noise_min": 1.05,
+      "forward_backward_max_px": 2.0,
+      "farneback_image_scale": 1.0,
+      "reference_temporal_offset": 0,
+      "reference_temporal_status": "SOURCE_SUPPORTED_FORWARD_INTERVAL_CONVENTION_WITH_BOUNDARY_CHECK_PENDING",
+      "sensitivity": {
+        "development_pair_indices": [
+          0,
+          15,
+          30,
+          45
+        ],
+        "frame_gaps": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "windows": [
+          48,
+          60,
+          64
+        ],
+        "overlaps": [
+          0.5,
+          0.75
+        ]
+      }
+    },
+    "leitao": {
+      "selected": [
+        "E1_Cam1",
+        "E1_Cam2",
+        "E6_Cam1"
+      ],
+      "motion_interval_s": [
+        120.0,
+        122.0
+      ],
+      "geometry_status": "NOT_IDENTIFIABLE",
+      "synchronization_status": "NOT_IDENTIFIABLE"
+    },
+    "aggregation_windows_s": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "sparse": {
+      "retention": [
+        0.1,
+        0.2,
+        0.5,
+        0.8
+      ],
+      "tasks": [
+        "random_space",
+        "spatial_block",
+        "temporal_gap",
+        "moving_fov"
+      ],
+      "methods": [
+        "idw",
+        "rbf",
+        "spacetime_idw"
+      ],
+      "reference_time_stride": 10,
+      "reference_spatial_stride": 2,
+      "time_metric_m_per_s": 1.0,
+      "neighbors": 24
+    },
+    "washtreet": {
+      "record": "3239401",
+      "enabled": true,
+      "processed_frames_per_case": 51,
+      "selected_test_ids": [
+        1,
+        4
+      ],
+      "max_selected_member_bytes": 2500000000
+    },
+    "gates": {
+      "projection_roundtrip_max_px": 1e-06,
+      "source_gcp_max_px": 2.0,
+      "particle_median_abs_relative_bias_max": 0.05,
+      "particle_valid_coverage_min": 0.7,
+      "particle_epe_under_1px_fraction_min": 0.7,
+      "published_particle_median_rme_percent": 0.33,
+      "published_particle_epe_under_1px_fraction": 0.9,
+      "rationale": "internal_pilot_thresholds_frozen_before_velocity_results_not_journal_standards"
+    }
+  },
+  "config_sha256": "22d9b343bacc484942b925f00b6309fc0344f92e2572060aea3734152270b993",
+  "all_one_simulation_group": "bodart_simulation_4500_last200",
+  "source_license": "CC-BY-4.0",
+  "code_environment": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "datasets": [
+    {
+      "dataset": "bodart",
+      "record_id": "6956608",
+      "doi": "10.5281/zenodo.6956608",
+      "title": "Synthetic river flow videos dataset",
+      "creators": [
+        {
+          "name": "Guillaume Bodart"
+        },
+        {
+          "name": "Jérôme Le Coz"
+        },
+        {
+          "name": "Magali Jodeau"
+        },
+        {
+          "name": "Alexandre Hauet"
+        }
+      ],
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "source_url": "https://zenodo.org/records/6956608",
+      "metadata_sha256": "ef88701da8ed71a7b1a22b4313cfec40023395965014a581c6179b4b10a465df"
+    },
+    {
+      "dataset": "leitao",
+      "record_id": "1256007",
+      "doi": "10.5281/zenodo.1256007",
+      "title": "Data sets used for: Urban runoff velocity measurement with consumer-grade surveillance cameras and surface structure image velocimetry",
+      "creators": [
+        {
+          "name": "Leitão, João P."
+        },
+        {
+          "name": "Moy de Vitry, Matthew"
+        }
+      ],
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "source_url": "https://zenodo.org/records/1256007",
+      "metadata_sha256": "633e40630afbb3fd643b453288746817f49e56d9e788190a52a4981e2fa3796b"
+    },
+    {
+      "dataset": "washtreet",
+      "record_id": "3239401",
+      "doi": "10.5281/zenodo.3239401",
+      "title": "WASHTREET. Runoff velocity data using different Particle Image Velocimetry (PIV) techniques in a full scale urban drainage physical model",
+      "creators": [
+        {
+          "name": "Naves, Juan"
+        },
+        {
+          "name": "Anta, Jose"
+        },
+        {
+          "name": "Suárez, Joaquín"
+        },
+        {
+          "name": "Puertas, Jerónimo"
+        }
+      ],
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "source_url": "https://zenodo.org/records/3239401",
+      "metadata_sha256": "11d208f6dbe57b6423ff8f8cdf310b8b13ee9f1f0c4511026204dcb9c5149731"
+    }
+  ],
+  "washtreet_selected_members": {
+    "record": "https://doi.org/10.5281/zenodo.3239401",
+    "archive_md5_verified": false,
+    "member_crc_and_sha256_verified": true,
+    "total_selected_bytes": 213048264,
+    "files": [
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0001.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0001.tif",
+        "bytes": 1546838,
+        "crc32": 208574909,
+        "sha256": "f4bf2d0c3fad547de9e9d270cc043c1f6e43e13cb722e3e929a187f049e7c3c8",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0002.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0002.tif",
+        "bytes": 2061030,
+        "crc32": 954961765,
+        "sha256": "da64e0de4edae7e24359eaae62cd521e904888caea001b3a9dc9df4052e92515",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0003.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0003.tif",
+        "bytes": 1704784,
+        "crc32": 1118852803,
+        "sha256": "9e406caacc6de7140118ac3c3aac23bde4fe1266ba86f240a278079a64c95ebe",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0004.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0004.tif",
+        "bytes": 1911066,
+        "crc32": 1101209991,
+        "sha256": "a79a79c7e243c128a383d49c61920949bbd486ac8b22183ef3fee8bb2ac12b35",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0005.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0005.tif",
+        "bytes": 1695668,
+        "crc32": 1946796245,
+        "sha256": "55ee7a09ac4c5f21304384260aeb37b4ea0f47f1611d508d209442255d79865f",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0006.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0006.tif",
+        "bytes": 1750256,
+        "crc32": 2046190274,
+        "sha256": "21389a8addb851ccb51092124852767341175796e071814711e09706b9eefa1d",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0007.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0007.tif",
+        "bytes": 1489068,
+        "crc32": 354993205,
+        "sha256": "b1b2ded3912f6b3ff8d6e1b0209ae44ed2808ea5b951d07c7f509257b3b19772",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0008.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0008.tif",
+        "bytes": 1788424,
+        "crc32": 3814743811,
+        "sha256": "359059e2b28bc6d5e75b3c2c3d7a5d3112ccb14ab128c56aa3d9cdd8688f92a5",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0009.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0009.tif",
+        "bytes": 1763938,
+        "crc32": 3450366782,
+        "sha256": "2abbf9a1382914d5855e67579c9375e8d546dca3b47b3085d9127b85e104a11a",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0010.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0010.tif",
+        "bytes": 1525126,
+        "crc32": 484338972,
+        "sha256": "dace68786952bf0d397868d7a007bfd6cd52dc6623f23669b244f1821117806c",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0011.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0011.tif",
+        "bytes": 1789674,
+        "crc32": 4163824956,
+        "sha256": "be76f933ff8fa59acd041771e443d7940063b8e04abef6b14b14efe459dbc12d",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0012.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0012.tif",
+        "bytes": 1759628,
+        "crc32": 3879890373,
+        "sha256": "3e2245bbd82275e4f6dc8354f3612003cf9cce987123a4b2abd7a72e56e748e7",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0013.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0013.tif",
+        "bytes": 1569832,
+        "crc32": 1019966176,
+        "sha256": "50288b7cfcb70caf66f3649de1d0161e2f644d6ec4d46c03bb272d6873a78937",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0014.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0014.tif",
+        "bytes": 2069280,
+        "crc32": 2598580571,
+        "sha256": "2d6c8ff89be2bd5a50813cfc17a0def0d1509e076562b1a0a3670970b42c7a41",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0015.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0015.tif",
+        "bytes": 1722834,
+        "crc32": 2017874302,
+        "sha256": "dcf4c8971d2d3bb543b06fc3dfdcc53967842487ceffb0ff28b84265d22b94d5",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0016.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0016.tif",
+        "bytes": 1921658,
+        "crc32": 1633679122,
+        "sha256": "bec0745e1f35d76d6d1a8df4f836918e44a35824c2ea78e5a6c9ecd72c5a14bf",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0017.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0017.tif",
+        "bytes": 1630878,
+        "crc32": 3956795658,
+        "sha256": "94f7fbd13288c3ef532bf739f4e538d38e7d497a2f0c8b56ca0a6e76ee2f3d1a",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0018.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0018.tif",
+        "bytes": 1748024,
+        "crc32": 948706341,
+        "sha256": "a2afcb55c8c998f13e6b1b0d6e8959c74f8a5863fb3a9bc41dbe4e0ded2de498",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0019.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0019.tif",
+        "bytes": 1451912,
+        "crc32": 1417155614,
+        "sha256": "5b6562b8564e60e65b6fe94a4494ff89434f7beac96d4e9c6969d7577797e7a6",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0020.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0020.tif",
+        "bytes": 1785270,
+        "crc32": 2821147379,
+        "sha256": "c1933235e64850544a9279373dc0a289f21185d0d65ffc614316be68d5031c4e",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0021.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0021.tif",
+        "bytes": 1751642,
+        "crc32": 2689009359,
+        "sha256": "18af85817781afcce57346285a26fbf2357afc86dd08aaec9a7412619a6c335c",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0022.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0022.tif",
+        "bytes": 1521508,
+        "crc32": 774626704,
+        "sha256": "a59983b686a212b4f2895987955439387e09af34bcec2858d960818ebc9c9774",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0023.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0023.tif",
+        "bytes": 1775496,
+        "crc32": 386757656,
+        "sha256": "4a78f0cc162c5eec4c8af5a8dd547592a32b0e1da35f9318328fc86e786fea5a",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0024.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0024.tif",
+        "bytes": 1772660,
+        "crc32": 2186635058,
+        "sha256": "fec8a4b515d8f504c46f025eafd907634aed7d91a21c6216e0d723f463cf6f5a",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0025.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0025.tif",
+        "bytes": 1581872,
+        "crc32": 2366675591,
+        "sha256": "a9a5b6d9b340537f11c8337f2f0c2bcaa2248a1c17e2a1e8b24fc0ad07e6e89f",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0026.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0026.tif",
+        "bytes": 2038634,
+        "crc32": 3216158422,
+        "sha256": "de80e15a69059a2c53d883ca4af1990007d439daf80c1210f77bf8196ee11539",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0027.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0027.tif",
+        "bytes": 1705354,
+        "crc32": 2967452042,
+        "sha256": "0e09775e86c1e71bbdfeea3a3dd318cc53170500e48428b73691829918576bb0",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0028.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0028.tif",
+        "bytes": 1887938,
+        "crc32": 3678638019,
+        "sha256": "afe572ed26d6e30efa3d9fb55d93e6779ae96f458d4ec247d420f129c156e201",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0029.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0029.tif",
+        "bytes": 1703832,
+        "crc32": 2124632778,
+        "sha256": "ce51ddd571aca5486df966cc375215ee8bce30c5b80401154cdaefb806031e65",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0030.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0030.tif",
+        "bytes": 1775698,
+        "crc32": 2014016188,
+        "sha256": "50e36e25ca1cc8eac41eb14976fb0502c46588cc6793ad8340492e8f4914a198",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0031.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0031.tif",
+        "bytes": 1524660,
+        "crc32": 3774021703,
+        "sha256": "d5c6631a4679cf6b1cfc4f5c874ccf016994f7e0df040404c180a47bba3ca3e4",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0032.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0032.tif",
+        "bytes": 1797572,
+        "crc32": 1374680160,
+        "sha256": "4df5c67e11db8144b80da20368854b6c241395de28647411df00164999530dae",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0033.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0033.tif",
+        "bytes": 1697750,
+        "crc32": 874880762,
+        "sha256": "407474818fe0331b97b9654b9ed4916444f0f9077f1d2ee80fb0f2ebe2fcc59f",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0034.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0034.tif",
+        "bytes": 1537664,
+        "crc32": 309234543,
+        "sha256": "488d71d41ea54676ad458bb1a23eb374c5c6b790241997cea2a963aef687934c",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0035.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0035.tif",
+        "bytes": 1839874,
+        "crc32": 1969857533,
+        "sha256": "6321566d84db60b3ee27b222269a8bb8404500f4f5286d908c6487f698fe2ece",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0036.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0036.tif",
+        "bytes": 1832854,
+        "crc32": 3989916508,
+        "sha256": "0b1ef2d586fc0ea12d1d4ce2cb66ec2f55b054e142207f9118537044dddc82dd",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0037.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0037.tif",
+        "bytes": 1555206,
+        "crc32": 939962913,
+        "sha256": "ca7c67ef6b5de295354bf0e97e538fb97451c683b225025607e3d1bbb8ea4dee",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0038.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0038.tif",
+        "bytes": 2046610,
+        "crc32": 846239168,
+        "sha256": "ee39f76861f0268b477cfda9205710da7d997fb7da1d98c6ae53722d99542731",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0039.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0039.tif",
+        "bytes": 1748620,
+        "crc32": 3001775984,
+        "sha256": "aea67d40fd17104fbcc3f8840740e8c0adf984584d353ba8bfbef1d583e61e70",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0040.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0040.tif",
+        "bytes": 1914348,
+        "crc32": 3090673748,
+        "sha256": "c45b9b210e560ac5ceae7338c6f57e064f84e0c9ed40cd30b690ddd3fbe07fb2",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0041.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0041.tif",
+        "bytes": 1627850,
+        "crc32": 2271739031,
+        "sha256": "4ada57f4ef541dd99ac56e8a20286ddd5183dea6ab7ba90d8ae1894c5b5b09af",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0042.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0042.tif",
+        "bytes": 1746394,
+        "crc32": 1956302011,
+        "sha256": "cd9f8aa7a90a9ae8aea31bfbb33aae4ae0d284ae1fb13b73f0ca9e0d36353329",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0043.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0043.tif",
+        "bytes": 1476626,
+        "crc32": 1635009811,
+        "sha256": "2fcf22d6c5f4a8f5f3ff02c165202c176cc02b09f9a304d9801d921397a5d97a",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0044.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0044.tif",
+        "bytes": 1772252,
+        "crc32": 1998368229,
+        "sha256": "29cbdd6cf7573e163800fd5fc85d67c5e380e9ad0e29ea99dfb51e55f1c0bb58",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0045.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0045.tif",
+        "bytes": 1751224,
+        "crc32": 1752183958,
+        "sha256": "eccd8f62d0b0d7af1071d0e25da42cbd66ae3a0205f59a37dd97b8b15895c4bb",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0046.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0046.tif",
+        "bytes": 1477180,
+        "crc32": 1288620435,
+        "sha256": "cc0276a8a99fc573331c4d11558a8a4842ff68e94a0bed233e726c2c65fdf931",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0047.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0047.tif",
+        "bytes": 1773630,
+        "crc32": 4219153974,
+        "sha256": "87fbfdc9efb23d2a3d273c2fe214651e5ecdc6766512a2d5157fcbca66be8e53",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0048.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0048.tif",
+        "bytes": 1801220,
+        "crc32": 2761667606,
+        "sha256": "308ec644805944306fdcfdaf0d56333fa7b79a5a84400db850b4d0fee324d78f",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0049.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0049.tif",
+        "bytes": 1557156,
+        "crc32": 236305949,
+        "sha256": "2e9b58f6060da7b09c74fae52cf538315ed1e16630f65474a5490d45c36e7cf4",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0050.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0050.tif",
+        "bytes": 2050026,
+        "crc32": 494740878,
+        "sha256": "272254559f39a999f91754d1e5845f35de36ebf84b4609148889c10db29c0d07",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.1_Frames_Particles_30mmh/0051.tif",
+        "local": "pilot_v01/references/washtreet/frames/test1/0051.tif",
+        "bytes": 1758168,
+        "crc32": 2089632524,
+        "sha256": "0964954f54ff9364fa07aee7f32065eb204b9d0b2582b6b3ef601b6ad3e3d0bb",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0001.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0001.tif",
+        "bytes": 1085054,
+        "crc32": 1316634712,
+        "sha256": "46f6f4a3818305e1db75e68d1a7ecea95813278c1ae13b5a72b9fd25c8fa71fa",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0002.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0002.tif",
+        "bytes": 978514,
+        "crc32": 737964167,
+        "sha256": "dbfddd33c17b86931ed6b9f78e2dad42176fb85e010b11275785a53e9a56bea5",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0003.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0003.tif",
+        "bytes": 901312,
+        "crc32": 286737820,
+        "sha256": "0db2768cb6d43015a84166cad7071e2d671154d09a14ef2f8144bab46f34acbd",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0004.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0004.tif",
+        "bytes": 1228340,
+        "crc32": 1464334041,
+        "sha256": "b378c173a04702b8594b13d76b3af52a1e92a33acced1552a11caa45e94dffcf",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0005.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0005.tif",
+        "bytes": 895090,
+        "crc32": 3368877412,
+        "sha256": "1b2ddc307b91688ad2f06bacab40a6d71660f990184eeb78ee8f275223b8c052",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0006.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0006.tif",
+        "bytes": 872622,
+        "crc32": 1698970698,
+        "sha256": "16cfc9ac8172ef2312ca7dc1d150638f8adaadc8eec88d389c7e1df478bc1b5e",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0007.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0007.tif",
+        "bytes": 1217988,
+        "crc32": 3207856265,
+        "sha256": "436e449e55c07e0a5cba43a372536781223d462cf6da87bd8d0f0f3d86c4651f",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0008.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0008.tif",
+        "bytes": 885510,
+        "crc32": 3713863098,
+        "sha256": "8f0c7ead7376e7a3c22e08aee9443855317bf52642f110eabe5d7e4aa498ec88",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0009.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0009.tif",
+        "bytes": 875586,
+        "crc32": 2161047782,
+        "sha256": "8727a05a51ca4859e49bfd9c8389c2ca793a74469dd4d9b86359877e31ffe199",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0010.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0010.tif",
+        "bytes": 1238984,
+        "crc32": 19482067,
+        "sha256": "b4331f3aa7f8eba718daf432d885cebce0a5f355c452754e648f97b3a09ed7eb",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0011.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0011.tif",
+        "bytes": 868352,
+        "crc32": 269485687,
+        "sha256": "86d61b3894f783cdb74a7f6812c0aa01d6052bfdc475c15ce7c839a123f605a9",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0012.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0012.tif",
+        "bytes": 1322378,
+        "crc32": 2379219393,
+        "sha256": "b4e22f516f5000331a74843fcaedf70e0211367b44446b4b73fad786bc4158ad",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0013.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0013.tif",
+        "bytes": 1092824,
+        "crc32": 3142519331,
+        "sha256": "475681e11315a5829949d7e8ec6b9260f49593c3be3849c0a085d65d6fa0cc95",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0014.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0014.tif",
+        "bytes": 990018,
+        "crc32": 1173592969,
+        "sha256": "3b01d24b7b0acd8bb6198416c627a1484516e36919db2e8704578677a5a01b84",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0015.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0015.tif",
+        "bytes": 916428,
+        "crc32": 2762632425,
+        "sha256": "c1d2b3f7b6b44ca9714d1c8a58389d70a2a96d3146c1739f38562e6714690b90",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0016.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0016.tif",
+        "bytes": 1219966,
+        "crc32": 504875563,
+        "sha256": "9368bdfaa5c4ea75a525be44ad44534d44902709325d83a88120dfb8a5b1341d",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0017.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0017.tif",
+        "bytes": 893806,
+        "crc32": 2739230559,
+        "sha256": "5bccc26a896965750debaa35fbd0f7f30bb14aa98515383095de46f91aab6a13",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0018.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0018.tif",
+        "bytes": 876564,
+        "crc32": 998220582,
+        "sha256": "f2b5095690732face75180fb6c969ce79d49651fa62d2604c793bd9cfef47d23",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0019.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0019.tif",
+        "bytes": 1194558,
+        "crc32": 541064290,
+        "sha256": "bf33e82f7ade6476ed1e3dab79e5bb1c912309ee73ab24353f06a30b56954496",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0020.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0020.tif",
+        "bytes": 875180,
+        "crc32": 3951184583,
+        "sha256": "f931afe080830e68ce325f85b6ed49cd51d229e900b7b74f26a9ed5594a58b73",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0021.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0021.tif",
+        "bytes": 848364,
+        "crc32": 1319194915,
+        "sha256": "2046a75900520664e2674174ac537fe525623e69f897335dc01148f4b6695088",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0022.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0022.tif",
+        "bytes": 1195078,
+        "crc32": 2831612274,
+        "sha256": "4ed263f9b6d8d34fede5ec610c17dab546e538697a46dfff7bd9d3cde75f9e19",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0023.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0023.tif",
+        "bytes": 891502,
+        "crc32": 1046176827,
+        "sha256": "a207779121ad9b27dbddf91210f5c9c4fc1cacaa9758b3b705aede2c7b1dcd63",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0024.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0024.tif",
+        "bytes": 1316430,
+        "crc32": 2293176856,
+        "sha256": "9774bb0ca9d36343bbf44a61f5b951891347e91b564df15737996037abd971ad",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0025.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0025.tif",
+        "bytes": 1095928,
+        "crc32": 3486863734,
+        "sha256": "19d937f1286c5c27bdff070e662b8b268e93830a267615b5bdc715ebb342c73f",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0026.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0026.tif",
+        "bytes": 938224,
+        "crc32": 3245047514,
+        "sha256": "5a3c42ec852f1031a12659cf2d4db4ff210ddbdeb8b8ea8870c7a551c3da3fb4",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0027.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0027.tif",
+        "bytes": 904070,
+        "crc32": 2841895180,
+        "sha256": "5a601b06fb3e66916a71194a3778b3a806cc1d98319dbf5a6b62360424209813",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0028.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0028.tif",
+        "bytes": 1218206,
+        "crc32": 2478463616,
+        "sha256": "f22318dd1ea357bd48dc9ed4b59a11c0c2dbdbe9e0057067507dc915fce32a7b",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0029.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0029.tif",
+        "bytes": 863234,
+        "crc32": 2572384348,
+        "sha256": "cf482db0752b43abe5b111681523fbea0880654b45fe5096f6ae150345377f57",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0030.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0030.tif",
+        "bytes": 881128,
+        "crc32": 3114612310,
+        "sha256": "198d77597093d4b2caa6ee677f1792693486c559850084077191621f7fa36d85",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0031.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0031.tif",
+        "bytes": 1200418,
+        "crc32": 355027512,
+        "sha256": "b28ecf3785d565a1d842b156af2e8f01cba20cf46f6f5dea4aa6dd4ff044dde1",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0032.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0032.tif",
+        "bytes": 884488,
+        "crc32": 2979928194,
+        "sha256": "aac5af7781444a6168beca8cd88f37ace626bfa68b2afe4be1fd2132fb1b7257",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0033.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0033.tif",
+        "bytes": 854654,
+        "crc32": 2769369454,
+        "sha256": "ad3dafc3b0fb5d50db9af7516a7a7ed357299bca7788eb0824d3fe882445f86e",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0034.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0034.tif",
+        "bytes": 1209618,
+        "crc32": 2021102483,
+        "sha256": "1e24506db35ab04e454b8add29581fd017f5d1adde676d0410d2e0e315904093",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0035.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0035.tif",
+        "bytes": 889744,
+        "crc32": 2847016732,
+        "sha256": "3db6102cb303ccae9c58aad355f35410a351f75a9146756c32476aa65efa7204",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0036.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0036.tif",
+        "bytes": 1323800,
+        "crc32": 3715844949,
+        "sha256": "a193f005539a847348789b3577dac653187cf03c2e1914cc11bd13d5bf887acd",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0037.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0037.tif",
+        "bytes": 1084118,
+        "crc32": 2458443915,
+        "sha256": "80ce92b69cbaa9ce2343c7c79be3ae19e660e632067dbd94f429087f77e9208e",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0038.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0038.tif",
+        "bytes": 948942,
+        "crc32": 2184128072,
+        "sha256": "cdec25a535f16f91c2366fc53046389afcd15f9d3f9ac062777b8c0a21a4f9a1",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0039.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0039.tif",
+        "bytes": 901996,
+        "crc32": 3670551943,
+        "sha256": "01745ca6340dd7c1a3b9550cdac8d2ef626000d37cd84a5eb009c13e6068ec19",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0040.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0040.tif",
+        "bytes": 1210148,
+        "crc32": 2700147320,
+        "sha256": "0400f623c64a3d3b894599ec0a880eb0dc3e105ebc1f3d774eff5ee443b12ffc",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0041.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0041.tif",
+        "bytes": 871554,
+        "crc32": 2289446783,
+        "sha256": "7e275c77e60ec0332660b8e228c266195e5acfa199dad11dc548e982b3f4c752",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0042.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0042.tif",
+        "bytes": 879074,
+        "crc32": 774339677,
+        "sha256": "4bcdb29d7973935e1a5a25d846a26440b05dbd7446306064c203d3c2093e3a76",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0043.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0043.tif",
+        "bytes": 1194682,
+        "crc32": 238630277,
+        "sha256": "d32490575b929665ed87796500b302eb8d7216aa18f60ae89724251be587357e",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0044.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0044.tif",
+        "bytes": 871358,
+        "crc32": 2273074738,
+        "sha256": "ac011a56c59f042557fa2091fc4077df2f365cc03140f712ac03c545b19eed0a",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0045.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0045.tif",
+        "bytes": 869666,
+        "crc32": 3647521517,
+        "sha256": "96234fede04a1feba01b4492d21266fbedcd4df40e857f84444f14587a4f47a2",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0046.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0046.tif",
+        "bytes": 1231054,
+        "crc32": 744421226,
+        "sha256": "effc73ed173eed8acec16e27d03cdba8955a8c62d151d449cb49cf390855594b",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0047.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0047.tif",
+        "bytes": 884028,
+        "crc32": 2079927962,
+        "sha256": "a4501cce570fd37a94e29c3add05af06537d6a64183a6ea07562b84fc56a9184",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0048.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0048.tif",
+        "bytes": 1318660,
+        "crc32": 1789307352,
+        "sha256": "31f9063d7856db22c8f05053f3f573ddbd70d2ef52c11ede383c27d2f457a9af",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0049.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0049.tif",
+        "bytes": 1075242,
+        "crc32": 2687758169,
+        "sha256": "f711c0f38bf097a5b1581149a9fe9448e9253994460bc276cb24cd14ec76a5b0",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0050.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0050.tif",
+        "bytes": 941930,
+        "crc32": 1845053674,
+        "sha256": "6068c0b0511f2167d9f669dd0fcfceab7d6324dc36e87dab15b28d01ce260bae",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "4_ProcessedFrames_SteadyFlow.zip",
+        "member": "4_Frames_processed_SteadyFlow/4.4_Frames_NoParticles_30mmh/0051.tif",
+        "local": "pilot_v01/references/washtreet/frames/test4/0051.tif",
+        "bytes": 900958,
+        "crc32": 551957637,
+        "sha256": "958b37141be18b10ece619cb8fd127fc9bed89e265951194ce684beacf75f577",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:5ece533f88d08dc1e8b68372cd0f7a9c"
+      },
+      {
+        "archive": "3_SpatialCalibration.zip",
+        "member": "3_Spatial_calibration/3.0_Reference_points.csv",
+        "local": "pilot_v01/calibration/washtreet/3.0_Reference_points.csv",
+        "bytes": 896,
+        "crc32": 3787591120,
+        "sha256": "ac4bb558164af57fd27d5f214078259b63d566244a441f9bcf9f6ccee51f7ab8",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:473af655afbd05fce34edf0f9251f034"
+      },
+      {
+        "archive": "3_SpatialCalibration.zip",
+        "member": "3_Spatial_calibration/3.3_Particles_80mmh_Cam2.tif",
+        "local": "pilot_v01/calibration/washtreet/3.3_Particles_80mmh_Cam2.tif",
+        "bytes": 24745594,
+        "crc32": 1399077000,
+        "sha256": "da8971302f767b5e2cccdc1b633380d81bbdd7419b9c44bfc64b87ac9b19d1bc",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:473af655afbd05fce34edf0f9251f034"
+      },
+      {
+        "archive": "2.3_RawVideos_Particles_80mmh.zip",
+        "member": "2.3_RawVideos_Particles_80mmh/Particles_80mmh_Cam2_Calibration.MP4",
+        "local": "pilot_v01/references/washtreet/raw/Particles_80mmh_Cam2_Calibration.MP4",
+        "bytes": 47687698,
+        "crc32": 969891209,
+        "sha256": "6512ade65693d37bf1ac4baadc491cde1356226d297b9846c7fe8a8353bc5bb8",
+        "transport": "HTTP exact range + ZIP member CRC",
+        "source_archive_md5": "md5:c1c03b62054621c5c864aec226b5845b"
+      }
+    ]
+  },
+  "historical_v1_evidence": {
+    "version": "6257392",
+    "role": "historical convention only, camera differs from v3; no unverified unit transfer",
+    "source": "https://doi.org/10.5281/zenodo.6257392"
+  }
+}

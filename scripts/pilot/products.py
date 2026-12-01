@@ -15,6 +15,10 @@ def export(cfg):
         field.to_zarr(path,mode='w',zarr_format=2)
     release=OUT/'release';(release/'data').mkdir(parents=True,exist_ok=True)
     sources=json.loads((OUT/'metadata/frozen_inputs.json').read_text())
+    sources['datasets']=[]
+    for name,record_path in [('bodart',ROOT/'data/metadata/6956608.json'),('leitao',ROOT/'data/metadata/1256007.json'),('washtreet',OUT/'metadata/washtreet_record.json')]:
+        record=json.loads(record_path.read_text(encoding='utf8'));meta=record['metadata']
+        sources['datasets'].append(dict(dataset=name,record_id=str(record['id']),doi=meta.get('doi'),title=meta['title'],creators=[{'name':person['name']} for person in meta['creators']],license=meta.get('license'),source_url='https://zenodo.org/records/'+str(record['id']),metadata_sha256=sha256(record_path)))
     extra=OUT/'references/washtreet/selected_sources.json'
     if extra.exists():sources['washtreet_selected_members']=json.loads(extra.read_text())
     sources['historical_v1_evidence']=dict(version='6257392',role='historical convention only, camera differs from v3; no unverified unit transfer',source='https://doi.org/10.5281/zenodo.6257392')
