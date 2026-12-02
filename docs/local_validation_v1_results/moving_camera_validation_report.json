@@ -1,0 +1,312 @@
+{
+  "status": "PASS_LIMITED",
+  "actual_3D_cases": 8,
+  "ORB": [
+    {
+      "case": "M01",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005667324984207825
+    },
+    {
+      "case": "M02",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 63065,
+      "epe_m_s": 0.09905306772714179
+    },
+    {
+      "case": "M02",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 63065,
+      "epe_m_s": 0.046137015962044205
+    },
+    {
+      "case": "M02",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 63065,
+      "epe_m_s": 1.0806239320139766
+    },
+    {
+      "case": "M03",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 62439,
+      "epe_m_s": 0.09796843698365504
+    },
+    {
+      "case": "M03",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 62439,
+      "epe_m_s": 0.09796843698365504
+    },
+    {
+      "case": "M03",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 62439,
+      "epe_m_s": 0.09828821697886174
+    },
+    {
+      "case": "M04",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 57536,
+      "epe_m_s": 0.17646815342127167
+    },
+    {
+      "case": "M04",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 57536,
+      "epe_m_s": 0.07651815076187321
+    },
+    {
+      "case": "M04",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 57536,
+      "epe_m_s": 1.069272997176138
+    },
+    {
+      "case": "M05",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 33951,
+      "epe_m_s": 0.32588362985461966
+    },
+    {
+      "case": "M05",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 33951,
+      "epe_m_s": 0.07934625875583638
+    },
+    {
+      "case": "M05",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 33951,
+      "epe_m_s": 123.94844280651391
+    },
+    {
+      "case": "M06",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 23765,
+      "epe_m_s": 0.6615553929724295
+    },
+    {
+      "case": "M06",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 23765,
+      "epe_m_s": 0.06106357338999328
+    },
+    {
+      "case": "M06",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 23765,
+      "epe_m_s": 42.37738672848021
+    }
+  ],
+  "KLT": [
+    {
+      "case": "M01",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005210810720953033
+    },
+    {
+      "case": "M02",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 63065,
+      "epe_m_s": 0.09905306772714179
+    },
+    {
+      "case": "M02",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 63065,
+      "epe_m_s": 0.046137015962044205
+    },
+    {
+      "case": "M02",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 63065,
+      "epe_m_s": 0.4988473372680737
+    },
+    {
+      "case": "M03",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 62439,
+      "epe_m_s": 0.09796843698365504
+    },
+    {
+      "case": "M03",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 62439,
+      "epe_m_s": 0.09796843698365504
+    },
+    {
+      "case": "M03",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 62439,
+      "epe_m_s": 0.09801298352931148
+    },
+    {
+      "case": "M04",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 60857,
+      "epe_m_s": 0.17592483084234176
+    },
+    {
+      "case": "M04",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 60857,
+      "epe_m_s": 0.07582230829644651
+    },
+    {
+      "case": "M04",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 60857,
+      "epe_m_s": 0.4618537802736711
+    },
+    {
+      "case": "M05",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 60322,
+      "epe_m_s": 0.29533829820038565
+    },
+    {
+      "case": "M05",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 60322,
+      "epe_m_s": 0.07208307827121793
+    },
+    {
+      "case": "M05",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 60322,
+      "epe_m_s": 0.08990332471467881
+    },
+    {
+      "case": "M06",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 51576,
+      "epe_m_s": 0.612687617359101
+    },
+    {
+      "case": "M06",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 51576,
+      "epe_m_s": 0.057767742450383214
+    },
+    {
+      "case": "M06",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 51576,
+      "epe_m_s": 0.09613015892618906
+    },
+    {
+      "case": "M07_TRANSLATION_HOLDOUT",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 58433,
+      "epe_m_s": 0.20166394141263047
+    },
+    {
+      "case": "M07_TRANSLATION_HOLDOUT",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 58433,
+      "epe_m_s": 0.06034664723326306
+    },
+    {
+      "case": "M07_TRANSLATION_HOLDOUT",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 58433,
+      "epe_m_s": 0.07686774079898724
+    },
+    {
+      "case": "M08_TURN_HOLDOUT",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 58266,
+      "epe_m_s": 0.25260581769919377
+    },
+    {
+      "case": "M08_TURN_HOLDOUT",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 58266,
+      "epe_m_s": 0.057943604283942345
+    },
+    {
+      "case": "M08_TURN_HOLDOUT",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 58266,
+      "epe_m_s": 0.06947609311797835
+    }
+  ],
+  "automatic_inputs": "only video, known initial static metric map and fixed calibration; no future true pose or particle target",
+  "actual_new_trajectory_holdouts": [
+    "M07_TRANSLATION_HOLDOUT",
+    "M08_TURN_HOLDOUT"
+  ],
+  "same_kinematic_field_not_independent_hydraulics": true,
+  "real_moving_city_camera": false,
+  "real_dashcam": false,
+  "scale_free_metric_velocity": "NOT_IDENTIFIABLE",
+  "counterfactual_scope": "fixed-view material and static-particle camera effects; no additive identity under perspective or guaranteed counterfactual visibility"
+}

@@ -1,0 +1,15 @@
+﻿task,description,status,reason
+P00,Freeze and audit,PASS,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P01,Acquire core files,PASS,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P02,Real urban field qualification,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P03,Actual manual short references,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P04,3D camera benchmark,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P05,Transient numerical solver,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P06,Visual-hydro pairing,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P07,Async reconstruction,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P08,MARV external image/instrument comparison,BLOCKED,MARV image pixels and pairwise dt missing; ADCP quantity/date mismatch
+P09,Unified interface,PASS,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P10,Quality and leakage,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P11,Real data increment,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P12,Actual validation figures,PASS,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence
+P13,Independent acceptance and scoped release,PASS_LIMITED,See scientific_gate_report and actual report; limited status does not imply physical failure absent evidence

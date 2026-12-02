@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "FRED": {
+    "url": "https://arxiv.org/abs/2605.22018v2",
+    "verified": "Actual author abstract describes images/LiDAR/IMU-GNSS, five locations and water-hazard labels; no water velocity reference inferred",
+    "status": "NOT_DOWNLOADED_NOT_INCLUDED"
+  },
+  "MARV2023": {
+    "url": "https://www.usgs.gov/publications/moving-aircraft-river-velocimetry-marv-framework-and-proof-concept-tanana-river",
+    "verified": "Author agency abstract describes moving aircraft orthorectification/frame overlap/PIV/grid aggregation; clear tributary failure also reported"
+  },
+  "MARV2025": {
+    "url": "https://doi.org/10.1029/2025WR043181",
+    "verified": "Primary methods describe GNSS/IMU/intrinsics/terrain-control geometry; no first mobile river velocimetry claim for HydroFlow"
+  },
+  "no_exhaustive_novelty_search_claim": true
+}

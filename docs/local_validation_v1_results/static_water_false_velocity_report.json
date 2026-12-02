@@ -1,0 +1,91 @@
+{
+  "status": "PASS_LIMITED",
+  "results": [
+    {
+      "case": "M01",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005667324984207825
+    },
+    {
+      "case": "M01",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005211725346575543
+    },
+    {
+      "case": "M01",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 67500,
+      "epe_m_s": 0.005210810720953033
+    },
+    {
+      "case": "M02",
+      "baseline": "ORB",
+      "mode": "UNCOMPENSATED",
+      "n": 63065,
+      "epe_m_s": 0.09905306772714179
+    },
+    {
+      "case": "M02",
+      "baseline": "ORB",
+      "mode": "ORACLE_POSE",
+      "n": 63065,
+      "epe_m_s": 0.046137015962044205
+    },
+    {
+      "case": "M02",
+      "baseline": "ORB",
+      "mode": "AUTO_MAP_POSE",
+      "n": 63065,
+      "epe_m_s": 1.0806239320139766
+    },
+    {
+      "case": "M02",
+      "baseline": "KLT",
+      "mode": "UNCOMPENSATED",
+      "n": 63065,
+      "epe_m_s": 0.09905306772714179
+    },
+    {
+      "case": "M02",
+      "baseline": "KLT",
+      "mode": "ORACLE_POSE",
+      "n": 63065,
+      "epe_m_s": 0.046137015962044205
+    },
+    {
+      "case": "M02",
+      "baseline": "KLT",
+      "mode": "AUTO_MAP_POSE",
+      "n": 63065,
+      "epe_m_s": 0.4988473372680737
+    }
+  ],
+  "finding": "Automatic camera compensation introduces substantial false speed in M02; failure preserved",
+  "not_real_mobile_city_validation": true
+}

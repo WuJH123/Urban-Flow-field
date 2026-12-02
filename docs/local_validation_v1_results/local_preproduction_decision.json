@@ -1,0 +1,42 @@
+{
+  "decision": "GO_LIMITED",
+  "engineering_status": "COMPUTATIONAL_INTEGRITY_VERIFIED",
+  "scientific_status": "SCOPED_GENERATIVE_BENCHMARK_AND_CONDITIONAL_OBSERVATIONS",
+  "publication_readiness": "NOT_SUBMISSION_READY: limited real field precision and real moving-camera evidence; no persistent new-data DOI",
+  "production_authorized": true,
+  "authorized_scope": [
+    "controlled 3D synthetic motion/reference under documented geometry",
+    "numerical prototype scenarios with independent mesh/solver checks",
+    "explicitly generative surface-depth assumption paired videos",
+    "path benchmark R and failure/quality Q records",
+    "V1 author-calibrated field inheritance only for source_inheritance_metrics.csv projects; each new source must pass its raw/unit/time correspondence audit"
+  ],
+  "excluded_scope": [
+    "certified real flood dense physical velocities",
+    "real urban moving/dashcam accuracy claim",
+    "dense independent instrument city truth",
+    "field simultaneous mosaics",
+    "claim that current image observations improve independent model background"
+  ],
+  "mandatory_remaining_evidence": [
+    "For high-quality field metric claims, independently support survey/water-plane/time-chain and motion-reference validity",
+    "For real mobile-city performance claims, acquire qualified public moving-camera reference or limit paper to generative camera benchmark",
+    "Show independent hydraulic scenario coverage before generalization claims",
+    "Persistent open dataset archive, source attribution and license review before manuscript submission"
+  ],
+  "local_full_production_started": false,
+  "remote_full_production_started": false,
+  "artificial_global_numeric_vetoes": false,
+  "isolated_package_verification": [
+    {
+      "package": "HydroFlow-Bench-v1.0-local-validation-candidate.zip",
+      "passed": true,
+      "scope": "actual preliminary isolated array/manifest validation; final archives independently rechecked below"
+    },
+    {
+      "package": "HydroFlow-Bench-v1.0-local-qualified-subset.zip",
+      "passed": true,
+      "scope": "actual preliminary isolated array/manifest validation; final archives independently rechecked below"
+    }
+  ]
+}

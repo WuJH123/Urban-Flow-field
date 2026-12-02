@@ -1,0 +1,173 @@
+{
+  "actual_categories": [
+    {
+      "category": "config",
+      "files": 8,
+      "bytes": 57256
+    },
+    {
+      "category": "field",
+      "files": 2123,
+      "bytes": 9025950
+    },
+    {
+      "category": "figures",
+      "files": 38,
+      "bytes": 7274791
+    },
+    {
+      "category": "fixed",
+      "files": 32,
+      "bytes": 9267009
+    },
+    {
+      "category": "literature",
+      "files": 13,
+      "bytes": 802778
+    },
+    {
+      "category": "logs",
+      "files": 103,
+      "bytes": 94572
+    },
+    {
+      "category": "metadata",
+      "files": 16,
+      "bytes": 1966729
+    },
+    {
+      "category": "motion",
+      "files": 114,
+      "bytes": 166765686
+    },
+    {
+      "category": "quality",
+      "files": 3,
+      "bytes": 11616
+    },
+    {
+      "category": "reconstruction",
+      "files": 336,
+      "bytes": 23597311
+    },
+    {
+      "category": "references",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "category": "release",
+      "files": 5183,
+      "bytes": 1874396981
+    },
+    {
+      "category": "reports",
+      "files": 26,
+      "bytes": 89774
+    },
+    {
+      "category": "sources",
+      "files": 57,
+      "bytes": 1907738604
+    },
+    {
+      "category": "transient",
+      "files": 324,
+      "bytes": 173798371
+    },
+    {
+      "category": "validation",
+      "files": 9,
+      "bytes": 78548
+    }
+  ],
+  "actual_motion_case_units": [
+    {
+      "case": "M01",
+      "video_bytes": 852003,
+      "reference_bytes": 1826567,
+      "total_bytes": 5177723
+    },
+    {
+      "case": "M02",
+      "video_bytes": 4905558,
+      "reference_bytes": 7234104,
+      "total_bytes": 23686235
+    },
+    {
+      "case": "M03",
+      "video_bytes": 1835461,
+      "reference_bytes": 7269362,
+      "total_bytes": 20098735
+    },
+    {
+      "case": "M04",
+      "video_bytes": 4869500,
+      "reference_bytes": 8738454,
+      "total_bytes": 25126208
+    },
+    {
+      "case": "M05",
+      "video_bytes": 4881391,
+      "reference_bytes": 8778622,
+      "total_bytes": 25038789
+    },
+    {
+      "case": "M06",
+      "video_bytes": 4875078,
+      "reference_bytes": 8885368,
+      "total_bytes": 24672944
+    },
+    {
+      "case": "M07_TRANSLATION_HOLDOUT",
+      "video_bytes": 4883559,
+      "reference_bytes": 8754176,
+      "total_bytes": 21185969
+    },
+    {
+      "case": "M08_TURN_HOLDOUT",
+      "video_bytes": 4875480,
+      "reference_bytes": 8782844,
+      "total_bytes": 21183268
+    }
+  ],
+  "measured_case_mean_bytes": 20771233.875,
+  "prospective_10_additional_render_variants_bytes": 207712338,
+  "estimate_scope": "same render dimensions/duration only, not ten independent hydraulic experiments",
+  "actual_hydro_reference_bytes": [
+    {
+      "scenario": "LAKE",
+      "bytes": 266330,
+      "cells": 1156,
+      "frames": 16
+    },
+    {
+      "scenario": "S01",
+      "bytes": 1327959,
+      "cells": 1156,
+      "frames": 101
+    },
+    {
+      "scenario": "S02",
+      "bytes": 1381104,
+      "cells": 1156,
+      "frames": 101
+    },
+    {
+      "scenario": "S03",
+      "bytes": 1448082,
+      "cells": 1156,
+      "frames": 101
+    },
+    {
+      "scenario": "S02_BACKGROUND",
+      "bytes": 1356916,
+      "cells": 1156,
+      "frames": 101
+    }
+  ],
+  "whole_session_peak": "NOT_MEASURED; do not infer from final occupancy",
+  "instrumented_run": "logs/latest_cli_run.json sampled peak only during CLI invocation",
+  "gpu": "RTX4060 laptop observed; no GPU baseline or deep network training run",
+  "budget_gb": 10
+}

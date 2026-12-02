@@ -1,0 +1,7 @@
+﻿source,actual_video,time,scale,reference,pairing,eligibility
+Rive-de-Gier,True,source PIV interval; project image order,source survey and DLT conditional water plane,B published visual statistics,"same project pair list, absolute video crop UNKNOWN",conditional V1/Q; no independent physical accuracy
+Liege manual,True,actual video PTS,"shared source camera, water z.1m",B human-reviewed material tracks,"21 tracks, two clips, one reviewer",limited short-time visual comparison; repeat uncertainty UNKNOWN
+3D kinematic,True,generated exact .1s,specified metric scene,rendered 3D motion,frame/particle IDs,controlled camera benchmark; not real dashcam
+ANUGA coupled,True,generated exact .4s,specified prototype metric mesh,numerical depth-average + explicit particle advection assumption,hydro SHA256 and RK2 intervals,synthetic visual-hydro benchmark
+BFHGO3,False,original hydrographs t(s),"source units l/s, mm, m/s",instruments and published visual series,different geometry from local prototype,context only; no direct experimental model accuracy
+MARV,False,second-resolution labels insufficient,.05m nominal orthos; EPSG6335,depth averaged ADCP,not established,"BLOCKED for image velocimetry, metadata reusable"

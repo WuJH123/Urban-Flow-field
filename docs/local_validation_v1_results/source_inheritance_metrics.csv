@@ -1,0 +1,4 @@
+﻿project,source_pairs,nodes,time_support_s,coverage,median_speed_m_s,maximum_unit_conversion_error_m_s,certification_level,scope
+cldrivon_131423,55,305,1.8333333333333335,0.05055141579731744,1.3468304069615717,0.0,V1,author-calibrated conditional field observations; source filtering inherited; not new independent accuracy evidence
+cldrivon_132407,27,203,0.9,0.24302134646962234,1.5743581304425855,0.0,V1,author-calibrated conditional field observations; source filtering inherited; not new independent accuracy evidence
+cldrivon_134526,40,253,1.3333333333333335,0.8990118577075099,2.4053584317755616,0.0,V1,author-calibrated conditional field observations; source filtering inherited; not new independent accuracy evidence

@@ -1,0 +1,50 @@
+status: AUTHORIZED_LIMITED
+actually_started: false
+code_sha256: 5063881d3518c5817d035a2333684db14a9b7a3154ad82b54a53fc89a7feb65e
+checkout: https://github.com/WuJH123/Urban-Flow-field
+source_order:
+- 3D kinematic benchmark
+- independent numerical scenario batches
+- RK2 coupled render and observation benchmark
+- qualified real-source diagnostics
+raw_download_core_bytes: 1861548246
+source_manifest: metadata/source_file_inventory.parquet
+source_versions: metadata/source_registry.csv
+parameters: configs/local_validation_v1.yaml plus preserved config/*amendment*
+batches:
+  unit: independent hydraulic scenario before camera/appearance variants
+  render_paths_per_scenario:
+  - FIXED
+  - FORWARD
+  - TURN
+  initial_batch_scenarios: 3
+  workers: 3
+  omp_threads_per_solver: 1
+environment:
+  main: Python with requirements-local-validation.txt
+  hydro: separate Python3.11+ environment; anuga==4.2.0; HYDROFLOW_ANUGA_PYTHON points
+    to interpreter
+cache: frozen config, code SHA256, stage signatures and reference SHA256; verify inputs
+  before reuse; failed partial stage never marked complete
+quality_gates: physical time/scale/reference semantics, solver quality, explicit uncertainty,
+  no target leakage; per-product certification
+storage_forecast: storage_forecast.json actual per-case units; recompute before adding
+  longer/larger scenes
+failure_isolation: write task failure log and keep Q diagnostics; continue independent
+  stages
+remote_commands:
+- python run_local_validation_v1.py --stage P04 --resume
+- python run_local_validation_v1.py --stage P05 --resume
+- python run_local_validation_v1.py --stage P06 --resume
+- python run_local_validation_v1.py --stage P07 --resume
+- python run_local_validation_v1.py --verify-only
+forbidden_scope:
+- certified real flood dense physical velocities
+- real urban moving/dashcam accuracy claim
+- dense independent instrument city truth
+- field simultaneous mosaics
+- claim that current image observations improve independent model background
+new_scenarios: Must specify independently meaningful hydraulic boundary/geometry/friction
+  change. Added cameras alone do not increase independent physics count.
+archive: versioned DOI repository for derived data; raw data by fixed DOI+file checksum;
+  no DOI minted in this run

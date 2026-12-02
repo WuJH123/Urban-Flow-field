@@ -1,0 +1,49 @@
+{
+  "status": "PASS_LIMITED",
+  "sequences": [
+    {
+      "scenario_id": "S02",
+      "camera_trajectory_id": "FIXED",
+      "frames": 51,
+      "start_s": 0.0,
+      "end_s": 20.0,
+      "path": "transient/coupled_rk2/FIXED",
+      "hydro_sha256": "8ad7ea9c0d5f668933c577d97bcff8e08e0dad7659cb1feede7c92195ae77e34",
+      "reference_sha256": "fb52022092172c17e990369320285dcd9fb3cdb585212cd874d6a6afbc13c09b",
+      "video_sha256": "b41ab9781028978dde374c2ae54fb5d28877f856fa2651f0b6261b27205b3c35",
+      "surface_velocity_assumption": "u_surface=u_bar synthetic advection only",
+      "actual_numeric_scenario_count": 1
+    },
+    {
+      "scenario_id": "S02",
+      "camera_trajectory_id": "FORWARD",
+      "frames": 51,
+      "start_s": 0.0,
+      "end_s": 20.0,
+      "path": "transient/coupled_rk2/FORWARD",
+      "hydro_sha256": "8ad7ea9c0d5f668933c577d97bcff8e08e0dad7659cb1feede7c92195ae77e34",
+      "reference_sha256": "5ffc05c8689fb7e37a6f803d9e36575d295d528b20a0634be3150ead010d1bc0",
+      "video_sha256": "23d2a7bc741c5c7f8c89f4de69e1e2f2b547ff6a370acfba5f710b85e8812e7d",
+      "surface_velocity_assumption": "u_surface=u_bar synthetic advection only",
+      "actual_numeric_scenario_count": 1
+    },
+    {
+      "scenario_id": "S02",
+      "camera_trajectory_id": "TURN",
+      "frames": 51,
+      "start_s": 0.0,
+      "end_s": 20.0,
+      "path": "transient/coupled_rk2/TURN",
+      "hydro_sha256": "8ad7ea9c0d5f668933c577d97bcff8e08e0dad7659cb1feede7c92195ae77e34",
+      "reference_sha256": "6c43e845ea11cfadf32b2d281bc1ceb5bd74bffaac214393120401d089903c21",
+      "video_sha256": "ece86a181bf1e18156d9849d0b45bff46471175ed0f838260a2181111d408410",
+      "surface_velocity_assumption": "u_surface=u_bar synthetic advection only",
+      "actual_numeric_scenario_count": 1
+    }
+  ],
+  "one_hydrodynamic_scenario_not_three": true,
+  "source_class": "SYNTHETIC_HYDRO_RENDER",
+  "exact_source_hydro_hash_shared": true,
+  "estimated_motion_inputs": "video and initial static metric map, no future true poses/particle targets",
+  "surface_depth_hypothesis_not_real_physical_validation": true
+}

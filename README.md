@@ -82,3 +82,4 @@ GitHub 仅保存代码、研究框架与说明。原始数据和处理产物保�
 当前范围为限定型视觉/生成基准：原作者校正向量继承与新DLT/NCC诊断分开；三维相机参考是合成数据；深均—水面关系仅用于生成假设。没有真实行车记录仪或真实移动城市相机独立真值，当前图像更新没有改善独立水动力背景模型。负结果、拒测和未知不确定性均保留。
 
 代码、配置、测试及脱敏小报告进入Git；原始影像、大型数组和候选ZIP仅保存在本地，未宣称已取得新数据DOI或启动全量生产。
+`v1.0` 脱敏科学验收记录见 [完整执行报告](docs/local_validation_v1_results/local_validation_execution_report_zh.md) 和 [产品认证范围](docs/local_validation_v1_results/production_whitelist.csv)。

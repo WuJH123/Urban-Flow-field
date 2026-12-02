@@ -1,0 +1,8 @@
+﻿street,acquisition_a,acquisition_b,nominal_filename_gap_s,nearest_grid_distance_median_m,within_half_m_overlap_fraction,same_coordinate_frame,not_simultaneous,exact_clock_uncertainty,cross_video_truth_available
+cldrivon,cldrivon_131423,cldrivon_132139,436,0.48507731342539306,0.5147540983606558,source street survey inheritance,True,UNKNOWN,False
+cldrivon,cldrivon_131423,cldrivon_132407,584,0.37476659402886886,0.7180327868852459,source street survey inheritance,True,UNKNOWN,False
+cldrivon,cldrivon_131423,cldrivon_134526,1863,0.6550763314301706,0.46557377049180326,source street survey inheritance,True,UNKNOWN,False
+cldrivon,cldrivon_132139,cldrivon_132407,148,0.40897577718815303,0.6266666666666667,source street survey inheritance,True,UNKNOWN,False
+cldrivon,cldrivon_132139,cldrivon_134526,1427,0.8863473324882978,0.41333333333333333,source street survey inheritance,True,UNKNOWN,False
+cldrivon,cldrivon_132407,cldrivon_134526,1279,0.5481788029466292,0.4827586206896552,source street survey inheritance,True,UNKNOWN,False
+republique,republique_131000,republique_133000,1200,7.124741823392621,0.07815275310834814,source street survey inheritance,True,UNKNOWN,False

@@ -1,0 +1,45 @@
+{
+  "all_computational_checks_passed": true,
+  "checks": 68,
+  "summary": {
+    "submission_events": 24,
+    "unique_reviewed_tasks": 21,
+    "accepted_unique_material_tracks": 21,
+    "reviewers": 1,
+    "clips": 2,
+    "unique_frame_intervals": 10,
+    "unique_time_union_s": 0.3999999999999986,
+    "summed_track_duration_s": 4.199999999999985,
+    "independent_repeat_annotations": 0,
+    "reference_intervals": 105,
+    "grid_matched_intervals": 10,
+    "grid_EPE_m_s": 0.08736728291031791,
+    "local_accepted_intervals": 45,
+    "local_EPE_m_s": 0.1010024729257186,
+    "common_grid_local_intervals": 10,
+    "common_grid_EPE_m_s": 0.08736728291031833,
+    "common_local_EPE_m_s": 0.08744823860906764,
+    "grid_matched_tracks": 2,
+    "local_accepted_tracks": 11,
+    "reference_speed_median_m_s": 0.23244483468252738,
+    "reference_speed_p10_m_s": 0.11691678654241713,
+    "reference_speed_p90_m_s": 0.3473151438441314,
+    "evidence": "B_HUMAN_REVIEWED_VISUAL",
+    "status": "PASS_LIMITED",
+    "limitations": [
+      "Single acquisition, two short clips, one reviewer; no independent repeat annotation",
+      "Intervals from the same track and clip are correlated; not 105 independent trials",
+      "Shared original calibration and nominal water elevation; not instrument truth",
+      "Automatic candidate selection and match rejection may cause selection bias",
+      "Manual reference availability is established; general short-time velocity accuracy is not thereby certified"
+    ]
+  },
+  "input_hashes": {
+    "fixed\\human_review_snapshot.json": "4735093d45545173cfa7a426434b05cc535a1c0990924552a6b37eb02b980d85",
+    "fixed\\trajectory_piv_comparison.parquet": "2db537ac77d69d9b2c5cb2115d4bd3c896d31e777d4aa4da6e72ab1bbfdf51f9",
+    "fixed\\trajectory_local_ncc_comparison.parquet": "67e5e79662d8c361524368e004fd10bed37fe7cb55d07e850475fd6ff8170e6e",
+    "fixed\\trajectory_local_image_support.npz": "b8627ce0a4bba97ded291f46a69755b2a6cbdbabc697699168d2ad1734d8ea2e",
+    "fixed\\annotation_workbench\\camera.json": "59a5e07895b2189d7fc8bf10d74b352d6c084069e173322998477bf9f2706d1a",
+    "fixed\\annotation_workbench\\tasks.json": "b01f46728d4d4bcbc8fa9e1025b75d755cac48b0c1733265e9400846abe14eaf"
+  }
+}

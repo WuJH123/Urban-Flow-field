@@ -1,0 +1,80 @@
+{
+  "gates": [
+    {
+      "gate": "G0",
+      "status": "PASS",
+      "evidence": "metadata/source_file_inventory.parquet; release_manifest.json",
+      "reason": "Core source license, version and SHA256 present; raw bytes rechecked where available, derived package hashes checked separately"
+    },
+    {
+      "gate": "G1",
+      "status": "PASS_LIMITED",
+      "evidence": "field/*/field_reference_arrays.npz; field_video_project_crosswalk.csv",
+      "reason": "Real city event established, source-scaled estimates conditional; substantial mismatch and geometry/time limits prevent accuracy certification"
+    },
+    {
+      "gate": "G2",
+      "status": "PASS_LIMITED",
+      "evidence": "fixed/human_review_snapshot.json; validation/manual_reference_independent_verification.json",
+      "reason": "Actual human review, one reviewer and two short clips; not independent instrument truth, uncertainty unknown"
+    },
+    {
+      "gate": "G3",
+      "status": "PASS_LIMITED",
+      "evidence": "motion/M*/reference.npz; evaluation_arrays*.npz",
+      "reason": "Exact 3D generative reference verified, both still/moving water tested. Automatic estimates fail some cases; no real mobile city camera"
+    },
+    {
+      "gate": "G4",
+      "status": "PASS_LIMITED",
+      "evidence": "transient/*boundaryfix.npz; hydro_convergence_metrics.csv; logs/anuga_official_validation_final.log",
+      "reason": "Actual solver and upstream analytical test; meaningful mesh sensitivity and no geometry-matched experimental validation"
+    },
+    {
+      "gate": "G5",
+      "status": "PASS_LIMITED",
+      "evidence": "transient/coupled_rk2/*/reference.npz",
+      "reason": "Corrected RK2 pairing actually recomputed; surface=depth-average is generative assumption, not measured physics"
+    },
+    {
+      "gate": "G6",
+      "status": "PASS_LIMITED",
+      "evidence": "reconstruction/*_inputs.npz; *_reference.npz; reconstruction_predictions.zarr",
+      "reason": "Actual path frustum/visibility and heldout targets. Image observations do not improve independent background in current tests"
+    },
+    {
+      "gate": "G7",
+      "status": "PASS_LIMITED",
+      "evidence": "quality/*; metadata/product_level_certification.csv",
+      "reason": "Errors/rejects/unknown uncertainty retained; field topology and real-domain probability calibration not established"
+    },
+    {
+      "gate": "G8",
+      "status": "PASS_LIMITED",
+      "evidence": "reconstruction/reconstruction_splits.json; validation/leakage_audit.json",
+      "reason": "Targets separate from model inputs; current development exposed historical cases; added camera holdouts not independent hydrodynamics"
+    },
+    {
+      "gate": "G9",
+      "status": "PASS_LIMITED",
+      "evidence": "reports/scientific_novelty_evidence.csv",
+      "reason": "C1–C4 have actual products with limited scope; source field already contains per-pair visual vectors"
+    },
+    {
+      "gate": "G10",
+      "status": "PASS",
+      "evidence": "release/release_manifest.json; validation/release_isolated_verification.json",
+      "reason": "Actual isolated candidate array/manifest recomputation and qualified scoped checks"
+    },
+    {
+      "gate": "G11",
+      "status": "PASS_LIMITED",
+      "evidence": "configs/local_validation_v1.yaml; run_local_validation_v1.py; requirements-local-validation.txt",
+      "reason": "Portable derived-package verification and synthetic scoped production; legacy raw-regeneration prerequisites separately documented"
+    }
+  ],
+  "computational_integrity": true,
+  "checks": 520,
+  "failed_checks": [],
+  "scope": "Each PASS applies only to its stated evidence; no global physical accuracy certification"
+}

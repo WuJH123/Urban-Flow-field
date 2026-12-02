@@ -1,0 +1,8 @@
+﻿product,count,unit,independence
+real_flood_video_projects,6,acquisitions,"one event, two streets"
+conditional_author_inherited_field_products,3,acquisitions,same event; source outputs already public
+human_reviewed_tracks,21,tracks,"one acquisition, two clips"
+3D_kinematic_reference,8,camera cases,same kinematic water velocity
+transient_hydro_reference,3,numerical scenarios,"prototype, not experiment validated"
+coupled_visual_hydro,3,camera paths,one S02 hydraulic simulation
+async_reconstruction,168,evaluation trials,one reference hydraulic scenario

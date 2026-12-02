@@ -1,0 +1,17 @@
+[
+  {
+    "project": "cldrivon_132139.lspiv",
+    "reason": "Source displacement/physical velocity semantics differ: cldrivon_132139 vel_filter/filter_piv0008.dat max_delta=1.1167020196540527",
+    "status": "BLOCKED_SOURCE_SEMANTICS"
+  },
+  {
+    "project": "republique_131000.lspiv",
+    "reason": "Source displacement/physical velocity semantics differ: republique_131000 vel_filter/filter_piv0003.dat max_delta=0.30478735895629966",
+    "status": "BLOCKED_SOURCE_SEMANTICS"
+  },
+  {
+    "project": "republique_133000.lspiv",
+    "reason": "Source displacement/physical velocity semantics differ: republique_133000 vel_filter/filter_piv0001.dat max_delta=2.8298694524835146",
+    "status": "BLOCKED_SOURCE_SEMANTICS"
+  }
+]

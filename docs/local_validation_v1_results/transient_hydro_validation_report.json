@@ -1,0 +1,100 @@
+{
+  "status": "PASS_LIMITED",
+  "official_dam_break_passed": true,
+  "official_assertions": "unchanged upstream stage and momentum tolerances; reported velocity errors also retained, not separately asserted by upstream",
+  "lake_maximum_speed_m_s": 1.750175580396212e-15,
+  "scenarios": [
+    {
+      "scenario": "LAKE",
+      "reference_file": "transient/LAKE_dx0.4_dt0.2_dry1mm_boundaryfix.npz",
+      "cells": 1156,
+      "frames": 16,
+      "runtime_s": 0.28665100000216626,
+      "wet_cells_start": 1156,
+      "wet_cells_end": 1156,
+      "maximum_depth_m": 0.3096666634082794,
+      "maximum_wet_speed_m_s": 1.750175580396212e-15,
+      "maximum_mass_residual_m3": 1.7763568394002505e-15,
+      "source_class": "NUMERICAL_HYDRO",
+      "role": "reference scenario"
+    },
+    {
+      "scenario": "S01",
+      "reference_file": "transient/S01_dx0.4_dt0.2_dry1mm_boundaryfix.npz",
+      "cells": 1156,
+      "frames": 101,
+      "runtime_s": 1.35964629999944,
+      "wet_cells_start": 916,
+      "wet_cells_end": 868,
+      "maximum_depth_m": 0.08216264098882675,
+      "maximum_wet_speed_m_s": 0.8555124402046204,
+      "maximum_mass_residual_m3": 6.661338147750939e-16,
+      "source_class": "NUMERICAL_HYDRO",
+      "role": "reference scenario"
+    },
+    {
+      "scenario": "S02",
+      "reference_file": "transient/S02_dx0.4_dt0.2_dry1mm_boundaryfix.npz",
+      "cells": 1156,
+      "frames": 101,
+      "runtime_s": 1.7855497999989893,
+      "wet_cells_start": 916,
+      "wet_cells_end": 904,
+      "maximum_depth_m": 0.11919470876455307,
+      "maximum_wet_speed_m_s": 1.1091418266296387,
+      "maximum_mass_residual_m3": 8.881784197001252e-16,
+      "source_class": "NUMERICAL_HYDRO",
+      "role": "reference scenario"
+    },
+    {
+      "scenario": "S03",
+      "reference_file": "transient/S03_dx0.4_dt0.2_dry1mm_boundaryfix.npz",
+      "cells": 1156,
+      "frames": 101,
+      "runtime_s": 1.8333055000111926,
+      "wet_cells_start": 916,
+      "wet_cells_end": 1116,
+      "maximum_depth_m": 0.20275205373764038,
+      "maximum_wet_speed_m_s": 1.3320497274398804,
+      "maximum_mass_residual_m3": 2.220446049250313e-15,
+      "source_class": "NUMERICAL_HYDRO",
+      "role": "reference scenario"
+    },
+    {
+      "scenario": "S02_BACKGROUND",
+      "reference_file": "transient/S02_BACKGROUND_dx0.4_dt0.2_dry1mm_boundaryfix.npz",
+      "cells": 1156,
+      "frames": 101,
+      "runtime_s": 1.1218689999950584,
+      "wet_cells_start": 916,
+      "wet_cells_end": 888,
+      "maximum_depth_m": 0.10250453650951385,
+      "maximum_wet_speed_m_s": 0.8583076596260071,
+      "maximum_mass_residual_m3": 1.1102230246251565e-15,
+      "source_class": "NUMERICAL_HYDRO",
+      "role": "perturbed background, never truth"
+    }
+  ],
+  "convergence": [
+    {
+      "kind": "spatial_mesh_refinement",
+      "comparison_file": "S02_dx0.2_dt0.2_dry1mm_boundaryfix.npz",
+      "depth_rmse_m": 0.012218574993312359,
+      "velocity_epe_m_s": 0.0884883925318718,
+      "common_wet_fraction": 0.7509335708657371,
+      "interpretation": "sensitivity, not exact solution or calibrated error bound"
+    },
+    {
+      "kind": "yield/output_interval_sensitivity",
+      "comparison_file": "S02_dx0.4_dt0.1_dry1mm_boundaryfix.npz",
+      "depth_rmse_m": 4.618363527697511e-05,
+      "velocity_epe_m_s": 0.00037628112477250397,
+      "common_wet_fraction": 0.7590873274178629,
+      "interpretation": "sensitivity, not exact solution or calibrated error bound"
+    }
+  ],
+  "experimental_pointwise_validation": "NOT_ESTABLISHED",
+  "real_raw_experiment_video": "NOT_PRESENT_IN_REPOSITORY_FILE_LIST",
+  "surface_depth_relation": "generative assumption only",
+  "failed_boundary_runs_preserved": true
+}

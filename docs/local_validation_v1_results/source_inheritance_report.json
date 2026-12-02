@@ -1,0 +1,42 @@
+{
+  "status": "PASS_LIMITED",
+  "products": [
+    {
+      "project": "cldrivon_131423",
+      "source_pairs": 55,
+      "nodes": 305,
+      "time_support_s": 1.8333333333333335,
+      "coverage": 0.05055141579731744,
+      "median_speed_m_s": 1.3468304069615717,
+      "maximum_unit_conversion_error_m_s": 0.0,
+      "certification_level": "V1",
+      "scope": "author-calibrated conditional field observations; source filtering inherited; not new independent accuracy evidence"
+    },
+    {
+      "project": "cldrivon_132407",
+      "source_pairs": 27,
+      "nodes": 203,
+      "time_support_s": 0.9,
+      "coverage": 0.24302134646962234,
+      "median_speed_m_s": 1.5743581304425855,
+      "maximum_unit_conversion_error_m_s": 0.0,
+      "certification_level": "V1",
+      "scope": "author-calibrated conditional field observations; source filtering inherited; not new independent accuracy evidence"
+    },
+    {
+      "project": "cldrivon_134526",
+      "source_pairs": 40,
+      "nodes": 253,
+      "time_support_s": 1.3333333333333335,
+      "coverage": 0.8990118577075099,
+      "median_speed_m_s": 2.4053584317755616,
+      "maximum_unit_conversion_error_m_s": 0.0,
+      "certification_level": "V1",
+      "scope": "author-calibrated conditional field observations; source filtering inherited; not new independent accuracy evidence"
+    }
+  ],
+  "distinct_from_new_DLT_NCC": true,
+  "new_independent_physical_truth": false,
+  "contribution": "standardized reference/QC/time-support interface; source per-pair vectors already public",
+  "no_sensor_fit_of_scale_or_timing": true
+}

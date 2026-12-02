@@ -1,0 +1,233 @@
+version: local1
+fields:
+  source_id:
+    definition: source id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  source_doi:
+    definition: source doi
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  source_version:
+    definition: source version
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  license:
+    definition: license
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  event_id:
+    definition: event id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  facility_id:
+    definition: facility id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  hydrodynamic_scenario_id:
+    definition: hydrodynamic scenario id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  acquisition_id:
+    definition: acquisition id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  camera_id:
+    definition: camera id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  camera_trajectory_id:
+    definition: camera trajectory id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  video_id:
+    definition: video id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  frame_id:
+    definition: frame id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  timestamp_utc:
+    definition: timestamp utc
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  timestamp_relative_s:
+    definition: timestamp relative s
+    missing: null/NaN; never zero-filled unknown
+    unit: s
+  event_relative_time_s:
+    definition: event relative time s
+    missing: null/NaN; never zero-filled unknown
+    unit: s
+  clock_uncertainty_s:
+    definition: unknown absolute-clock uncertainty remains null, not zero
+    unit: s
+  time_basis:
+    definition: time basis
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  coordinate_system_id:
+    definition: coordinate system id
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  pixel_x:
+    definition: pixel x
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  pixel_y:
+    definition: pixel y
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  world_x_m:
+    definition: world x m
+    missing: null/NaN; never zero-filled unknown
+    unit: m
+  world_y_m:
+    definition: world y m
+    missing: null/NaN; never zero-filled unknown
+    unit: m
+  water_surface_elevation_m:
+    definition: water surface elevation m
+    missing: null/NaN; never zero-filled unknown
+    unit: m
+  camera_pose_reference_type:
+    definition: camera pose reference type
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  t_start_s:
+    definition: t start s
+    missing: null/NaN; never zero-filled unknown
+    unit: s
+  t_end_s:
+    definition: t end s
+    missing: null/NaN; never zero-filled unknown
+    unit: s
+  displacement_x_px:
+    definition: displacement x px
+    missing: null/NaN; never zero-filled unknown
+    unit: px
+  displacement_y_px:
+    definition: displacement y px
+    missing: null/NaN; never zero-filled unknown
+    unit: px
+  apparent_motion:
+    definition: two-component image displacement between the actual camera frames
+    unit: px
+  camera_induced_motion:
+    definition: static-particle camera-motion counterfactual in native reference arrays;
+      not additively decomposed under perspective
+    unit: px
+  material_displacement:
+    definition: 3D metric particle displacement in normalized synthetic records; native
+      fixed-view counterfactual separately named material_displacement_px
+    unit: m
+  u_surface_m_s:
+    definition: material surface velocity estimate or explicit synthetic generative
+      velocity; never unlabelled depth-average conversion
+    unit: m/s
+  v_surface_m_s:
+    definition: v surface m s
+    missing: null/NaN; never zero-filled unknown
+    unit: m/s
+  u_depth_averaged_m_s:
+    definition: u depth averaged m s
+    missing: null/NaN; never zero-filled unknown
+    unit: m/s
+  v_depth_averaged_m_s:
+    definition: v depth averaged m s
+    missing: null/NaN; never zero-filled unknown
+    unit: m/s
+  water_depth_m:
+    definition: water depth m
+    missing: null/NaN; never zero-filled unknown
+    unit: m
+  water_mask:
+    definition: true only for reviewed tracer or known synthetic surface; unknown
+      real-field topology remains null
+  visibility_mask:
+    definition: visibility mask
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  occlusion_mask:
+    definition: occlusion mask
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  geometry_valid:
+    definition: certified within stated model; null if only conditional source projection
+    missing: unknown != analysis ROI
+  motion_valid:
+    definition: motion valid
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  observation_valid:
+    definition: observation valid
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  temporal_support:
+    definition: actual observation duration for individual records; window support
+      separately stored
+    unit: s
+  spatial_support:
+    definition: spatial support
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  reference_type:
+    definition: reference type
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  reference_comparable:
+    definition: comparable only for stated operator/time/space support, not a global
+      truth flag
+    missing: null if unresolved
+  quality_flag:
+    definition: quality flag
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  uncertainty_status:
+    definition: uncertainty status
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  is_reconstructed:
+    definition: is reconstructed
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  certification_level:
+    definition: certification level
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+  source_class:
+    definition: source class
+    missing: null/NaN; never zero-filled unknown
+    unit: category, boolean, or support object
+source_classes:
+- REAL_FIELD
+- REAL_LAB
+- SYNTHETIC_KINEMATIC
+- NUMERICAL_HYDRO
+- SYNTHETIC_HYDRO_RENDER
+- RECONSTRUCTED
+certification:
+  V0: pixel motion
+  V1: conditional metric estimate
+  V2: quality-supported within explicitly stated real or synthetic scope
+  V3: independent instrument supported extent only
+  R: reconstructed
+  Q: quality or failure
+normalized_table_scope: all accepted new field observations + 105 human reference
+  intervals + deterministic every30th eligible synthetic particle; complete arrays
+  remain native, not duplicated
+uncertainty: unknown components remain UNKNOWN; sensitivities are not calibrated 95%
+  intervals
+native_mappings:
+  field_velocity_xy: u_surface_m_s, v_surface_m_s; conditional source plane or author
+    inheritance, distinct method attributes
+  hydro_u_bar_v_bar: u_depth_averaged_m_s, v_depth_averaged_m_s; not measured surface
+    velocities
+  hydro_h: water_depth_m; numerical h>.001 wet rule
+  motion_apparent_displacement: actual apparent image displacement in px
+  motion_material_velocity: 3D generative particle material velocity in m/s
+  reconstruction_prediction: interval-mean model-reference velocity estimate; is_reconstructed=true,
+    evidence R
+  reconstruction_known_water_domain_mask: provided numerical main wet domain; not
+    predicted urban topology

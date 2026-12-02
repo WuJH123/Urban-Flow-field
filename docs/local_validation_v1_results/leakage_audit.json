@@ -1,0 +1,47 @@
+{
+  "actual_input": "reconstruction/B_IMAGE_ESTIMATED_R03_ASYNC_PATHS_inputs.npz",
+  "source_sha256": "15b8af82f691b5fb78286265735f844fc69cc4edd207b220cd31a604909974a2",
+  "causal_future_intervention": [
+    {
+      "method": "nearest",
+      "earlier_predictions_unchanged": true,
+      "future_perturbation_m_s": 1000.0,
+      "first_modified_index": 10
+    },
+    {
+      "method": "idw",
+      "earlier_predictions_unchanged": true,
+      "future_perturbation_m_s": 1000.0,
+      "first_modified_index": 10
+    },
+    {
+      "method": "rbf",
+      "earlier_predictions_unchanged": true,
+      "future_perturbation_m_s": 1000.0,
+      "first_modified_index": 10
+    },
+    {
+      "method": "spacetime_idw",
+      "earlier_predictions_unchanged": true,
+      "future_perturbation_m_s": 1000.0,
+      "first_modified_index": 10
+    },
+    {
+      "method": "temporal_linear",
+      "earlier_predictions_unchanged": true,
+      "future_perturbation_m_s": 1000.0,
+      "first_modified_index": 10
+    },
+    {
+      "method": "background_update",
+      "earlier_predictions_unchanged": true,
+      "future_perturbation_m_s": 1000.0,
+      "first_modified_index": 10
+    }
+  ],
+  "target_values_passed_to_predictor": false,
+  "hidden_target_fields_in_inputs": false,
+  "split": "historical exposed development and 2 new camera trajectories; same kinematics not independent hydraulics",
+  "wet_mask": "provided benchmark input, velocity inference conditional on known numerical wet domain",
+  "all_interventions_passed": true
+}

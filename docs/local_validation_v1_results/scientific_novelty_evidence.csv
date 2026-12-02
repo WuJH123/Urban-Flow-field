@@ -1,0 +1,5 @@
+﻿contribution,status,actual,evidence,limit
+C1,SUPPORTED_LIMITED,6 real flood video/project pairs and conditional short source-image products; 21 human lab trajectories,field/field_native_velocity.zarr; fixed/reviewed_tracks.parquet,field metric accuracy not established; source already supplies per-pair vectors
+C2,SUPPORTED_LIMITED,8 genuine 3D kinematic camera cases and explicit still-water/future-pose/scale controls,motion/M*/reference.npz; metrics_klt.csv,known initial metric static map; no actual moving city camera
+C3,SUPPORTED_LIMITED,3 transient hydraulic cases plus one equilibrium test and one background; S02 paired with 3 paths,transient/hydro_reference.zarr; coupled_rk2/*/reference.npz,"surface relation imposed; mesh sensitivity .0885m/s, experiment geometry different"
+C4,SUPPORTED_LIMITED,"168 actual path/random/depth-obscuration reconstruction trials, separate A/B and causal/offline",reconstruction/reconstruction_predictions.zarr; *_inputs.npz; *_reference.npz,one reference hydraulic scenario; B observations do not improve model background in current results
