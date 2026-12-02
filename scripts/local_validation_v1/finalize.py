@@ -171,6 +171,22 @@ python -m scripts.local_validation_v1.verify_science --root <extracted-package>
 
 '''
         text=text.replace('## 4. 真实短时视觉参考',supplement+'## 4. 真实短时视觉参考')
+    interface=facts.get('interface_observation_diagnostics',[])
+    if interface:
+        selected=[r for r in interface if r['context'].endswith('R02_SINGLE_PATH') or r['context'].endswith('R03_ASYNC_PATHS')]
+        detail='\n'.join(f"|{r['context']}|{r['observed_intervals']}|{r['observed_EPE_m_s']:.5f}|{r['background_same_observed_support_EPE_m_s']:.5f}|{r['fraction_observed_vectors_better_than_background']:.2%}|{r['estimated_endpoint_inside_solid']}|" for r in selected)
+        supplement='''### 水动力—图像—异步输入的独立接口复算
+
+独立程序直接从原水动力输出的三个采样点重建区间目标，并只使用图像NCC、估计位姿、初始度量地图和名义水面重建实际B类输入；核验路径交替、单位、节点及可用时间，未读取未来真实相机位姿来重建观测。所有接口数值一致，不存在以真实速度冒充图像输入的现象。
+
+|场景|观测向量区间|观测EPE(m/s)|同观测位置背景EPE(m/s)|优于背景的观测比例|估计终点落入固体|
+|---|---:|---:|---:|---:|---:|
+'''+detail+'''
+
+因此当前观测本身已比背景更嘈杂，不能把无增益归结为没有连接计算链。终点落入已知固体是额外几何拒测标记，保存在`quality/mobile_observation_geometry_qc.parquet`；其生成不使用目标速度。原冻结噪声输入及168组结果保持原样以供回归，不能把这些噪声观测称为V2合格物理测量，也不事后删除不利样本制造增益。接口审计与误差归因见`validation/end_to_end_interface_audit.json`和`observation_background_error_decomposition.csv`。
+
+'''
+        text=text.replace('## 8. C1–C4数据增量',supplement+'## 8. C1–C4数据增量')
     table(OUT/'metadata/verified_data_increment_statistics.csv',[dict(product='real_flood_video_projects',count=len(field),unit='acquisitions',independence='one event, two streets'),dict(product='conditional_author_inherited_field_products',count=len(inherited),unit='acquisitions',independence='same event; source outputs already public'),dict(product='human_reviewed_tracks',count=human['accepted_unique_material_tracks'],unit='tracks',independence='one acquisition, two clips'),dict(product='3D_kinematic_reference',count=len({r['case'] for r in motion}),unit='camera cases',independence='same kinematic water velocity'),dict(product='transient_hydro_reference',count=3,unit='numerical scenarios',independence='prototype, not experiment validated'),dict(product='coupled_visual_hydro',count=len(facts['coupled']),unit='camera paths',independence='one S02 hydraulic simulation'),dict(product='async_reconstruction',count=facts['reconstruction']['trials'],unit='evaluation trials',independence='one reference hydraulic scenario')])
     text=text.replace('实际168组：','初始6种基线预先列入配置；background_update为回顾性标准残差基线。S02是已暴露的回归样本，不以这些结果宣称盲测算法增益。图像NCC窗口提供局部影像运动，而评价目标是数值单元位置的区间平均深均速度；粒子路径、窗口和单元支持差异也是误差来源，不将其当作支持完全一致的仪器精度。实际168组：')
     (OUT/'reports/local_validation_execution_report_zh.md').write_text(text,encoding='utf8')
@@ -253,6 +269,8 @@ Full raw regeneration requires fixed DOI retrieval plus optional historical real
 
 def run():
     init()
+    from .audit_chain import run as replay_interfaces
+    replay_interfaces(ROOT,write=True)
     import zarr
     dataset=zarr.open_group(str(OUT/'reconstruction/reconstruction_predictions.zarr'),mode='a');dataset.attrs.update(methods_frozen=False,baseline_protocol='Six initial baselines; background_update is retrospective standard residual baseline, no blind independent efficacy claim');zarr.consolidate_metadata(str(OUT/'reconstruction/reconstruction_predictions.zarr'))
     d=pd.read_csv(OUT/'reconstruction/reconstruction_metrics.csv');d['protocol_role']=np.where(d.method=='background_update','RETROSPECTIVE_STANDARD_BASELINE','INITIAL_BASELINE');table(OUT/'reconstruction/reconstruction_metrics.csv',d)

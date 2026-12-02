@@ -109,6 +109,8 @@ def run(root=None,write=False,check_manifest=True):
         check('input_finite_observed_'+p.stem,np.isfinite(z['observed_values'][z['observed_mask']]).all() and np.isnan(z['observed_values'][~z['observed_mask']]).all(),'unknown not zero');check('actual_end_availability_'+p.stem,np.array_equal(z['available_at'],z['t_end']),float(z['available_at'][0]))
         check('heldout_mask_'+p.stem,np.array_equal(ref['test_mask'],z['known_water_domain_mask']&~z['observed_mask']),'known numerical main wet component provided explicitly')
     facts['reconstruction']=dict(trials=len(metric),actual_contexts=int(metric.context.nunique()),metrics=recomputed,common_support_gains=pd.read_csv(base/'reconstruction/causal_offline_comparison.csv').to_dict('records'))
+    from .audit_chain import run as replay_interfaces
+    interface=replay_interfaces(root,write=False);check('independent_hydro_camera_reconstruction_interfaces',interface['all_passed'],len(interface['checks']));facts['interface_observation_diagnostics']=interface['observation_diagnostics']
     gate('G6','PASS_LIMITED','reconstruction/*_inputs.npz; *_reference.npz; reconstruction_predictions.zarr','Actual path frustum/visibility and heldout targets. Image observations do not improve independent background in current tests')
     dictionary=base/'metadata/data_dictionary.yaml';quality=base/'quality/quality_scope.json';check('dictionary_and_quality_present',dictionary.exists() and quality.exists(),'definitions and uncertainty boundaries')
     gate('G7','PASS_LIMITED','quality/*; metadata/product_level_certification.csv','Errors/rejects/unknown uncertainty retained; field topology and real-domain probability calibration not established')
