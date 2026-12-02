@@ -10,6 +10,7 @@ def acquire(offline=False,budget=10,selection='all'):
             if offline:raise FileNotFoundError(meta)
             u=BASE+'/api/datasets/:persistentId/?persistentId='+config()['sources'][source];r=requests.get(u,timeout=60);r.raise_for_status();dump(meta,r.json())
         j=json.loads(meta.read_text(encoding='utf8'));v=j['data']['latestVersion'];folder=OUT/'sources'/source;folder.mkdir(exist_ok=True)
+        if (v['versionNumber'],v['versionMinorNumber'])!=(1,0):raise ValueError('Frozen source version is 1.0; retrieve the pinned source record/file manifest rather than silently using latest')
         registry.append(dict(source_id=source,doi=config()['sources'][source],version=str(v['versionNumber'])+'.'+str(v['versionMinorNumber']),release=v['releaseTime'],license=v['license']['name'],status='VERIFIED_METADATA',metadata_sha256=sha(meta)))
         for item in v['files']:
             f=item['dataFile'];rows.append(dict(source_id=source,file_id=f['id'],filename=f['filename'],expected_bytes=f.get('originalFileSize',f['filesize']),repository_ingested_bytes=f['filesize'],original_filename=f.get('originalFileName',f['filename']),content_type=f['contentType'],checksum_type=f['checksum']['type'],checksum=f['checksum']['value'],path=str((folder/f['filename']).relative_to(OUT)),url=BASE+'/api/access/datafile/'+str(f['id'])+'?format=original',license=v['license']['name'],source_version=registry[-1]['version'],restricted=item['restricted']))

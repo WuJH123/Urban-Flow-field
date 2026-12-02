@@ -172,7 +172,7 @@ python -m scripts.local_validation_v1.verify_science --root <extracted-package>
 '''
         text=text.replace('## 4. 真实短时视觉参考',supplement+'## 4. 真实短时视觉参考')
     table(OUT/'metadata/verified_data_increment_statistics.csv',[dict(product='real_flood_video_projects',count=len(field),unit='acquisitions',independence='one event, two streets'),dict(product='conditional_author_inherited_field_products',count=len(inherited),unit='acquisitions',independence='same event; source outputs already public'),dict(product='human_reviewed_tracks',count=human['accepted_unique_material_tracks'],unit='tracks',independence='one acquisition, two clips'),dict(product='3D_kinematic_reference',count=len({r['case'] for r in motion}),unit='camera cases',independence='same kinematic water velocity'),dict(product='transient_hydro_reference',count=3,unit='numerical scenarios',independence='prototype, not experiment validated'),dict(product='coupled_visual_hydro',count=len(facts['coupled']),unit='camera paths',independence='one S02 hydraulic simulation'),dict(product='async_reconstruction',count=facts['reconstruction']['trials'],unit='evaluation trials',independence='one reference hydraulic scenario')])
-    text=text.replace('实际168组：','初始6种基线预先列入配置；background_update为回顾性标准残差基线。S02是已暴露的回归样本，不以这些结果宣称盲测算法增益。实际168组：')
+    text=text.replace('实际168组：','初始6种基线预先列入配置；background_update为回顾性标准残差基线。S02是已暴露的回归样本，不以这些结果宣称盲测算法增益。图像NCC窗口提供局部影像运动，而评价目标是数值单元位置的区间平均深均速度；粒子路径、窗口和单元支持差异也是误差来源，不将其当作支持完全一致的仪器精度。实际168组：')
     (OUT/'reports/local_validation_execution_report_zh.md').write_text(text,encoding='utf8')
     (OUT/'reports/scientific_data_readiness_zh.md').write_text('# Scientific Data 数据产品成熟度\n\n'+text[text.index('## 8.'):text.index('## 10.')],encoding='utf8')
     return final
@@ -238,12 +238,14 @@ Full raw regeneration requires fixed DOI retrieval plus optional historical real
             for item in manifest['files']:
                 p=scratch/item['path']
                 if not p.exists() or sha(p)!=item['sha256']:errors.append(item['path'])
-            z=np.load(scratch/'local_validation_v1/transient/S02_dx0.4_dt0.2_dry1mm_boundaryfix.npz');ref=np.load(scratch/'local_validation_v1/transient/coupled_rk2/FORWARD/reference.npz');checks_ok=not errors and str(ref['hydro_reference_sha256'])==sha(scratch/'local_validation_v1/transient/S02_dx0.4_dt0.2_dry1mm_boundaryfix.npz')
+            with np.load(scratch/'local_validation_v1/transient/coupled_rk2/FORWARD/reference.npz') as ref:reference_hash=str(ref['hydro_reference_sha256'])
+            checks_ok=not errors and reference_hash==sha(scratch/'local_validation_v1/transient/S02_dx0.4_dt0.2_dry1mm_boundaryfix.npz')
             receipt=dict(package=name,bytes=archive.stat().st_size,sha256=sha(archive),isolated_directory=scratch.relative_to(ROOT),scope='qualified generated/reference/R/Q subset only; real field/human records excluded',hash_failures=errors,paired_reference_hash_valid=bool(checks_ok),independent_verifier_returncode=r.returncode,stdout=r.stdout[-12000:],stderr=r.stderr[-4000:],passed=bool(checks_ok and r.returncode==0))
         else:receipt=dict(package=name,bytes=archive.stat().st_size,sha256=sha(archive),isolated_directory=scratch.relative_to(ROOT),returncode=r.returncode,stdout=r.stdout[-16000:],stderr=r.stderr[-4000:],passed=r.returncode==0)
         target=scratch.resolve();parent=release.resolve()
         if target.is_relative_to(parent) and target.name.startswith('hydroflow_psat_'):
-            shutil.rmtree(target);receipt['temporary_isolation_removed_after_verification']=True
+            try:shutil.rmtree(target);receipt['temporary_isolation_removed_after_verification']=True
+            except PermissionError:receipt['temporary_cleanup_status']='Windows external file lock; retained diagnostic directory, no impact on verified bytes'
         dump(OUT/'validation'/('qualified_isolated_verification.json' if qualified else 'release_isolated_verification.json'),receipt);receipts.append(receipt)
         print('ISOLATED_RELEASE',label,'passed',receipt['passed'],'bytes',receipt['bytes'],flush=True)
     dump(release/'package_receipts.json',receipts)

@@ -7,6 +7,10 @@ from scripts.local_validation_v1.reconstruction import clear,predict
 from scripts.local_validation_v1.render3d import project,backproject,K
 
 class PhysicalSemantics(unittest.TestCase):
+    def test_chunk_cache_invalidates_on_change_or_missing(self):
+        from run_local_validation_v1 import artifact_signature
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)/'zarr';folder.mkdir();p=folder/'chunk0';p.write_bytes(b'123');first=artifact_signature(folder);p.write_bytes(b'124');self.assertNotEqual(first,artifact_signature(folder));p.unlink();self.assertIsNone(artifact_signature(folder))
     def test_wall_parallel_boundary_is_not_a_clear_link(self):
         self.assertFalse(bool(clear(np.array([5.,1.]),np.array([5.,3.]))))
 
