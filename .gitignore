@@ -9,3 +9,5 @@ pilot_v01/
 .pytest_cache/
 /pilot_v02/
 /pilot_v03/
+/local_validation_v1/
+/.venv-hydro-v1/

@@ -1,0 +1,50 @@
+version: v1-local-1
+storage_budget_gb: 10
+workers: 3
+seed: 20261202
+sources:
+  field: doi:10.57745/EITAMZ
+  experiment: doi:10.57745/BFHGO3
+field:
+  max_processing_duration_s: 12
+  image_max_dimension: 960
+  windows_s: [0.5, 1, 2, 5]
+  source_parameters: use_actual_project_parameters_not_reference_tuned
+motion:
+  resolution: [640, 480]
+  frames: 61
+  fps: 10
+  particle_count: 1800
+  ia_px: 32
+  scenes: [M01, M02, M03, M04, M05, M06]
+  surface_velocity_m_s: [0.35, 0.04]
+  camera_height_m: 1.6
+  development_scenes: [M01, M03]
+  heldout_trajectories: [M02, M04, M05, M06]
+  rendering: calibrated_pinhole_zbuffer_3D_buildings_and_occluders
+hydro:
+  solver: anuga
+  version: 4.2.0
+  scenarios: [S01, S02, S03]
+  length_m: 12
+  width_m: 4
+  dx_m: 0.4
+  refined_dx_m: 0.2
+  duration_s: 20
+  output_dt_s: 0.2
+  slope: 0.005
+  manning_n: 0.02
+  initial_depth_m: 0.03
+  inflow_Q_m3_s: [0.015, 0.10]
+  surface_velocity_assumption: u_surface_equals_depth_average_for_synthetic_advection_only
+reconstruction:
+  mechanisms: [R01, R02, R03, R04]
+  input_types: [A_IDEAL_GEOMETRIC, B_IMAGE_ESTIMATED]
+  methods: [background, nearest, idw, rbf, spacetime_idw, temporal_linear]
+  modes: [CAUSAL, OFFLINE]
+  domain: independently_simulated_reference
+  R04_visibility_depth_limits_m: [0.08, 0.15, 0.25]
+certification:
+  no_universal_numeric_vetoes: true
+  manual_annotations: actual_human_only_otherwise_BLOCKED
+  unknown_errors: NaN_not_calibrated_CI

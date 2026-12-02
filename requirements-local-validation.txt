@@ -1,0 +1,12 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pyarrow==26.0.1
+xarray==2026.9.0
+zarr==3.4.2
+opencv-python-headless==5.1.0.95
+av==19.0.2
+matplotlib==3.11.2
+PyYAML==6.0.4
+requests==2.34.2
+psutil==7.2.2

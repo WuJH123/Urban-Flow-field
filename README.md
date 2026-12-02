@@ -74,3 +74,11 @@ GitHub 仅保存代码、研究框架与说明。原始数据和处理产物保�
 本轮仍为 **GO_CONDITIONAL**：同工况WASHTREET原始几何未过内部门槛，独立视觉—仪器配对仍阻塞；作者视觉均值、模拟参考和新视觉估计分开标记。参考原点冲突、低覆盖及拒测均保留实际证据，不把工程复算通过当成物理验证通过。
 
 见[运行与读取示例](docs/pilot_v02_usage_zh.md)及本地 `pilot_v02/reports/`。派生数据和独立复算候选ZIP保存在本地 `pilot_v02/`；GitHub只提交代码、配置、测试、说明及小型验收记录。新代码许可见 `LICENSE-v0.2.txt`，派生数据许可及原作者引用保存在候选包中。
+
+## HydroFlow-Bench v1.0 Local Scientific Validation
+
+新增入口 `run_local_validation_v1.py`，连接真实Rive-de-Gier城市洪涝、人工审核的Liège轨迹、三维移动相机生成参考、ANUGA非稳态场与异步路径重建。实际科学范围与限制见[运行说明](docs/local_validation_v1_usage_zh.md)及本地 `local_validation_v1/reports/`。
+
+当前范围为限定型视觉/生成基准：原作者校正向量继承与新DLT/NCC诊断分开；三维相机参考是合成数据；深均—水面关系仅用于生成假设。没有真实行车记录仪或真实移动城市相机独立真值，当前图像更新没有改善独立水动力背景模型。负结果、拒测和未知不确定性均保留。
+
+代码、配置、测试及脱敏小报告进入Git；原始影像、大型数组和候选ZIP仅保存在本地，未宣称已取得新数据DOI或启动全量生产。
