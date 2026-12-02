@@ -74,7 +74,7 @@
     }
   ],
   "computational_integrity": true,
-  "checks": 520,
+  "checks": 521,
   "failed_checks": [],
   "scope": "Each PASS applies only to its stated evidence; no global physical accuracy certification"
 }

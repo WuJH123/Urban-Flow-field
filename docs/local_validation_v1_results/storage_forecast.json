@@ -27,8 +27,8 @@
     },
     {
       "category": "logs",
-      "files": 103,
-      "bytes": 94572
+      "files": 108,
+      "bytes": 100090
     },
     {
       "category": "metadata",
@@ -42,8 +42,8 @@
     },
     {
       "category": "quality",
-      "files": 3,
-      "bytes": 11616
+      "files": 4,
+      "bytes": 24015
     },
     {
       "category": "reconstruction",
@@ -58,12 +58,12 @@
     {
       "category": "release",
       "files": 5183,
-      "bytes": 1874396981
+      "bytes": 1874428779
     },
     {
       "category": "reports",
       "files": 26,
-      "bytes": 89774
+      "bytes": 91657
     },
     {
       "category": "sources",
@@ -77,8 +77,8 @@
     },
     {
       "category": "validation",
-      "files": 9,
-      "bytes": 78548
+      "files": 12,
+      "bytes": 89618
     }
   ],
   "actual_motion_case_units": [

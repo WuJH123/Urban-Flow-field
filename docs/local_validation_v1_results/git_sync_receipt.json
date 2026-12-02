@@ -1,24 +1,25 @@
 {
-  "code_commit": "48584b358fba27d106c6f6dd5950001383dcac2f",
-  "verified_remote_code_commit": "48584b358fba27d106c6f6dd5950001383dcac2f",
+  "code_commit": "9514f93fba303976dc5f0263f5d1b256f61a2ed2",
+  "verified_remote_code_commit": "9514f93fba303976dc5f0263f5d1b256f61a2ed2",
   "push_status": "SUCCESS",
-  "verification_utc": "2026-12-02T09:13:47Z",
+  "verification_utc": "2026-12-02T10:27:25Z",
   "tests": "63 passed; 2 warnings",
-  "independent_checks": 2622,
+  "independent_checks": 2628,
+  "end_to_end_interface_checks": 17,
   "packages": [
     {
       "name": "HydroFlow-Bench-v1.0-local-validation-candidate.zip",
-      "bytes": 283685810,
-      "sha256": "3e3be1d7d079bdca76a1776f95f812c4234099d52c12cc55afcf8daeb021ba67",
+      "bytes": 283700199,
+      "sha256": "1ce027a9256159605a1ff572842e69ce6da9dad35b7f277e8b8d2877c01da2d2",
       "isolated_passed": true
     },
     {
       "name": "HydroFlow-Bench-v1.0-local-qualified-subset.zip",
-      "bytes": 268662017,
-      "sha256": "923375e014ae17ae79651bba63c4212c17e6d39441b27ec72b0194019cc988ac",
+      "bytes": 268676391,
+      "sha256": "bc1f7b51fc9314d0d7e34bc16246fe95fbceab7d66532ca8b2a46646276993aa",
       "isolated_passed": true
     }
   ],
   "large_data_pushed": false,
-  "note": "This receipt verifies the code commit before the separate public small-report commit. Local receipt will also record final report commit."
+  "note": "Verified scientific code publication; separate small-report commit follows without changing scientific code."
 }

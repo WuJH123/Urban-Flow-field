@@ -1,0 +1,140 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "reference_node_coordinate_identity",
+      "passed": true,
+      "maximum_m": 0.0
+    },
+    {
+      "check": "target_from_original_hydraulic_samples",
+      "passed": true,
+      "max_difference_m_s": 8.940696716308594e-08
+    },
+    {
+      "check": "background_from_separate_hydraulic_run",
+      "passed": true,
+      "max_difference_m_s": 5.960464477539063e-08
+    },
+    {
+      "check": "background_not_identical_to_reference",
+      "passed": true,
+      "mean_difference_m_s": 0.08663411632978525
+    },
+    {
+      "check": "time_available_at_interval_end",
+      "passed": true
+    },
+    {
+      "check": "single_path_image_motion_to_metric_input",
+      "passed": true,
+      "max_difference_m_s": 2.980483222525886e-08
+    },
+    {
+      "check": "accepted_observations_in_two_frame_frustum",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "actual_path_observation_assignment_R02_SINGLE_PATH",
+      "passed": true,
+      "max_difference_m_s": 2.9743538965121274e-08
+    },
+    {
+      "check": "context_target_from_original_hydro_R02_SINGLE_PATH",
+      "passed": true
+    },
+    {
+      "check": "actual_path_observation_assignment_R03_ASYNC_PATHS",
+      "passed": true,
+      "max_difference_m_s": 2.1991466603310528e-07
+    },
+    {
+      "check": "context_target_from_original_hydro_R03_ASYNC_PATHS",
+      "passed": true
+    },
+    {
+      "check": "actual_path_observation_assignment_R04_DEPTH_0.08",
+      "passed": true,
+      "max_difference_m_s": 2.1991466603310528e-07
+    },
+    {
+      "check": "context_target_from_original_hydro_R04_DEPTH_0.08",
+      "passed": true
+    },
+    {
+      "check": "actual_path_observation_assignment_R04_DEPTH_0.15",
+      "passed": true,
+      "max_difference_m_s": 2.1991466603310528e-07
+    },
+    {
+      "check": "context_target_from_original_hydro_R04_DEPTH_0.15",
+      "passed": true
+    },
+    {
+      "check": "actual_path_observation_assignment_R04_DEPTH_0.25",
+      "passed": true,
+      "max_difference_m_s": 2.1991466603310528e-07
+    },
+    {
+      "check": "context_target_from_original_hydro_R04_DEPTH_0.25",
+      "passed": true
+    }
+  ],
+  "observation_diagnostics": [
+    {
+      "context": "B_IMAGE_ESTIMATED_R02_SINGLE_PATH",
+      "observed_intervals": 2912,
+      "observed_EPE_m_s": 0.1283804029226303,
+      "background_same_observed_support_EPE_m_s": 0.07615039497613907,
+      "fraction_observed_vectors_better_than_background": 0.31902472527472525,
+      "median_observed_speed_m_s": 0.18008480966091156,
+      "estimated_endpoint_inside_solid": 53,
+      "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+    },
+    {
+      "context": "B_IMAGE_ESTIMATED_R03_ASYNC_PATHS",
+      "observed_intervals": 2688,
+      "observed_EPE_m_s": 0.1603074073791504,
+      "background_same_observed_support_EPE_m_s": 0.07705968618392944,
+      "fraction_observed_vectors_better_than_background": 0.2615327380952381,
+      "median_observed_speed_m_s": 0.20102426409721375,
+      "estimated_endpoint_inside_solid": 48,
+      "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+    },
+    {
+      "context": "B_IMAGE_ESTIMATED_R04_DEPTH_0.08",
+      "observed_intervals": 2536,
+      "observed_EPE_m_s": 0.15935060381889343,
+      "background_same_observed_support_EPE_m_s": 0.07699476182460785,
+      "fraction_observed_vectors_better_than_background": 0.26025236593059936,
+      "median_observed_speed_m_s": 0.19711190462112427,
+      "estimated_endpoint_inside_solid": 27,
+      "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+    },
+    {
+      "context": "B_IMAGE_ESTIMATED_R04_DEPTH_0.15",
+      "observed_intervals": 2688,
+      "observed_EPE_m_s": 0.1603074073791504,
+      "background_same_observed_support_EPE_m_s": 0.07705968618392944,
+      "fraction_observed_vectors_better_than_background": 0.2615327380952381,
+      "median_observed_speed_m_s": 0.20102426409721375,
+      "estimated_endpoint_inside_solid": 48,
+      "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+    },
+    {
+      "context": "B_IMAGE_ESTIMATED_R04_DEPTH_0.25",
+      "observed_intervals": 2688,
+      "observed_EPE_m_s": 0.1603074073791504,
+      "background_same_observed_support_EPE_m_s": 0.07705968618392944,
+      "fraction_observed_vectors_better_than_background": 0.2615327380952381,
+      "median_observed_speed_m_s": 0.20102426409721375,
+      "estimated_endpoint_inside_solid": 48,
+      "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+    }
+  ],
+  "target_operator": "Composite trapezoidal temporal average of Eulerian cell velocities at t0, midpoint, t1; not exact continuous-time ground truth",
+  "image_operator": "NCC image displacement plus estimated endpoint poses, known initial metric map and nominal z=.03m; no future true camera pose or true velocity used in replay",
+  "split_scope": "already exposed S02 regression; diagnostics do not tune thresholds or change frozen predictions",
+  "real_city_to_simulation_relation": "real field, lab tracks and generated prototype are distinct evidence sources, not a claim of reconstructing the measured Rive-de-Gier event"
+}

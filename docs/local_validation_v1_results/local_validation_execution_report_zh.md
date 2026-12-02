@@ -86,6 +86,17 @@ BFHGO3实际表格支持实验水位/流量/源视觉速度，但没有原始视
 
 单位m/s。**当前图像观测在0/6个因果机制上改善背景**。虽然优于简单空间IDW，但相对于独立扰动水动力模型出现退化。理想A观测与实际B观测分开报告，不能用理想A增益证明实际视觉状态估计有效。
 
+### 水动力—图像—异步输入的独立接口复算
+
+独立程序直接从原水动力输出的三个采样点重建区间目标，并只使用图像NCC、估计位姿、初始度量地图和名义水面重建实际B类输入；核验路径交替、单位、节点及可用时间，未读取未来真实相机位姿来重建观测。所有接口数值一致，不存在以真实速度冒充图像输入的现象。
+
+|场景|观测向量区间|观测EPE(m/s)|同观测位置背景EPE(m/s)|优于背景的观测比例|估计终点落入固体|
+|---|---:|---:|---:|---:|---:|
+|B_IMAGE_ESTIMATED_R02_SINGLE_PATH|2912|0.12838|0.07615|31.90%|53|
+|B_IMAGE_ESTIMATED_R03_ASYNC_PATHS|2688|0.16031|0.07706|26.15%|48|
+
+因此当前观测本身已比背景更嘈杂，不能把无增益归结为没有连接计算链。终点落入已知固体是额外几何拒测标记，保存在`quality/mobile_observation_geometry_qc.parquet`；其生成不使用目标速度。原冻结噪声输入及168组结果保持原样以供回归，不能把这些噪声观测称为V2合格物理测量，也不事后删除不利样本制造增益。接口审计与误差归因见`validation/end_to_end_interface_audit.json`和`observation_background_error_decomposition.csv`。
+
 ## 8. C1–C4数据增量
 
 - C1：SUPPORTED_LIMITED。6 real flood video/project pairs and conditional short source-image products; 21 human lab trajectories。限制：field metric accuracy not established; source already supplies per-pair vectors。证据：`field/field_native_velocity.zarr; fixed/reviewed_tracks.parquet`。
@@ -107,7 +118,7 @@ BFHGO3实际表格支持实验水位/流量/源视觉速度，但没有原始视
 
 ## 11. 独立科学闸门、交付与复现
 
-数组重算一致性检查520项，失败0项。工程核验不替代物理精度。
+数组重算一致性检查521项，失败0项。工程核验不替代物理精度。
 
 |闸门|状态|判断|实际证据|
 |---|---|---|---|

@@ -1,5 +1,5 @@
 {
-  "computational_checks": 2622,
+  "computational_checks": 2628,
   "failed_computational_checks": [],
   "computational_integrity": true,
   "gates": [
@@ -1732,7 +1732,59 @@
           "improved_over_background": false
         }
       ]
-    }
+    },
+    "interface_observation_diagnostics": [
+      {
+        "context": "B_IMAGE_ESTIMATED_R02_SINGLE_PATH",
+        "observed_intervals": 2912,
+        "observed_EPE_m_s": 0.1283804029226303,
+        "background_same_observed_support_EPE_m_s": 0.07615039497613907,
+        "fraction_observed_vectors_better_than_background": 0.31902472527472525,
+        "median_observed_speed_m_s": 0.18008480966091156,
+        "estimated_endpoint_inside_solid": 53,
+        "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+      },
+      {
+        "context": "B_IMAGE_ESTIMATED_R03_ASYNC_PATHS",
+        "observed_intervals": 2688,
+        "observed_EPE_m_s": 0.1603074073791504,
+        "background_same_observed_support_EPE_m_s": 0.07705968618392944,
+        "fraction_observed_vectors_better_than_background": 0.2615327380952381,
+        "median_observed_speed_m_s": 0.20102426409721375,
+        "estimated_endpoint_inside_solid": 48,
+        "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+      },
+      {
+        "context": "B_IMAGE_ESTIMATED_R04_DEPTH_0.08",
+        "observed_intervals": 2536,
+        "observed_EPE_m_s": 0.15935060381889343,
+        "background_same_observed_support_EPE_m_s": 0.07699476182460785,
+        "fraction_observed_vectors_better_than_background": 0.26025236593059936,
+        "median_observed_speed_m_s": 0.19711190462112427,
+        "estimated_endpoint_inside_solid": 27,
+        "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+      },
+      {
+        "context": "B_IMAGE_ESTIMATED_R04_DEPTH_0.15",
+        "observed_intervals": 2688,
+        "observed_EPE_m_s": 0.1603074073791504,
+        "background_same_observed_support_EPE_m_s": 0.07705968618392944,
+        "fraction_observed_vectors_better_than_background": 0.2615327380952381,
+        "median_observed_speed_m_s": 0.20102426409721375,
+        "estimated_endpoint_inside_solid": 48,
+        "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+      },
+      {
+        "context": "B_IMAGE_ESTIMATED_R04_DEPTH_0.25",
+        "observed_intervals": 2688,
+        "observed_EPE_m_s": 0.1603074073791504,
+        "background_same_observed_support_EPE_m_s": 0.07705968618392944,
+        "fraction_observed_vectors_better_than_background": 0.2615327380952381,
+        "median_observed_speed_m_s": 0.20102426409721375,
+        "estimated_endpoint_inside_solid": 48,
+        "interpretation": "Observed image errors include pose, nominal plane, NCC and spatial/Lagrangian versus cell-interval support differences; endpoint-in-solid is a diagnostic, no test-time censoring"
+      }
+    ]
   },
   "important": "Computational integrity is not physical accuracy certification; no global numerical threshold automatically upgrades products"
 }
