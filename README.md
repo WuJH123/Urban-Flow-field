@@ -83,3 +83,11 @@ GitHub 仅保存代码、研究框架与说明。原始数据和处理产物保�
 
 代码、配置、测试及脱敏小报告进入Git；原始影像、大型数组和候选ZIP仅保存在本地，未宣称已取得新数据DOI或启动全量生产。
 `v1.0` 脱敏科学验收记录见 [完整执行报告](docs/local_validation_v1_results/local_validation_execution_report_zh.md) 和 [产品认证范围](docs/local_validation_v1_results/production_whitelist.csv)。
+
+## HydroFlow-Bench v1.1 Rive-de-Gier 单城市生产
+
+新增 `run_city_production_v11.py`，处理六段完整城市影像、逐向量作者参考、IGN城市地形与建筑、独立非稳态ANUGA情景、三维生成移动相机及实际影像输入的异步重建。运行、单值溯源和独立复算见[使用说明](docs/city_production_v11_usage_zh.md)，实际结果见[科学执行报告](docs/city_production_v11_results/city_production_execution_report_zh.md)。
+
+像素运动V0、作者标定继承V1、新DLT诊断Q、数值/渲染参考和重建R分别认证。三维生成参考采用明确的表面—深均速度假设，真实现场短时物理精度和真实车辆移动观测没有获得独立认证。支持与失败同时保留，不将高覆盖率、工程检查数量或局部正收益当作全域物理精度证明。
+
+本地数据、质量数组和两个实际发布包位于 `city_production_v11/rive_de_gier/`；Git仅保存代码、配置、测试、许可和小型验收记录。新代码许可见 `LICENSE-city-production-v11.txt`，源数据许可分别保留，未虚构公开存档DOI。

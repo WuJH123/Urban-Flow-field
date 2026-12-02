@@ -1,0 +1,4 @@
+﻿dataset,already_available,new_here
+Original Rive-de-Gier EITAMZ v1.0,"six raw recordings, Fudaa projects and author manual tracks","whole-video PTS motion, per-vector semantic lineage, conditional time support and release interface"
+HydroFlow v1 historical prototype,"small generic synthetic street, 8 mobile scenes and 168 reconstruction trials","official city terrain/footprint geometry, two transient hydraulic holdouts, cross-phase true camera footprints and independent backgrounds"
+IGN BD TOPO / LiDAR HD,official urban geometry/elevation,"derived sampled terrain and explicit model-local affine, not an observed flood hydrograph"

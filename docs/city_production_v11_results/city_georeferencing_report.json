@@ -1,0 +1,22 @@
+{
+  "status": "PASS_LIMITED",
+  "official_street_association": true,
+  "city_crs": "EPSG:2154",
+  "field_vector_exact_geolocation": false,
+  "street_level_location": [
+    825827.7345363288,
+    6493238.82376691
+  ],
+  "terrain_shape": [
+    71,
+    71
+  ],
+  "terrain_sample_spacing_m": 2,
+  "terrain_min_m": 235.45,
+  "terrain_max_m": 243.78,
+  "source_nominal_resolution": ".5m LiDAR HD; sampled onto2m derived grid",
+  "buildings_in_model": 23,
+  "model_class": "GEOGRAPHY_CONSTRAINED_SCENARIO",
+  "historical_event_geometry_certified": false,
+  "footprint_semantics": "street association geometry, not observed water extent"
+}

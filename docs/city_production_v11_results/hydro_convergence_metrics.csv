@@ -1,0 +1,4 @@
+﻿kind,reference_file,common_wet_fraction,velocity_EPE_m_s,depth_RMSE_m,hu_MAE_m2_s,hv_MAE_m2_s,near_dry_velocity_EPE_m_s,interpretation
+spatial_refinement,C_H04_dx1.5_dt1_cfl0.9.npz,0.5918982954758174,0.12328389286994934,0.036343105137348175,0.012116288766264915,0.006534968502819538,0.09931191056966782,"numerical support/refinement sensitivity, not a calibrated true error bound"
+output_sampling_sensitivity_not_CFL,C_H04_dx3_dt0.5_cfl0.9.npz,0.6832162932615939,0.00024932005908340216,5.390038131736219e-05,1.0283130905008875e-05,5.112219696457032e-06,0.0004275976389180869,"numerical support/refinement sensitivity, not a calibrated true error bound"
+internal_CFL_sensitivity,C_H04_dx3_dt1_cfl0.45.npz,0.6832002481641735,0.0017005011904984713,0.00024623970966786146,0.00013352121459320188,4.95915774081368e-05,0.0016523926751688123,"numerical support/refinement sensitivity, not a calibrated true error bound"

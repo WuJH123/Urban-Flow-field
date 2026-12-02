@@ -1,0 +1,147 @@
+{
+  "actual_observed_support": [
+    {
+      "task": "C_H04_A_IDEAL_GEOMETRIC_R01_RANDOM",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.014721458352563672,
+      "background_vs_Eulerian_EPE_m_s": 0.2795622944831848,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_A_IDEAL_GEOMETRIC_R02_SINGLE_PATH",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.015634462060145755,
+      "background_vs_Eulerian_EPE_m_s": 0.27880755066871643,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_A_IDEAL_GEOMETRIC_R03_ASYNC_PATHS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.013306123475756545,
+      "background_vs_Eulerian_EPE_m_s": 0.27711284160614014,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_A_IDEAL_GEOMETRIC_R04_VISIBILITY",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.010763328009950428,
+      "background_vs_Eulerian_EPE_m_s": 0.29537472128868103,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_A_IDEAL_GEOMETRIC_R05_EVENT_REVISITS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.014250096045240992,
+      "background_vs_Eulerian_EPE_m_s": 0.2824023962020874,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_B_IMAGE_ESTIMATED_R01_RANDOM",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.5470407940498244,
+      "background_vs_Eulerian_EPE_m_s": 0.2689736783504486,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_B_IMAGE_ESTIMATED_R02_SINGLE_PATH",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.9262212853502458,
+      "background_vs_Eulerian_EPE_m_s": 0.26343387365341187,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_B_IMAGE_ESTIMATED_R03_ASYNC_PATHS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.7052679204833691,
+      "background_vs_Eulerian_EPE_m_s": 0.26233261823654175,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_B_IMAGE_ESTIMATED_R04_VISIBILITY",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.48100327621375943,
+      "background_vs_Eulerian_EPE_m_s": 0.22296732664108276,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H04_B_IMAGE_ESTIMATED_R05_EVENT_REVISITS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.3171581148836018,
+      "background_vs_Eulerian_EPE_m_s": 0.26353520154953003,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_A_IDEAL_GEOMETRIC_R01_RANDOM",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.012330130615833256,
+      "background_vs_Eulerian_EPE_m_s": 0.2921256124973297,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_A_IDEAL_GEOMETRIC_R02_SINGLE_PATH",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.01277545145500199,
+      "background_vs_Eulerian_EPE_m_s": 0.2937833368778229,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_A_IDEAL_GEOMETRIC_R03_ASYNC_PATHS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.012384046977472946,
+      "background_vs_Eulerian_EPE_m_s": 0.2910767197608948,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_A_IDEAL_GEOMETRIC_R04_VISIBILITY",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.009248092980575663,
+      "background_vs_Eulerian_EPE_m_s": 0.3020504415035248,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_A_IDEAL_GEOMETRIC_R05_EVENT_REVISITS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.012884725179830263,
+      "background_vs_Eulerian_EPE_m_s": 0.29326361417770386,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_B_IMAGE_ESTIMATED_R01_RANDOM",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.5542109958180969,
+      "background_vs_Eulerian_EPE_m_s": 0.2764670252799988,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_B_IMAGE_ESTIMATED_R02_SINGLE_PATH",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.8803335423745197,
+      "background_vs_Eulerian_EPE_m_s": 0.27447301149368286,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_B_IMAGE_ESTIMATED_R03_ASYNC_PATHS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.6780120915856749,
+      "background_vs_Eulerian_EPE_m_s": 0.271244615316391,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_B_IMAGE_ESTIMATED_R04_VISIBILITY",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.489742169964785,
+      "background_vs_Eulerian_EPE_m_s": 0.25328999757766724,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    },
+    {
+      "task": "C_H05_B_IMAGE_ESTIMATED_R05_EVENT_REVISITS",
+      "n": 2500,
+      "input_vs_Eulerian_EPE_m_s": 0.2749567138051089,
+      "background_vs_Eulerian_EPE_m_s": 0.27069613337516785,
+      "support_caveat": "material interval vs nearest-centroid midpoint Eulerian reference; not identical measurement operator"
+    }
+  ],
+  "positive_gain_not_required": true,
+  "method_evaluation": "common test mask in metrics, all failed estimates retained",
+  "reference": "numerical scenarios with coarse spatial sensitivity, not real2024truth"
+}

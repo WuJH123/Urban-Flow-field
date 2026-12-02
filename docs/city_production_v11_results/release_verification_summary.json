@@ -1,0 +1,26 @@
+[
+  {
+    "zip_file": "HydroFlow-Bench-v1.1-Rive-de-Gier-candidate.zip",
+    "bytes": 391514678,
+    "sha256": "86be5c2b0f5d3d40c9dff441a5655c8f42a04b5a3be27f1ef91facfc7af73ec6",
+    "manifest_files": 7370,
+    "hash_failures": [],
+    "numeric_status": "PASS",
+    "numeric_checks": 1237,
+    "numeric_failures": [],
+    "isolated_directory": true,
+    "hidden_local_inputs_used": false
+  },
+  {
+    "zip_file": "HydroFlow-Bench-v1.1-Rive-de-Gier-qualified-subset.zip",
+    "bytes": 388515981,
+    "sha256": "d128ce2cd64423432fc5d17ec01246fb53649702ce34123ec36c2179c43c26b4",
+    "manifest_files": 6344,
+    "hash_failures": [],
+    "numeric_status": "PASS",
+    "numeric_checks": 1233,
+    "numeric_failures": [],
+    "isolated_directory": true,
+    "hidden_local_inputs_used": false
+  }
+]

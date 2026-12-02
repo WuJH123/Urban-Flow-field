@@ -1,0 +1,137 @@
+{
+  "projects": [
+    {
+      "project_id": "cldrivon_131423",
+      "status": "CONTENT_SEQUENCE_AND_EXTRACTION_CONSISTENT",
+      "rotation_quarterturns": 3,
+      "rotation_costs": [
+        0.9463980793952942,
+        1.2555816173553467,
+        0.9431918263435364,
+        0.000202178955078125
+      ],
+      "source_images": 56,
+      "candidate_first_video_frame": 130,
+      "candidate_first_time_s": 4.3316333333333334,
+      "declared_source_cut_start_s": 4.3,
+      "declared_expected_first_image_s": 4.333333333333333,
+      "sequence_mean_cosine_distance": 0.00015894217358436435,
+      "runner_up_distance": 0.03021506778895855,
+      "relative_sequence_gap": 0.9947396386897254,
+      "unique_match_qualified": true,
+      "criterion": "fixed .05 sequence margin and source cut prior within max(.15s,3 frame intervals); association rule, not physical accuracy gate",
+      "source_private_path_not_saved": true
+    },
+    {
+      "project_id": "cldrivon_132139",
+      "status": "CONTENT_SEQUENCE_AND_EXTRACTION_CONSISTENT",
+      "rotation_quarterturns": 0,
+      "rotation_costs": [
+        0.058687567710876465,
+        1.0077760219573975,
+        1.3194444179534912,
+        1.0057628154754639
+      ],
+      "source_images": 25,
+      "candidate_first_video_frame": 258,
+      "candidate_first_time_s": 8.600111111111111,
+      "declared_source_cut_start_s": 8.56,
+      "declared_expected_first_image_s": 8.593333333333334,
+      "sequence_mean_cosine_distance": 0.00016559123469050974,
+      "runner_up_distance": 0.03619474545121193,
+      "relative_sequence_gap": 0.9954249924228997,
+      "unique_match_qualified": true,
+      "criterion": "fixed .05 sequence margin and source cut prior within max(.15s,3 frame intervals); association rule, not physical accuracy gate",
+      "source_private_path_not_saved": true
+    },
+    {
+      "project_id": "cldrivon_132407",
+      "status": "CONTENT_SEQUENCE_AND_EXTRACTION_CONSISTENT",
+      "rotation_quarterturns": 3,
+      "rotation_costs": [
+        1.0169203281402588,
+        1.1855686902999878,
+        1.0180180072784424,
+        0.00022876262664794922
+      ],
+      "source_images": 28,
+      "candidate_first_video_frame": 123,
+      "candidate_first_time_s": 4.095577777777778,
+      "declared_source_cut_start_s": 4.067,
+      "declared_expected_first_image_s": 4.100333333333333,
+      "sequence_mean_cosine_distance": 0.0002081968996208161,
+      "runner_up_distance": 0.01682383380830288,
+      "relative_sequence_gap": 0.9876248837219215,
+      "unique_match_qualified": true,
+      "criterion": "fixed .05 sequence margin and source cut prior within max(.15s,3 frame intervals); association rule, not physical accuracy gate",
+      "source_private_path_not_saved": true
+    },
+    {
+      "project_id": "cldrivon_134526",
+      "status": "CONTENT_SEQUENCE_AND_EXTRACTION_CONSISTENT",
+      "rotation_quarterturns": 3,
+      "rotation_costs": [
+        1.0521818399429321,
+        1.25626802444458,
+        1.0628552436828613,
+        0.012214422225952148
+      ],
+      "source_images": 41,
+      "candidate_first_video_frame": 127,
+      "candidate_first_time_s": 4.235711111111111,
+      "declared_source_cut_start_s": 4.2,
+      "declared_expected_first_image_s": 4.233333333333333,
+      "sequence_mean_cosine_distance": 0.00012736495409626514,
+      "runner_up_distance": 0.01122719794511795,
+      "relative_sequence_gap": 0.988655677514651,
+      "unique_match_qualified": true,
+      "criterion": "fixed .05 sequence margin and source cut prior within max(.15s,3 frame intervals); association rule, not physical accuracy gate",
+      "source_private_path_not_saved": true
+    },
+    {
+      "project_id": "republique_131000",
+      "status": "CONTENT_SEQUENCE_AND_EXTRACTION_CONSISTENT",
+      "rotation_quarterturns": 3,
+      "rotation_costs": [
+        0.9349095225334167,
+        0.9940006136894226,
+        0.9347881078720093,
+        0.00010579824447631836
+      ],
+      "source_images": 133,
+      "candidate_first_video_frame": 346,
+      "candidate_first_time_s": 11.531666666666666,
+      "declared_source_cut_start_s": 11.5,
+      "declared_expected_first_image_s": 11.533333333333333,
+      "sequence_mean_cosine_distance": 0.00010094785830006003,
+      "runner_up_distance": 0.0018051073420792818,
+      "relative_sequence_gap": 0.9440765344271552,
+      "unique_match_qualified": true,
+      "criterion": "fixed .05 sequence margin and source cut prior within max(.15s,3 frame intervals); association rule, not physical accuracy gate",
+      "source_private_path_not_saved": true
+    },
+    {
+      "project_id": "republique_133000",
+      "status": "CONTENT_SEQUENCE_AND_EXTRACTION_CONSISTENT",
+      "rotation_quarterturns": 3,
+      "rotation_costs": [
+        1.1480783224105835,
+        1.0413892269134521,
+        1.1517066955566406,
+        0.0002614259719848633
+      ],
+      "source_images": 28,
+      "candidate_first_video_frame": 125,
+      "candidate_first_time_s": 4.165,
+      "declared_source_cut_start_s": 4.133,
+      "declared_expected_first_image_s": 4.166333333333333,
+      "sequence_mean_cosine_distance": 0.0001989262382267043,
+      "runner_up_distance": 0.009499160572886467,
+      "relative_sequence_gap": 0.9790585455735424,
+      "unique_match_qualified": true,
+      "criterion": "fixed .05 sequence margin and source cut prior within max(.15s,3 frame intervals); association rule, not physical accuracy gate",
+      "source_private_path_not_saved": true
+    }
+  ],
+  "absolute_clock_not_inferred": true
+}

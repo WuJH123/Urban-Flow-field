@@ -1,0 +1,165 @@
+version: 1.1-1
+missing: NaN/null never zero fill; numerical dry depth zero is meaningful under wet
+  flag
+coordinate_systems:
+  author_local: source survey, no exact EPSG transform
+  model_local: spatial/model_domain.json affine to EPSG2154
+  image: top row origin; orientation recorded
+reference_classes:
+- PUBLISHED_SOURCE_REFERENCE
+- HUMAN_REVIEWED_TRACK
+- INSTRUMENT_REFERENCE
+- NUMERICAL_REFERENCE
+- RENDERED_MOTION_REFERENCE
+- ALGORITHM_PSEUDOLABEL
+fields:
+  source_id:
+    unit: identifier
+    meaning: fixed source registry identity
+  source_doi:
+    unit: DOI
+    meaning: original source dataset, not a new DOI
+  source_version:
+    unit: version
+    meaning: pinned source version
+  license:
+    unit: identifier
+    meaning: per-source license, no blanket relicensing
+  source_member_sha256:
+    unit: SHA256
+    meaning: archive member or image product used for this observation
+  event_id:
+    unit: identifier
+    meaning: real event context; never an equality link to scenarios
+  street_id:
+    unit: identifier
+    meaning: source street association only
+  video_id:
+    unit: identifier
+    meaning: independent recorded or generated acquisition
+  frame_id:
+    unit: integer
+    meaning: decoded display order
+  frame_pair_id:
+    unit: identifier
+    meaning: actual start and end raw frame IDs
+  hydraulic_scenario_id:
+    unit: identifier
+    meaning: independent synthetic boundary/roughness history
+  camera_path_id:
+    unit: identifier
+    meaning: designed trajectory, not a real vehicle
+  t_start_s:
+    unit: s
+    meaning: relative acquisition/scenario start time
+  t_end_s:
+    unit: s
+    meaning: actual measurement end
+  available_time_s:
+    unit: s
+    meaning: causal release time, never earlier than end
+  time_basis:
+    unit: enum
+    meaning: actual video PTS, declared source interval, or exact model time
+  timestamp_utc:
+    unit: UTC or null
+    meaning: UNKNOWN when original clock is not proven
+  clock_uncertainty_s:
+    unit: s or null
+    meaning: unknown real event synchronization remains null
+  pixel_x:
+    unit: px
+    meaning: source oriented original pixels or declared rendered K frame
+  pixel_y:
+    unit: px
+    meaning: top-origin image row; GUI conversion documented
+  world_x_m:
+    unit: m
+    meaning: declared local source/model coordinates, not automatically EPSG2154
+  world_y_m:
+    unit: m
+    meaning: same coordinate system as x
+  coordinate_system_id:
+    unit: identifier
+    meaning: author-local versus exact affine model-local CRS
+  displacement_x_px:
+    unit: px
+    meaning: image apparent x displacement, not automatically water material
+  displacement_y_px:
+    unit: px
+    meaning: image apparent y displacement
+  u_surface_m_s:
+    unit: m/s
+    meaning: visual conditional surface estimate; synthetic relation declared
+  v_surface_m_s:
+    unit: m/s
+    meaning: visual conditional surface estimate
+  h:
+    unit: m
+    meaning: numerical water depth, not measured city depth
+  eta:
+    unit: m
+    meaning: numerical free-surface elevation in model datum
+  u_bar:
+    unit: m/s
+    meaning: numerical depth-averaged x velocity
+  v_bar:
+    unit: m/s
+    meaning: numerical depth-averaged y velocity
+  hu:
+    unit: m²/s
+    meaning: numerical x unit-width discharge
+  hv:
+    unit: m²/s
+    meaning: numerical y unit-width discharge
+  time_support_fraction:
+    unit: fraction
+    meaning: union of valid observed pair intervals within stated window
+  valid_duration_s:
+    unit: s
+    meaning: actual union duration; no double counting
+  effective_sample_size:
+    unit: count or null
+    meaning: UNKNOWN without verified sampling/stationarity model
+  maximum_missing_gap_s:
+    unit: s
+    meaning: longest unobserved native interval run
+  water_mask:
+    unit: bool or null
+    meaning: null field mask means UNKNOWN; rendered truth mask explicitly supplied
+  motion_valid:
+    unit: bool
+    meaning: algorithm finite/quality flags; does not certify true water material
+  observation_valid:
+    unit: bool
+    meaning: valid under stated product evidence, not global truth
+  reference_type:
+    unit: enum
+    meaning: published visual, numerical, rendered or human/instrument separately
+  certification_level:
+    unit: enum
+    meaning: V0,V1,V2,V3,R,Q or explicit numerical/render reference class
+  uncertainty_status:
+    unit: enum
+    meaning: unknown / sensitivity / calibrated; no fabricated confidence
+  geometry_uncertainty_m:
+    unit: m or null
+    meaning: unknown where not independently calibrated
+  velocity_uncertainty_m_s:
+    unit: m/s or null
+    meaning: unknown, do not infer from control residual alone
+  qc_flag:
+    unit: enum
+    meaning: retained failure and rejection reasons
+  is_reconstructed:
+    unit: bool
+    meaning: true for interpolations, never call these measured observations
+array_contracts:
+  field_velocity: time,node,component[0=x/u;1=y/v]; native t_start/end
+  hydro_values: time,cell,variables[h,eta,u_bar,v_bar,hu,hv]
+  material: time,particle,xyz; exact reference frame-pair support
+  reconstruction: time,node,component; task input parquet and scenario targets NPZ;
+    causal end-time availability
+  array_NPZ_references: metadata keys are self-contained; no object pickles
+unavailable_fields: physical_group_id uses hydraulic_scenario_id for models and event/street/acquisition
+  tuple for field; fields not physically identifiable remain absent/null, never invented

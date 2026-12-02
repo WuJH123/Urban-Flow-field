@@ -1,0 +1,11 @@
+﻿module,case,issue,value,unit,consequence
+C05,spatial_refinement,numerical sensitivity,0.12328389286994934,m/s,limits interpretation of finer image errors
+C05,output_sampling_sensitivity_not_CFL,numerical sensitivity,0.00024932005908340216,m/s,limits interpretation of finer image errors
+C05,internal_CFL_sensitivity,numerical sensitivity,0.0017005011904984713,m/s,limits interpretation of finer image errors
+C03,cldrivon_131423,"new versus source visual discrepancy, not instrument error",40.0699654746054,m/s,"conditional V1 only, no true short-time verification"
+C03,cldrivon_132139,"new versus source visual discrepancy, not instrument error",2.7717950791701584,m/s,"conditional V1 only, no true short-time verification"
+C03,cldrivon_132407,"new versus source visual discrepancy, not instrument error",22.66955312207644,m/s,"conditional V1 only, no true short-time verification"
+C03,cldrivon_134526,"new versus source visual discrepancy, not instrument error",1.8148942266466837,m/s,"conditional V1 only, no true short-time verification"
+C03,republique_131000,"new versus source visual discrepancy, not instrument error",,m/s,"conditional V1 only, no true short-time verification"
+C03,republique_133000,"new versus source visual discrepancy, not instrument error",,m/s,"conditional V1 only, no true short-time verification"
+C05,C_H01_ORIGINAL_VERTEX_CLIP,initial wet centroid free-surface not constant; not a static camera reference,0.46107786893844604,m/s maximum numerical wet speed,preserved diagnostic; corrected C_H01_CENTROID controls used for actual static evaluation

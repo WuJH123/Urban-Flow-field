@@ -1,0 +1,16 @@
+version: v1.1-control-amendment-1
+reason: Original lake initialization clips elevation at vertices; initial wet-cell
+  free surface range .64012146m, so C_H01 is not a static control
+frozen_before_new_control: true
+physical_hypothesis: Set stage on cell centroids to max(centroid bed,lake), removing
+  initial wet-centroid free-surface variation
+finite_paths:
+- one centroid initialization diagnostic
+- if material velocity remains nonzero, separately labelled static kinematic camera
+  control; no solver accuracy claim
+unchanged:
+- C_H02..C_H05 primary references
+- backgrounds
+- reconstruction inputs, parameters, targets and predictions
+quality_rule: Never call a nonzero-flow hydraulic initialization a pure camera false-velocity
+  test

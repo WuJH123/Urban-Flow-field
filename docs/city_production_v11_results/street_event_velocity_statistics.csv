@@ -1,0 +1,13 @@
+﻿project_id,street_id,branch,nominal_filename_clock,utc,valid_vector_intervals,median_speed_m_s,p95_speed_m_s,statistic_scope,clock_uncertainty_s
+cldrivon_131423,cldrivon,A_AUTHOR_INHERITED,131423,,848,1.348057746887207,3.242032527923584,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_131423,cldrivon,B_NEW_DLT_CONDITIONAL,131423,,14023,15.001676559448242,131.19851684570312,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_132139,cldrivon,A_AUTHOR_INHERITED,132139,,412,1.8202725648880005,3.5542116165161133,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_132139,cldrivon,B_NEW_DLT_CONDITIONAL,132139,,9613,2.9880635738372803,21.400863647460938,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_132407,cldrivon,A_AUTHOR_INHERITED,132407,,1332,1.5743582248687744,3.26859450340271,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_132407,cldrivon,B_NEW_DLT_CONDITIONAL,132407,,7309,17.701257705688477,86.00171661376953,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_134526,cldrivon,A_AUTHOR_INHERITED,134526,,9098,2.407766342163086,6.98826265335083,"all accepted vector intervals, not area-weighted full street velocity",
+cldrivon_134526,cldrivon,B_NEW_DLT_CONDITIONAL,134526,,48974,2.6696348190307617,9.28316593170166,"all accepted vector intervals, not area-weighted full street velocity",
+republique_131000,republique,A_AUTHOR_INHERITED,131000,,18484,0.8006840348243713,1.4955196380615234,"all accepted vector intervals, not area-weighted full street velocity",
+republique_131000,republique,B_NEW_DLT_CONDITIONAL,131000,,0,,,"all accepted vector intervals, not area-weighted full street velocity",
+republique_133000,republique,A_AUTHOR_INHERITED,133000,,1231,2.5161287784576416,5.97691535949707,"all accepted vector intervals, not area-weighted full street velocity",
+republique_133000,republique,B_NEW_DLT_CONDITIONAL,133000,,0,,,"all accepted vector intervals, not area-weighted full street velocity",

@@ -1,0 +1,30 @@
+{
+  "decision": "CITY_PRODUCTION_LIMITED",
+  "engineering_status": "PASS",
+  "scientific_status": "EVIDENCE_SCOPED_LIMITED",
+  "production_authorized": true,
+  "authorized_scope": [
+    "V0 full video apparent pixel motion",
+    "V1 per-vector verified author-calibrated velocities at anchored intervals",
+    "NUMERICAL_REFERENCE geography-constrained scenarios, with convergence limits",
+    "RENDERED_MOTION_REFERENCE generated 3D city camera/material products",
+    "R frozen ideal/image asynchronous reconstruction tasks",
+    "Q failures and quality/sensitivity records"
+  ],
+  "excluded_scope": [
+    "new B DLT physical speed as quantitative accepted flow",
+    "V2/V3 city instantaneous dense truth",
+    "measured 2024event hydrodynamic reconstruction",
+    "real vehicle/phone moving-camera accuracy",
+    "exact georeferenced field vectors",
+    "unbiased full-window means from informative missingness"
+  ],
+  "manual_reference": "BLOCKED for new city acquisition",
+  "required_evidence": [
+    "Verify new source-image to survey-plane and material motion before new B quantitative speed use",
+    "Independent material tracks/physical reference with actual frame/time/geometry support for city short-time accuracy",
+    "Surveyed local-to-city transform and clock evidence only if precise cross-video georeference/time claims are required"
+  ],
+  "remote_production_started": false,
+  "publication_readiness": "data products and negative results exist; full real urban instantaneous velocity truth claim unsupported"
+}

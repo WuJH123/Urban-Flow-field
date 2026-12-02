@@ -1,0 +1,13 @@
+{
+  "status": "PASS_LIMITED",
+  "clips": 48,
+  "reference_class": "geography-constrained numerical/render reference; NOT2024 event or actual mobile footage",
+  "particle_integrator": "RK2, max .05s; nearest mesh centroid and linear time interpolation",
+  "water_relation": "synthetic u_surface=u_bar",
+  "true_future_pose_consumed_by_estimator": false,
+  "metric_initial_map_supplied": true,
+  "nominal_surface_uncertainty": "UNKNOWN, no calibrated confidence interval",
+  "curbs": "NOT_RECONSTRUCTED: no independent surveyed curb height",
+  "geometry_limit": "ray fixed-point height intersections and building AABBs simplified, per-pixel intersection failure retained",
+  "no_dense_real_field_truth": true
+}

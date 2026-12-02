@@ -1,0 +1,12 @@
+﻿task,status,reason
+C00,PASS,Pinned source files/licenses and history hashes
+C01,PASS_LIMITED,"All six actual raw videos; PTS, pixel motion complete; material identity conditional"
+C02,PASS_LIMITED,"31405 verified vectors; 218 unresolved retained, ambiguous zeros missing"
+C03,PASS_LIMITED,"V0 and source-inherited V1; new B physical products Q, not qualified"
+C04,PASS_LIMITED,"Official IGN context and exact model CRS; field only street location, absolute clock unknown"
+C05,PASS_LIMITED,No new city human material tracks or independent short-time physical reference; source manual tracks have limited time correspondence
+C06,PASS_LIMITED,"Five hydraulic records, two independent transients, two backgrounds; mesh sensitivity not negligible"
+C07,PASS_LIMITED,Actual 3D image/pose/material/depth; initial metric map and nominal surface supplied; not real dashcam
+C08,PASS_LIMITED,Exact synthetic time/scenario linkage with u_surface=u_bar assumption; real event not coupled as truth
+C09,PASS,"Actual ideal and image footprint inputs, phase gaps, 8 methods, causal/offline, heldout predictions"
+C10,PASS_LIMITED,Independent array arithmetic and retained negative results; error terms not additive uncertainties

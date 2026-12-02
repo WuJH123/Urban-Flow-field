@@ -1,0 +1,7 @@
+﻿project_id,common_vector_intervals,EPE_m_s,u_MAE_m_s,v_MAE_m_s,support,reference
+cldrivon_131423,713,40.0699654746054,12.325293841134696,37.59677560868329,same source-local start grid and actual PTS pair; source/Python window filtering differs,"published visual source B, not instrument truth"
+cldrivon_132139,392,2.7717950791701584,1.3223108423058243,2.109337933286981,same source-local start grid and actual PTS pair; source/Python window filtering differs,"published visual source B, not instrument truth"
+cldrivon_132407,1146,22.66955312207644,4.006462829124005,22.292411431696454,same source-local start grid and actual PTS pair; source/Python window filtering differs,"published visual source B, not instrument truth"
+cldrivon_134526,7683,1.8148942266466837,0.5976853399279285,1.6151335746986135,same source-local start grid and actual PTS pair; source/Python window filtering differs,"published visual source B, not instrument truth"
+republique_131000,0,,,,no comparable common valid support,no metric certification for failed geometry
+republique_133000,0,,,,no comparable common valid support,no metric certification for failed geometry

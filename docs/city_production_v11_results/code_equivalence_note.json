@@ -1,0 +1,7 @@
+{
+  "file": "scripts/city_production_v11/reconstruction.py",
+  "package_execution_sha256": "bb277fb9ad4ad5cc0a8f0e573ca49dec07fb9a205dffc1c59bcdf69250db3ffd",
+  "git_cleaned_sha256": "63e0fb32c50a76d4a692e9709aca9a206386657abd7cc4ed94e9a65519f5528d",
+  "AST_identical": true,
+  "change": "remove one trailing-whitespace-only blank line for Git diff check; scientific arrays and packaged execution source unchanged"
+}

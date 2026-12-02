@@ -1,0 +1,5 @@
+﻿contribution,status,evidence,increment,limit
+C1,SUPPORTED_LIMITED,field/field_full_native_motion.zarr; field/field_full_metric_velocity.zarr author A groups,"all 3133 native raw intervals pixel motion; source vector actual-PTS linkage, conditional statistics",new DLT short-time physical accuracy not established
+C2,SUPPORTED_LIMITED,metadata/data_dictionary.yaml; spatial/coordinate_transform_registry.json; metadata/value_provenance_registry.json,"real/source/numerical/rendered reference classes, local CRS/time semantics and source member hashes unified","field vectors remain author local, not exact city coordinates"
+C3,SUPPORTED_LIMITED,quality; validation/negative_results_registry.csv,"per-vector semantic failures, temporal support, geometric sensitivity and actual risk-coverage",no probabilistic confidence calibration in real domain
+C4,SUPPORTED_LIMITED,reconstruction/*_input.parquet; *_targets.npz; *_predictions.npz,actual rendered image-to-observation-to-async heldout tasks; development-only residual model,numerical/render target with surface=depth-average assumption; no actual city mobile dense GT

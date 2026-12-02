@@ -1,0 +1,13 @@
+﻿project_id,branch,valid_intervals,analysis_domain_coverage,verified_water_coverage,common_reference_coverage,time_support_s,maximum_speed_m_s,physical_uncertainty,certification,source_mean_visual_comparison,not_independent_instrument
+cldrivon_131423,A_AUTHOR_INHERITED,848,0.008502531709028927,,,1.7331555555555545,5.305395603179932,UNKNOWN,V1,validation/field_source_comparison.csv,True
+cldrivon_131423,B_NEW_DLT_CONDITIONAL,14023,0.1406025968817366,,,2.066644444444445,404.746826171875,UNKNOWN,Q,validation/field_source_comparison.csv,True
+cldrivon_132139,A_AUTHOR_INHERITED,412,0.00845128205128205,,,0.7995111111111104,4.963013172149658,UNKNOWN,V1,validation/field_source_comparison.csv,True
+cldrivon_132139,B_NEW_DLT_CONDITIONAL,9613,0.1971897435897436,,,2.8970666666666665,229.93801879882812,UNKNOWN,Q,validation/field_source_comparison.csv,True
+cldrivon_132407,A_AUTHOR_INHERITED,1332,0.04316826549131449,,,0.9000000000000004,4.107409954071045,UNKNOWN,V1,validation/field_source_comparison.csv,True
+cldrivon_132407,B_NEW_DLT_CONDITIONAL,7309,0.2368745138708841,,,1.434888888888889,197.62298583984375,UNKNOWN,Q,validation/field_source_comparison.csv,True
+cldrivon_134526,A_AUTHOR_INHERITED,9098,0.1427002948742079,,,1.3320000000000007,10.072378158569336,UNKNOWN,V1,validation/field_source_comparison.csv,True
+cldrivon_134526,B_NEW_DLT_CONDITIONAL,48974,0.7681473116255725,,,7.998611111111111,20.76322364807129,UNKNOWN,Q,validation/field_source_comparison.csv,True
+republique_131000,A_AUTHOR_INHERITED,18484,0.01958905793630271,,,4.398333333333333,2.63100004196167,UNKNOWN,V1,validation/field_source_comparison.csv,True
+republique_131000,B_NEW_DLT_CONDITIONAL,0,0.0,,,0.0,,UNKNOWN,Q,validation/field_source_comparison.csv,True
+republique_133000,A_AUTHOR_INHERITED,1231,0.012038531123172462,,,0.9000000000000004,7.581487655639648,UNKNOWN,V1,validation/field_source_comparison.csv,True
+republique_133000,B_NEW_DLT_CONDITIONAL,0,0.0,,,0.0,,UNKNOWN,Q,validation/field_source_comparison.csv,True

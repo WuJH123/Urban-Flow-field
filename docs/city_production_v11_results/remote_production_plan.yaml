@@ -1,0 +1,47 @@
+status: AUTHORIZED_LIMITED
+local_scope:
+- V0 full video apparent pixel motion
+- V1 per-vector verified author-calibrated velocities at anchored intervals
+- NUMERICAL_REFERENCE geography-constrained scenarios, with convergence limits
+- RENDERED_MOTION_REFERENCE generated 3D city camera/material products
+- R frozen ideal/image asynchronous reconstruction tasks
+- Q failures and quality/sensitivity records
+excluded_scope:
+- new B DLT physical speed as quantitative accepted flow
+- V2/V3 city instantaneous dense truth
+- measured 2024event hydrodynamic reconstruction
+- real vehicle/phone moving-camera accuracy
+- exact georeferenced field vectors
+- unbiased full-window means from informative missingness
+remote_started: false
+source_download_bytes: 1861548246
+pinned_manifest: configs/city_v11_source_files.csv
+source_order:
+- verified source A and whole-video V0
+- geography-constrained hydraulic scenarios
+- generated mobile trajectories
+- affected async task inputs only
+environment: requirements-city-v11.txt + separate ANUGA4.2.0 environment
+batching: one independent hydraulic record, then phase/path clips; isolate failed
+  acquisition
+workers: 3
+resume: code/config/input/output hash receipts; no opaque done flags
+offline: all frozen raw and official geographic inputs must be cached
+storage:
+  current_working_bytes_excluding_packages: 579544330
+  actual_hydraulic_npz_bytes: 41510777
+  actual_motion_bytes: 260995270
+  actual_reference_solver_runtime_s: 27.33744610004942
+  hydro_run_count_for_scaling: 8
+  per_clip_mean_storage_bytes: 5437401.458333333
+  independent_simulation_scaling: count new hydraulic boundary histories separately
+    from camera derivatives
+  new_100_hydraulic_records_estimated_solver_seconds: 341.71807625061774
+  new_100_clips_estimated_bytes: 543740145
+  solver_runtime_scope: 8 primary/background/failed-control rows; excludes 3 sensitivity
+    runs and rendering/benchmark time
+  storage_method: actual files, no raw-video PNG explosion; package staging may temporarily
+    add twice selected release size
+verification: independent isolated package verifier after every batch
+scientific_evidence_upgrade: product-specific geometry/material/reference evidence;
+  no global2px/70%/80% veto

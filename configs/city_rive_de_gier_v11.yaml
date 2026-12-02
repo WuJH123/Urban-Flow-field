@@ -1,0 +1,63 @@
+version: city-v1.1-1
+city: Rive-de-Gier
+event_id: gier_20241017
+storage_budget_gb: 10
+workers: 3
+seed: 20261202
+source:
+  doi: 10.57745/EITAMZ
+  version: '1.0'
+  historical_directory: local_validation_v1
+field:
+  analysis_width_px: 480
+  grid_step_px: 24
+  ncc_ia_px: 24
+  ncc_radius_px: 12
+  ncc_min_correlation: 0.4
+  windows_s: [1, 5]
+  native_time: actual_PTS
+  physical_qualification: source_mapping_and_static_registration_per_segment
+spatial:
+  target_crs: EPSG:2154
+  core_street: Rue Claude Drivon
+  secondary_street: Rue de la Republique
+  road_buffer_m: 35
+  terrain_sampling_m: 2
+hydro:
+  solver: ANUGA
+  solver_version: 4.2.0
+  duration_s: 180
+  output_dt_s: 1
+  mesh_dx_m: 3
+  refinement_dx_m: 1.5
+  manning_n: 0.03
+  background_manning_n: 0.04
+  numerical_dry_depth_m: 0.001
+  scenarios: [C_H01, C_H02, C_H03, C_H04, C_H05]
+  development: [C_H02, C_H04]
+  test: [C_H05]
+  reference_class: GEOGRAPHY_CONSTRAINED_SCENARIO
+  forcing: synthetic_boundary_not_2024_event_reconstruction
+motion:
+  resolution: [320, 240]
+  fps: 5
+  frames_per_clip: 13
+  particle_count: 600
+  phase_start_s: [15, 45, 80, 135]
+  trajectories: [FIXED, FORWARD, TURN, REVISIT]
+  camera_height_m: 1.8
+  advection_substep_s: 0.05
+  surface_assumption: SYNTHETIC_ADVECTION_ASSUMPTION_u_surface_equals_u_bar
+reconstruction:
+  evaluation_dt_s: 2
+  evaluation_nodes_max: 220
+  mechanisms: [R01_RANDOM, R02_SINGLE_PATH, R03_ASYNC_PATHS, R04_VISIBILITY, R05_EVENT_REVISITS]
+  input_types: [A_IDEAL_GEOMETRIC, B_IMAGE_ESTIMATED]
+  methods: [background, nearest, idw, rbf, spacetime_idw, temporal_linear, background_update, quality_weighted_update]
+  modes: [CAUSAL, OFFLINE]
+  weight_training: development_scenarios_only_vector_bias_and_covariance
+certification:
+  no_global_pixel_or_coverage_gate: true
+  human_reference: actual_review_only
+  unknown_measurement_uncertainty: UNKNOWN
+  no_event_truth_link_from_shared_city: true

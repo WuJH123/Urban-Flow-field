@@ -1,0 +1,8 @@
+{
+  "videos": 6,
+  "decoded_frames": 3139,
+  "processed_pairs": 3133,
+  "actual_support_s": 104.40735555555555,
+  "classification": "all full-video pixel motion, not all are physical water speed",
+  "source_anchors": 6
+}

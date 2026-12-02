@@ -1,0 +1,91 @@
+{
+  "gates": [
+    {
+      "gate": "G00",
+      "status": "PASS",
+      "interpretation": "Pinned source files/licenses and history hashes",
+      "evidence_file": "metadata/resolved_raw_inputs.parquet"
+    },
+    {
+      "gate": "G01",
+      "status": "PASS_LIMITED",
+      "interpretation": "All six actual raw videos; PTS, pixel motion complete; material identity conditional",
+      "evidence_file": "field/full_frame_index.parquet"
+    },
+    {
+      "gate": "G02",
+      "status": "PASS_LIMITED",
+      "interpretation": "31405 verified vectors; 218 unresolved retained, ambiguous zeros missing",
+      "evidence_file": "references/source_vector_lineage.parquet"
+    },
+    {
+      "gate": "G03",
+      "status": "PASS_LIMITED",
+      "interpretation": "V0 and source-inherited V1; new B physical products Q, not qualified",
+      "evidence_file": "metadata/product_level_certification.csv"
+    },
+    {
+      "gate": "G04",
+      "status": "PASS_LIMITED",
+      "interpretation": "Official IGN context and exact model CRS; field only street location, absolute clock unknown",
+      "evidence_file": "spatial/coordinate_transform_registry.json"
+    },
+    {
+      "gate": "G05",
+      "status": "BLOCKED",
+      "interpretation": "No new city human material tracks or independent short-time physical reference; source manual tracks have limited time correspondence",
+      "evidence_file": "validation/field_visual_reference_status.json"
+    },
+    {
+      "gate": "G06",
+      "status": "PASS_LIMITED",
+      "interpretation": "Five hydraulic records, two independent transients, two backgrounds; mesh sensitivity not negligible",
+      "evidence_file": "validation/hydro_convergence_metrics.csv"
+    },
+    {
+      "gate": "G07",
+      "status": "PASS_LIMITED",
+      "interpretation": "Actual 3D image/pose/material/depth; initial metric map and nominal surface supplied; not real dashcam",
+      "evidence_file": "motion/video_registry.parquet"
+    },
+    {
+      "gate": "G08",
+      "status": "PASS_LIMITED",
+      "interpretation": "Exact synthetic time/scenario linkage with u_surface=u_bar assumption; real event not coupled as truth",
+      "evidence_file": "validation/visual_hydro_pairing_audit.json"
+    },
+    {
+      "gate": "G09",
+      "status": "PASS_LIMITED",
+      "interpretation": "Actual ideal and image footprint inputs, phase gaps, 8 methods, causal/offline, heldout predictions",
+      "evidence_file": "validation/reconstruction_metrics.csv"
+    },
+    {
+      "gate": "G10",
+      "status": "PASS_LIMITED",
+      "interpretation": "Independent array arithmetic and retained negative results; error terms not additive uncertainties",
+      "evidence_file": "validation/independent_numeric_verification.json"
+    },
+    {
+      "gate": "G11",
+      "status": "PASS_LIMITED",
+      "interpretation": "Actual full-video products + unified references + city synthetic mobile/async tasks; no real instantaneous truth claim",
+      "evidence_file": "reports/scientific_novelty_evidence.csv"
+    },
+    {
+      "gate": "G12",
+      "status": "PASS",
+      "interpretation": "Isolated ZIP hash/array/CRS/metric recomputation",
+      "evidence_file": "validation/release_isolation_verification.json"
+    },
+    {
+      "gate": "G13",
+      "status": "PASS_LIMITED",
+      "interpretation": "Pinned raw-file bootstrap, environment lock, CLI, remote plan; no remote production launched",
+      "evidence_file": "reports/remote_production_plan.yaml"
+    }
+  ],
+  "engineering_validation": "PASS",
+  "numeric_checks": 1237,
+  "independent_physical_city_accuracy": "NOT_ESTABLISHED"
+}

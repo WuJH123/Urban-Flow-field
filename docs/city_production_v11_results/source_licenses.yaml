@@ -1,0 +1,16 @@
+GIS:
+  attribution: IGN BD TOPO and LiDAR HD via data.geopf.fr; actual source feature/version
+    hashes retained
+  license: Licence Ouverte 2.0
+code:
+  license: metadata/LICENSE-city-production-v11.txt; ANUGA external solver own license,
+    not bundled
+derived_data:
+  license: source-dependent attribution and conditions retained; this is not a new
+    blanket license
+field:
+  DOI: 10.57745/EITAMZ
+  license: Etalab-2.0
+  raw_video_redistribution: DOI pointers only; no raw videos or personal identifying
+    imagery in release
+  version: '1.0'
