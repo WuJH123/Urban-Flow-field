@@ -1,0 +1,60 @@
+version: CEUS-v21-P00
+frozen_utc: '2026-12-03T08:59:36Z'
+base: 5ddd2c5a83835206b526728cc8d8b83905a2ee40
+seed: 20261203
+development:
+  liege: CO fusion development only
+  bfh: Phi0-HLSS development; other HLSS storage cases fusion holdout
+  city:
+  - C_H04
+  - C_H05
+  - CEUS_H06
+  - CEUS_H07 exposed
+independent:
+  city:
+  - V21_H08 plateau with recession
+  - V21_H09 asymmetric double peak; generate only after method freeze
+  liege: seven layouts are fusion holdout, previously exposed hydraulics
+liege:
+  grid_mapping: geometry-mask registration, source grid1cm; conditional origin and
+    coordinate sensitivity required
+  primary_tasks:
+  - spatial_block
+  - whole_street
+  - downstream
+  - junction
+  - path
+  - random_auxiliary
+  buffer_m: 0.04
+  grid_step_m: 0.05
+  alpha: 1 and external straight-profile conditional value; no test-velocity calibration
+  development_candidates_length_m:
+  - 0.2
+  - 0.4
+  - 0.8
+  R_variance_ratios:
+  - 0.1
+  - 1
+  - 10
+bfh:
+  velocity_cases: only actual HLSS velocity tables
+  time_blocks_s:
+  - - 90
+    - 130
+  - - 150
+    - 190
+  - - 210
+    - 250
+  revisits_s:
+  - 2
+  - 10
+  - 30
+  time_support: 2s source PIV average; actual source support confirmed
+  mode:
+  - CAUSAL
+  - OFFLINE
+  no_extrapolated_truth: true
+primary_metric: area-time weighted EPE; record historical unweighted results separately
+inference: reference Pi_e/Pi_t diagnostic only; no target-driven operational selection
+uncertainty: working covariance and physical conversion sensitivity, not calibrated95%
+independence: layout/history/acquisition units, not grid points

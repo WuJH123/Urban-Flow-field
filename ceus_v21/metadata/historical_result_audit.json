@@ -1,0 +1,24 @@
+[
+  {
+    "case": "CEUS_H06",
+    "historical_background_EPE": 0.16935628652572632,
+    "historical_fusion_EPE": 0.1694599440025811,
+    "historical_gain": -0.0006120674879053212,
+    "weighted_background_EPE": 0.17053134358114413,
+    "weighted_fusion_EPE": 0.17061004185809922,
+    "historical_target": "unweighted subsampled wet centroids; 2s outputs; synthetic surface=depth control",
+    "not_blind": true,
+    "recomputed_oracle_gain": 0.03384888702558353
+  },
+  {
+    "case": "CEUS_H07",
+    "historical_background_EPE": 0.1307632178068161,
+    "historical_fusion_EPE": 0.1308023738354514,
+    "historical_gain": -0.0002994422230657712,
+    "weighted_background_EPE": 0.1312359171265934,
+    "weighted_fusion_EPE": 0.13126688737654038,
+    "historical_target": "unweighted subsampled wet centroids; 2s outputs; synthetic surface=depth control",
+    "not_blind": true,
+    "recomputed_oracle_gain": 0.0306822892141988
+  }
+]

@@ -1,0 +1,718 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          7
+        ]
+      ],
+      "date-time": "2026-10-07T21:14:20Z",
+      "timestamp": 1791407660330,
+      "version": "4.3.3"
+    },
+    "reference-count": 66,
+    "publisher": "American Geophysical Union (AGU)",
+    "issue": "5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              6
+            ]
+          ],
+          "date-time": "2024-05-06T00:00:00Z",
+          "timestamp": 1714953600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 5,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "52309015"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "52309015"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "agupubs.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Water Resources Research"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Understanding the strengths and limitations of the modeling capacity of surface flooding in urbanized floodplains is of utmost importance as such events are becoming increasingly frequent and extreme. In this study, we assess two computational models against laboratory observations of surface urban flooding in a reduced‐scale physical model of idealized urban districts. Four urban layouts were considered, involving each three inlets and three outlets as well as a combination of three‐ and four‐branch crossroads together with open spaces. The first model (2D) solves the shallow‐water equations while the second one (3D) solves the Reynolds‐averaged Navier‐Stokes equations. Both models accurately predict the flow depths in the inlet branches. For the discharge partition between the outlets, deviations between the computations and laboratory observations remain close to the experimental uncertainties (maximum 2.5 percent‐points). The velocity fields computed in 3D generally match the measured surface velocity fields. In urban layouts involving mostly a network of streets, the depth‐averaged velocity fields computed by the 2D model agree remarkably well with those of the 3D model, with differences not exceeding 10%, despite the presence of helicoidal flow (revealed by the 3D computations). In configurations with large open areas, the 3D model captures generally well the trajectory and velocity distribution of main surface flow jet and recirculations; but the 2D model does not perform as well as it does in relatively channelized flow regions. Visual inspection of the jet trajectories computed by the 2D model in large open areas reveals that they substantially deviate from the observations.</jats:p>",
+    "DOI": "10.1029/2023wr035149",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          6
+        ]
+      ],
+      "date-time": "2024-05-06T14:40:52Z",
+      "timestamp": 1715006452000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 15,
+    "title": [
+      "2D and 3D Computational Modeling of Surface Flooding in Urbanized Floodplains: Modeling Performance for Various Building Layouts"
+    ],
+    "prefix": "10.1029",
+    "volume": "60",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0590-6632",
+        "authenticated-orcid": false,
+        "given": "Xuefang",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Guangxi Key Laboratory of Disaster Prevention and Engineering Safety, College of Civil Engineering and Architecture Guangxi University  Nanning China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guilhem",
+        "family": "Dellinger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ICube Laboratory National School for Water and Environmental Engineering  Strasbourg France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7094-9604",
+        "authenticated-orcid": false,
+        "given": "Sébastien",
+        "family": "Erpicum",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hydraulics in Environmental and Civil Engineering (HECE) University of Liège (ULiège)  Liège Belgium"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4712-2569",
+        "authenticated-orcid": false,
+        "given": "Lihua",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Guangxi Key Laboratory of Disaster Prevention and Engineering Safety, College of Civil Engineering and Architecture Guangxi University  Nanning China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shuyue",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Guangxi Key Laboratory of Disaster Prevention and Engineering Safety, College of Civil Engineering and Architecture Guangxi University  Nanning China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Léo",
+        "family": "Guiot",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ICube Laboratory National School for Water and Environmental Engineering  Strasbourg France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7712-3453",
+        "authenticated-orcid": false,
+        "given": "Pierre",
+        "family": "Archambeau",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hydraulics in Environmental and Civil Engineering (HECE) University of Liège (ULiège)  Liège Belgium"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michel",
+        "family": "Pirotton",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hydraulics in Environmental and Civil Engineering (HECE) University of Liège (ULiège)  Liège Belgium"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0960-1892",
+        "authenticated-orcid": false,
+        "given": "Benjamin",
+        "family": "Dewals",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hydraulics in Environmental and Civil Engineering (HECE) University of Liège (ULiège)  Liège Belgium"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "13",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          6
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_7_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/nhess‐16‐1413‐2016"
+      },
+      {
+        "key": "e_1_2_7_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221686.2016.1217947"
+      },
+      {
+        "key": "e_1_2_7_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/w13192769"
+      },
+      {
+        "key": "e_1_2_7_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2012wr012381"
+      },
+      {
+        "key": "e_1_2_7_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1061/(asce)hy.1943‐7900.0000666"
+      },
+      {
+        "key": "e_1_2_7_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2017.09.051"
+      },
+      {
+        "key": "e_1_2_7_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/19942060.2014.11083309"
+      },
+      {
+        "key": "e_1_2_7_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2018.01.066"
+      },
+      {
+        "key": "e_1_2_7_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1139/cjce‐2016‐0228"
+      },
+      {
+        "key": "e_1_2_7_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.envres.2015.02.028"
+      },
+      {
+        "key": "e_1_2_7_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/jfr3.12276"
+      },
+      {
+        "key": "e_1_2_7_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2023.129231"
+      },
+      {
+        "key": "e_1_2_7_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/wrcr.20406"
+      },
+      {
+        "key": "e_1_2_7_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/nhess‐16‐2577‐2016"
+      },
+      {
+        "key": "e_1_2_7_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11069‐008‐9300‐0"
+      },
+      {
+        "key": "e_1_2_7_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/fld.2002"
+      },
+      {
+        "key": "e_1_2_7_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1126/science.aak9826"
+      },
+      {
+        "key": "e_1_2_7_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/w13213016"
+      },
+      {
+        "key": "e_1_2_7_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/1573062x.2018.1433861"
+      },
+      {
+        "key": "e_1_2_7_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/1573062x.2020.1713173"
+      },
+      {
+        "key": "e_1_2_7_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1061/(asce)hy.1943‐7900.0000926"
+      },
+      {
+        "key": "e_1_2_7_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/hess‐25‐2843‐2021"
+      },
+      {
+        "key": "e_1_2_7_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cities.2022.104168"
+      },
+      {
+        "key": "e_1_2_7_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/hess‐22‐2041‐2018"
+      },
+      {
+        "key": "e_1_2_7_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0021‐9991(81)90145‐5"
+      },
+      {
+        "key": "e_1_2_7_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2020.125028"
+      },
+      {
+        "key": "e_1_2_7_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ijdrr.2019.101360"
+      },
+      {
+        "key": "e_1_2_7_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/nhess‐19‐551‐2019"
+      },
+      {
+        "key": "e_1_2_7_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2016.01.060"
+      },
+      {
+        "key": "e_1_2_7_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Le Coz J. Jodeau M. Hauet A. Marchand B. &Le Boursicaud R.(2014).Image‐based velocity and discharge measurements in field and laboratory river engineering studies using the free FUDAA‐LSPIV software. InProceedings of the International Conference on Fluvial Hydraulics (River Flow).",
+        "DOI": "10.1201/b17133-262"
+      },
+      {
+        "key": "e_1_2_7_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2016.07.036"
+      },
+      {
+        "key": "e_1_2_7_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2021.127034"
+      },
+      {
+        "key": "e_1_2_7_34_1",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Li X. Erpicum S. Mignot E. Archambeau P. Pirotton M. &Dewals B.(2022a).Laboratory modelling of urban flooding. [Datasets].Zenodo 9(1) 159.https://doi.org/10.5281/zenodo.5254164",
+        "DOI": "10.5281/zenodo.5254164"
+      },
+      {
+        "key": "e_1_2_7_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41597‐022‐01282‐w"
+      },
+      {
+        "key": "e_1_2_7_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2019wr026774"
+      },
+      {
+        "key": "e_1_2_7_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2021wr029666"
+      },
+      {
+        "key": "e_1_2_7_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.advwatres.2018.05.012"
+      },
+      {
+        "key": "e_1_2_7_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.envsoft.2022.105478"
+      },
+      {
+        "key": "e_1_2_7_40_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2021WR031552"
+      },
+      {
+        "key": "e_1_2_7_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2019.06.031"
+      },
+      {
+        "key": "e_1_2_7_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2018wr022782"
+      },
+      {
+        "key": "e_1_2_7_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2022WR032984"
+      },
+      {
+        "key": "e_1_2_7_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2021.126715"
+      },
+      {
+        "key": "e_1_2_7_45_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2166/wst.2012.319"
+      },
+      {
+        "key": "e_1_2_7_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2020.124607"
+      },
+      {
+        "key": "e_1_2_7_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2022.127763"
+      },
+      {
+        "key": "e_1_2_7_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2005.11.026"
+      },
+      {
+        "key": "e_1_2_7_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2013.04.023"
+      },
+      {
+        "key": "e_1_2_7_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/nhess‐20‐2997‐2020"
+      },
+      {
+        "key": "e_1_2_7_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221686.2016.1212409"
+      },
+      {
+        "key": "e_1_2_7_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/1573062x.2019.1669200"
+      },
+      {
+        "key": "e_1_2_7_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2019.124308"
+      },
+      {
+        "key": "e_1_2_7_54_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2020EF001739"
+      },
+      {
+        "key": "e_1_2_7_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2166/hydro.2018.127"
+      },
+      {
+        "key": "e_1_2_7_56_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/w7094724"
+      },
+      {
+        "key": "e_1_2_7_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/15715124.2016.1193510"
+      },
+      {
+        "key": "e_1_2_7_58_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221686.2007.9521831"
+      },
+      {
+        "key": "e_1_2_7_59_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1061/(ASCE)HY.1943‐7900.0001989"
+      },
+      {
+        "key": "e_1_2_7_60_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221686.2016.1238013"
+      },
+      {
+        "key": "e_1_2_7_61_1",
+        "unstructured": "Versteeg H. &Malalasekera W.(2007).An introduction to computational fluid dynamics: The finite volume method/H. K. Versteeg and W. Malalasekera.SERBIULA (sistema Librum 2.0)."
+      },
+      {
+        "key": "e_1_2_7_62_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1061/(asce)0733‐9429(2001)127:5(340)"
+      },
+      {
+        "key": "e_1_2_7_63_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221686.2017.1354932"
+      },
+      {
+        "key": "e_1_2_7_64_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jhydrol.2021.127053"
+      },
+      {
+        "key": "e_1_2_7_65_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jenvman.2020.110521"
+      },
+      {
+        "key": "e_1_2_7_66_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2018wr023813"
+      },
+      {
+        "key": "e_1_2_7_67_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.scs.2023.104485"
+      }
+    ],
+    "container-title": [
+      "Water Resources Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2023WR035149",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          12
+        ]
+      ],
+      "date-time": "2025-03-12T16:51:47Z",
+      "timestamp": 1741798307000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023WR035149"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "references-count": 66,
+    "journal-issue": {
+      "issue": "5",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            5
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1029/2023WR035149"
+    ],
+    "URL": "https://doi.org/10.1029/2023wr035149",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "0043-1397",
+      "1944-7973"
+    ],
+    "issn-type": [
+      {
+        "value": "0043-1397",
+        "type": "print"
+      },
+      {
+        "value": "1944-7973",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2023-04-24",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2024-03-27",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2024-05-06",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ],
+    "article-number": "e2023WR035149"
+  }
+}

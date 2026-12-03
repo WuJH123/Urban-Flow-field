@@ -1,0 +1,28 @@
+reference_classes:
+  A: independent physical sensor only where actually paired
+  B: source laboratory visual mean/local PIV speed
+  C: hydraulic/rendered numerical control
+  D: new estimate or reconstruction
+variables:
+  u_surface_m_s: visual horizontal surface component; source/ref geometry assumptions
+    apply
+  v_surface_m_s: visual horizontal surface component; not BFH scalar speed
+  BFH_reference: scalar PIV local speed,2s support, source anchor unknown
+  background: depth-average numerical velocity multiplied by explicit conditional
+    alpha
+  gain: 1-EPE_fusion/EPE_background, dimensionless, no clipping of negative values
+  Pi_e: reference-diagnostic same-support RMSE ratio; added-error-only in controlled
+    real-layout response
+  Pi_t: revisit/background proxy state-change time; absent for steady layouts
+  Pi_c: deduplicated conditional space/time footprint proxy; definition differs for
+    steady experiments and numerical controls
+  observation_ids: only input reference values; excluded from target fitting
+  test_mask: predefined held-out reference targets, not a water mask
+  wet: numerical reference wetness for evaluation only
+  certification: B references and C controls do not certify full-field real physical
+    truth
+  uncertainty: working covariance/sensitivity; no calibrated95% confidence claim
+missing: NaN means unknown/unavailable; never zero fill
+coordinate: Liège paper x/y; city local projected coordinates in source model geometry
+city_snapshot_weights: cell area times equal output cadence; endpoint quadrature reported
+  separately

@@ -1,0 +1,71 @@
+{
+  "decision": "MECHANISM_SUPPORTED",
+  "method_superiority_supported": false,
+  "real_mobile_city_gain_certified": false,
+  "publication_readiness": "MECHANISM_MANUSCRIPT_FOR_AUTHOR_REVIEW_NOT_UNCONDITIONAL_SUBMISSION_READY",
+  "gates": [
+    {
+      "gate": "V21-G1",
+      "status": "PASS_LIMITED",
+      "title": "真实实验速度信息价值",
+      "evidence": "七个融合留出布局单位转换空间块平均增益为正；BFH局部速度时序可利用；均为B级视觉参考，非仪器密集真值",
+      "files": "tables/real_experiment_fusion_summary.csv;tables/bfh_temporal_holdout_metrics.csv"
+    },
+    {
+      "gate": "V21-G2",
+      "status": "PASS_LIMITED",
+      "title": "视觉信息损失归因",
+      "evidence": "实际图像、位姿、水面和支持替换及交叉诊断已执行；不是独立可加误差分解，合成垂向结构为u_surface=u_bar",
+      "files": "tables/observation_error_attribution.csv;tables/error_interaction_analysis.csv"
+    },
+    {
+      "gate": "V21-G3",
+      "status": "PASS_LIMITED",
+      "title": "观测误差与更新机制",
+      "evidence": "R/B、共享潜变量、目标函数、收敛及线性相关误差恒等式均复算；协方差为工作模型，未获实测概率校准",
+      "files": "tables/objective_term_diagnostics.csv;validation/independent_readback.json"
+    },
+    {
+      "gate": "V21-G4",
+      "status": "PASS_LIMITED",
+      "title": "城市水力拓扑价值",
+      "evidence": "图边不穿越固壁；部分布局有优势，但平均不优于成熟可靠性更新；路网通行未验证",
+      "files": "tables/liege_topology_ablation.csv;validation/barrier_checks.csv"
+    },
+    {
+      "gate": "V21-G5",
+      "status": "PASS_LIMITED",
+      "title": "观测增益响应关系",
+      "evidence": "布局分组响应与同预算策略反转有证据；独立预测误差较大，不存在已认证统一临界线",
+      "files": "tables/gain_response_model_validation.csv;tables/independent_validation_metrics.csv"
+    },
+    {
+      "gate": "V21-G6",
+      "status": "PASS_LIMITED",
+      "title": "独立留出与可复现性",
+      "evidence": "两个新增洪水过程和四个图像片段完成；因果扰动与数组复算通过；同城数值参考及网格敏感性限制外推",
+      "files": "validation/verify_science.json;validation/independent_grid_same_support.json"
+    }
+  ],
+  "historical_v20_G6": "BLOCKED unchanged",
+  "numeric_verification": {
+    "numeric_readback": {
+      "checks": 9832,
+      "failed": 0,
+      "numeric_metrics_recomputed": 2800,
+      "scope": "actual stored predictions and reference arrays, not a rerun of image algorithms or metrology validation"
+    },
+    "scientific_checks": 48,
+    "scientific_failed": 0,
+    "future_perturbation_test": "executed",
+    "historical_hashes_recomputed": true,
+    "not_a_physical_accuracy_certificate": true
+  },
+  "independent_units": {
+    "real_layouts": 8,
+    "real_unsteady_storage_configurations": 3,
+    "new_numerical_boundary_histories": 2,
+    "new_render_clips": 4
+  },
+  "no_instrument_dense_surface_truth": true
+}

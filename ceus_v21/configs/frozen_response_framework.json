@@ -1,0 +1,10 @@
+{
+  "frozen_after_development_before_new_histories": true,
+  "code_sha256": "dc5c3710a8d0bc1dbd75bd8bc64db922ca41d40acb33e0677b0bdd489195a79c",
+  "primary": "source-space E1 and actual-image E2 evidence; response designs are not independent physical replicates",
+  "model": "group-balanced fixed ridge with explicit interaction",
+  "independent_units": "8 layouts,3 BFH storage experiments,2 exposed numerical histories; never design-count significance",
+  "Pi_e_reference_only": true,
+  "Pi_t_from_background_operational_proxy": true,
+  "no_universal_threshold": true
+}

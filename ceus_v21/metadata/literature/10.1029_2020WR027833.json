@@ -1,0 +1,459 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          14
+        ]
+      ],
+      "date-time": "2026-11-14T14:16:26Z",
+      "timestamp": 1794665786507,
+      "version": "4.9.1"
+    },
+    "reference-count": 43,
+    "publisher": "American Geophysical Union (AGU)",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              5
+            ]
+          ],
+          "date-time": "2021-02-05T00:00:00Z",
+          "timestamp": 1612483200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 4,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "agupubs.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Water Resources Research"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Because digital image data acquisition has become low cost and various image analysis tools have become available, the number of image‐based measurement applications is increasing and so is the number of misleading applications. This paper shows how to avoid and correct problematic measurement setups and erroneous analyses by reexamining three recently published data sets on the application of surface image velocimetry to rivers. The results of these data sets were greatly improved by following image velocimetry best practices using intrinsic and extrinsic camera calibration, correcting acquisition frame rates, using appropriate image and velocimetry filters, and reducing bias due to near‐zero velocities. This paper illustrates how to perform more accurate Particle Image Velocimetry analyses and presents results that are in much better agreement with direct field measurements. General recommendations are given to provide guidance to help end users perform image‐based surface flow velocimetry measurements.</jats:p>",
+    "DOI": "10.1029/2020wr027833",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          3
+        ]
+      ],
+      "date-time": "2020-11-03T18:32:53Z",
+      "timestamp": 1604428373000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 50,
+    "title": [
+      "How to Avoid and Correct Biased Riverine Surface Image Velocimetry"
+    ],
+    "prefix": "10.1029",
+    "volume": "57",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-4727-6576",
+        "authenticated-orcid": false,
+        "given": "M.",
+        "family": "Detert",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Meisser Surveying AG  Chur Switzerland"
+          },
+          {
+            "name": "Formerly at Laboratory of Hydraulics, Hydrology and Glaciology (VAW) ETH Zurich  Zurich Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "13",
+    "published-online": {
+      "date-parts": [
+        [
+          2021,
+          2,
+          5
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_11_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1146/annurev.fl.23.010191.001401"
+      },
+      {
+        "key": "e_1_2_11_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00348‐005‐0991‐7"
+      },
+      {
+        "key": "e_1_2_11_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-33783-3_16"
+      },
+      {
+        "key": "e_1_2_11_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF01893303"
+      },
+      {
+        "key": "e_1_2_11_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s12210‐017‐0606‐2"
+      },
+      {
+        "key": "e_1_2_11_7_1",
+        "unstructured": "Blois G. Best J. Christensen K. Cichella V. Donahue A. Hovakimyan N. Kennedy A. &Pakrasi I.(2016).UAV‐based PIV for quantifying water‐flow processes in large‐scale natural environments. InProceedings of the 18th International Symposium on the Application of Laser and Imaging Techniques to Fluid Mechanics(pp.4–7).Lisbon Portugal."
+      },
+      {
+        "key": "e_1_2_11_8_1",
+        "unstructured": "CAEtech(2019).Speed surface radar sensorRVM20.https://www.cae.it/upload/products/pdf/rvm20/Speed_surface_sensor_RVM20.pdf"
+      },
+      {
+        "key": "e_1_2_11_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LGRS.2011.2125942"
+      },
+      {
+        "key": "e_1_2_11_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1201/9781315644479-90"
+      },
+      {
+        "key": "e_1_2_11_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01431161.2017.1294782"
+      },
+      {
+        "key": "e_1_2_11_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221686.2015.1054322"
+      },
+      {
+        "key": "e_1_2_11_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jher.2010.12.005"
+      },
+      {
+        "key": "e_1_2_11_14_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Fitzgibbon A. W.(2001).Simultaneous linear estimation of multiple view geometry and lens distortion. InProceedings of the 2001 IEEE Computer Society Conference on Computer Vision and Pattern Recognition (CVPR 2001)(Vol. I pp.125–132). Kauai HI USA.",
+        "DOI": "10.1109/CVPR.2001.990465"
+      },
+      {
+        "key": "e_1_2_11_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00221689809498626"
+      },
+      {
+        "key": "e_1_2_11_16_1",
+        "unstructured": "Fujita I. Notoya Y. &Shimono M.(2015).Development of UAV‐based river surface velocity measurement by STIV based on high‐accurate image stabilization techniques.E‐Proceedings of the 36thIAHR World Congress. Madrid. ISBN: 978‐90‐824846‐0‐1."
+      },
+      {
+        "key": "e_1_2_11_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/15715124.2007.9635310"
+      },
+      {
+        "key": "e_1_2_11_18_1",
+        "unstructured": "Hauet A.(2018).Électricité de France (EDF). Personal communication on 2018/09/06."
+      },
+      {
+        "key": "e_1_2_11_19_1",
+        "unstructured": "Hauet A. Marchand B. Faure J.‐B. leCoz J. &Jodeau M.(2019).Fudaa‐LSPIV version 1.7.1.https://forge.irstea.fr/projects/fudaa‐lspiv"
+      },
+      {
+        "key": "e_1_2_11_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2018WR022550"
+      },
+      {
+        "key": "e_1_2_11_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2018WR022551"
+      },
+      {
+        "key": "e_1_2_11_22_1",
+        "unstructured": "Lewis Q. &Rhoads B.(2018c).Data from: LSPIV measurements of two‐dimensional flow structure in streams using small unmanned aerial systems: Parts 1 and 2. University of Illinois at Urbana‐Champaign.https://doi.org/10.13012/B2IDB‐0360762_V1(downloaded on 2020/03/02)"
+      },
+      {
+        "key": "e_1_2_11_23_1",
+        "unstructured": "Lucas B. D. &Kanade T.(1981).An iterative image registration technique with an application to stereo vision.IJCAI'81 Proceedings of the 7thInternational Joint Conference on Artificial Intelligence 2 674–679"
+      },
+      {
+        "key": "e_1_2_11_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/hyp.9384"
+      },
+      {
+        "key": "e_1_2_11_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2008WR006950"
+      },
+      {
+        "key": "e_1_2_11_26_1",
+        "unstructured": "Nezu I. &Nakagawa H.(1993).Turbulence in open‐channel flows. Balkema."
+      },
+      {
+        "key": "e_1_2_11_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cageo.2017.07.009"
+      },
+      {
+        "key": "e_1_2_11_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/hess‐20‐4005‐2016"
+      },
+      {
+        "key": "e_1_2_11_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-540-72308-0"
+      },
+      {
+        "key": "e_1_2_11_30_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Scaramuzza D. Martinelli A. &Siegwart R.(2006).A toolbox for easy calibrating omindirectional cameras.2006 IEEE/RSJ International Conference on Intelligent Robots and Systems Beijing 2006 5695–5701.https://doi.org/10.1109/IROS.2006.282372",
+        "DOI": "10.1109/IROS.2006.282372"
+      },
+      {
+        "key": "e_1_2_11_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shi J. &Tomasi C.(1994).Good features to track. IEEE Conference on Computer Vision and Pattern Recognition.https://doi.org/10.1109/CVPR.1994.323794",
+        "DOI": "10.1109/CVPR.1994.323794"
+      },
+      {
+        "key": "e_1_2_11_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10452‐005‐6567‐z"
+      },
+      {
+        "key": "e_1_2_11_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4081/jae.2018.836"
+      },
+      {
+        "key": "e_1_2_11_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5194/gi‐5‐241‐2016"
+      },
+      {
+        "key": "e_1_2_11_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/2017WR020848"
+      },
+      {
+        "key": "e_1_2_11_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.catena.2018.09.009"
+      },
+      {
+        "key": "e_1_2_11_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/rs10122010"
+      },
+      {
+        "issue": "1",
+        "key": "e_1_2_11_38_1",
+        "article-title": "PIVlab—Towards user‐friendly, affordable and accurate digital particle image velocimetry in MATLAB",
+        "volume": "2",
+        "author": "Thielicke W.",
+        "year": "2014",
+        "journal-title": "Journal of Open Research Software"
+      },
+      {
+        "key": "e_1_2_11_39_1",
+        "unstructured": "Tomasi C. &Kanade T.(1991).Detection and tracking of point features.Carnegie Mellon University Technical Report CMU‐CS‐91‐132."
+      },
+      {
+        "issue": "8",
+        "key": "e_1_2_11_40_1",
+        "first-page": "87",
+        "article-title": "Discharge measurements at gaging stations",
+        "volume": "3",
+        "author": "Turnipseed D. P.",
+        "year": "2010",
+        "journal-title": "U.S Geological Survey Techniques and Methods"
+      },
+      {
+        "key": "e_1_2_11_41_1",
+        "unstructured": "USGS(2019).Guidelines for the collection of video for large scale particle velocimetry (LSPIV).https://my.usgs.gov/confluence/pages/viewpage.action?pageId=546865360"
+      },
+      {
+        "key": "e_1_2_11_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00348‐005‐0016‐6"
+      },
+      {
+        "key": "e_1_2_11_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.expthermflusci.2017.09.010"
+      },
+      {
+        "key": "e_1_2_11_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/34.888718"
+      }
+    ],
+    "container-title": [
+      "Water Resources Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1029/2020WR027833",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1029/2020WR027833",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2020WR027833",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          11
+        ]
+      ],
+      "date-time": "2025-03-11T16:04:29Z",
+      "timestamp": 1741709069000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020WR027833"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "references-count": 43,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            2
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1029/2020WR027833"
+    ],
+    "URL": "https://doi.org/10.1029/2020wr027833",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "0043-1397",
+      "1944-7973"
+    ],
+    "issn-type": [
+      {
+        "value": "0043-1397",
+        "type": "print"
+      },
+      {
+        "value": "1944-7973",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2020-04-29",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-10-25",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2021-02-05",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ],
+    "article-number": "e2020WR027833"
+  }
+}

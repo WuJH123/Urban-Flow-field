@@ -1,0 +1,420 @@
+[
+  {
+    "source": "LIEGE",
+    "doi": "10.5281/zenodo.5254164",
+    "version": "v1",
+    "title": "Scientific data: Laboratory modelling of urban flooding",
+    "authors": "LI, Xuefang and ERPICUM, Sébastien and MIGNOT, Emmanuel and ARCHAMBEAU, Pierre and PIROTTON, Michel and DEWALS, Benjamin",
+    "date": "2021-09-15",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "metadata_sha256": "b57424bef9e9c86ea35f07bcff99f84c9bc9d82f1535d7f3289d3d03dd2e77eb",
+    "files": [
+      {
+        "name": "LSPIV_VideoData_CE.rar",
+        "bytes": 3133467527,
+        "checksum": "md5:c8a6ecc9518c1460d9aec40e98fc1e98"
+      },
+      {
+        "name": "LSPIV_VideoData_CO.rar",
+        "bytes": 5429967940,
+        "checksum": "md5:e3deaee2ceba8493e91a4165c628c891"
+      },
+      {
+        "name": "LSPIV_VideoData_BS.rar",
+        "bytes": 6083204711,
+        "checksum": "md5:55a25a78b1e05922ce3ac0b21676cd59"
+      },
+      {
+        "name": "LSPIV_VideoData_BD.rar",
+        "bytes": 2376142190,
+        "checksum": "md5:14d39874c97a404962177fbb13aae7db"
+      },
+      {
+        "name": "LSPIV-ParameterDescription.pdf",
+        "bytes": 720045,
+        "checksum": "md5:ce46aefa140325e7c8ac18d3ecdd7aa9"
+      },
+      {
+        "name": "Dataset 2.rar",
+        "bytes": 4825270,
+        "checksum": "md5:22352b613ead8c83979ae7b08ef8836c"
+      },
+      {
+        "name": "Dataset 1.rar",
+        "bytes": 14173153,
+        "checksum": "md5:2647ec553ecd4e486820e4accb823689"
+      },
+      {
+        "name": "LSPIV_VideoData_BU.rar",
+        "bytes": 2108358686,
+        "checksum": "md5:307b0308b91715ec5d8928462adeab00"
+      },
+      {
+        "name": "ModelsParameters.rar",
+        "bytes": 5962,
+        "checksum": "md5:6bd861de82d0f36ac1a358373b9e2fc4"
+      },
+      {
+        "name": "LSPIV_VideoData_Ref.rar",
+        "bytes": 2326265949,
+        "checksum": "md5:00ef3a7ef0eb3d3a893c67bca2d8af27"
+      },
+      {
+        "name": "LSPIV_VideoData_Py5.rar",
+        "bytes": 2517394526,
+        "checksum": "md5:f97783e914b3e0f7c05040ffdbda7c45"
+      },
+      {
+        "name": "LSPIV_VideoData_Px5.rar",
+        "bytes": 2347516282,
+        "checksum": "md5:5768b2719f5a2e6e79ba010506d3136e"
+      }
+    ]
+  },
+  {
+    "source": "BFHGO3",
+    "doi": "10.57745/BFHGO3",
+    "version": "1.0",
+    "title": "Dataset of a laboratory experiment on the effect of the storage capacity of a city block on unsteady urban floodwaters",
+    "authors": "Mejía-Morales, Miguel Angel and Mignot, Emmanuel and Paquier, André and Proust, Sébastien",
+    "date": "2022-12-17",
+    "license": {
+      "name": "etalab 2.0",
+      "uri": "https://spdx.org/licenses/etalab-2.0.html",
+      "iconUri": "https://entrepot.recherche.data.gouv.fr/assets/licence-ouverte.png"
+    },
+    "metadata_sha256": "17531e3bdedfe2f5d29b4a36df907a73177a8e662d87d8b7b4566b61d7495219",
+    "files": [
+      {
+        "name": "Phi0_Inflow_Outflow_and_Stage_Hydrographs_HLLL.tab",
+        "bytes": 2926053,
+        "checksum": {
+          "type": "MD5",
+          "value": "a62fcbc7b903136fd638041749a5d4ad"
+        }
+      },
+      {
+        "name": "Phi0_Inflow_Outflow_and_Stage_Hydrographs_HLSS.tab",
+        "bytes": 2332368,
+        "checksum": {
+          "type": "MD5",
+          "value": "1e80cea792c392b9d9f60c955f605c34"
+        }
+      },
+      {
+        "name": "Phi0_Inflow_Outflow_and_Stage_Hydrographs_HSLS.tab",
+        "bytes": 2548245,
+        "checksum": {
+          "type": "MD5",
+          "value": "6dd90bb782157b4b289dbad28f8fd8d7"
+        }
+      },
+      {
+        "name": "Phi0_U_InflowHydrograph_HLSS.tab",
+        "bytes": 219677,
+        "checksum": {
+          "type": "MD5",
+          "value": "aa6285d21ed4d1a80469e2d849484998"
+        }
+      },
+      {
+        "name": "Phi100_Inflow_Outflow_and_Stage_Hydrographs_HLLL.tab",
+        "bytes": 4607303,
+        "checksum": {
+          "type": "MD5",
+          "value": "2c80784396735c593338100cdeb06aea"
+        }
+      },
+      {
+        "name": "Phi100_Inflow_Outflow_and_Stage_Hydrographs_HLSS.tab",
+        "bytes": 3246633,
+        "checksum": {
+          "type": "MD5",
+          "value": "5f1843605bdaa8a516ea1822debb63e9"
+        }
+      },
+      {
+        "name": "Phi100_Inflow_Outflow_and_Stage_Hydrographs_HSLS.tab",
+        "bytes": 2715775,
+        "checksum": {
+          "type": "MD5",
+          "value": "931fbfdbb121073b06419ab55a1038f2"
+        }
+      },
+      {
+        "name": "Phi100_U_InflowHydrograph_HLSS.tab",
+        "bytes": 243932,
+        "checksum": {
+          "type": "MD5",
+          "value": "e5667307a5669387f8511305383307b8"
+        }
+      },
+      {
+        "name": "Phi50_Inflow_Outflow_and_Stage_Hydrographs_HLLL.tab",
+        "bytes": 3056860,
+        "checksum": {
+          "type": "MD5",
+          "value": "ef144005559d463a19ee5637a9ea943d"
+        }
+      },
+      {
+        "name": "Phi50_Inflow_Outflow_and_Stage_Hydrographs_HLSS.tab",
+        "bytes": 2523471,
+        "checksum": {
+          "type": "MD5",
+          "value": "06a62637f11b90df73ce83e94d102e01"
+        }
+      },
+      {
+        "name": "Phi50_Inflow_Outflow_and_Stage_Hydrographs_HSLS.tab",
+        "bytes": 2672261,
+        "checksum": {
+          "type": "MD5",
+          "value": "3954f20ce76f0ff2368357fa804ed4d0"
+        }
+      },
+      {
+        "name": "Phi50_U_InflowHydrograph_HLSS.tab",
+        "bytes": 242042,
+        "checksum": {
+          "type": "MD5",
+          "value": "8ee174246c57e51fc6c4b749462b1ce3"
+        }
+      },
+      {
+        "name": "Phi75_Inflow_Outflow_and_Stage_Hydrographs_HLLL.tab",
+        "bytes": 3054049,
+        "checksum": {
+          "type": "MD5",
+          "value": "81bc75ba8711102658b627a8148733a9"
+        }
+      },
+      {
+        "name": "Phi75_Inflow_Outflow_and_Stage_Hydrographs_HLSS.tab",
+        "bytes": 2408493,
+        "checksum": {
+          "type": "MD5",
+          "value": "eb53e5d83062fad5f43fb8fca3fb80d9"
+        }
+      },
+      {
+        "name": "Phi75_Inflow_Outflow_and_Stage_Hydrographs_HSLS.tab",
+        "bytes": 2619949,
+        "checksum": {
+          "type": "MD5",
+          "value": "c9494fa8c66073b8a77ddcd24352bd03"
+        }
+      },
+      {
+        "name": "Phi75_U_InflowHydrograph_HLSS.tab",
+        "bytes": 248085,
+        "checksum": {
+          "type": "MD5",
+          "value": "1b7df3008d8e41b1d411dd792d11a416"
+        }
+      },
+      {
+        "name": "Phi90_Inflow_Outflow_and_Stage_Hydrographs_HLLL.tab",
+        "bytes": 3132980,
+        "checksum": {
+          "type": "MD5",
+          "value": "b1eb321b1ce5746a555e6a503c0d4837"
+        }
+      },
+      {
+        "name": "Phi90_Inflow_Outflow_and_Stage_Hydrographs_HLSS.tab",
+        "bytes": 2521601,
+        "checksum": {
+          "type": "MD5",
+          "value": "81fa4f12abac1d62257759a339d6603c"
+        }
+      },
+      {
+        "name": "Phi90_Inflow_Outflow_and_Stage_Hydrographs_HSLS.tab",
+        "bytes": 2284972,
+        "checksum": {
+          "type": "MD5",
+          "value": "5d3d34d3e1d5f956d95f48203e069924"
+        }
+      },
+      {
+        "name": "Phi90_U_InflowHydrograph_HLSS.tab",
+        "bytes": 249742,
+        "checksum": {
+          "type": "MD5",
+          "value": "8375ea8d3e4c5db3d748b1f0b34e58d9"
+        }
+      },
+      {
+        "name": "SteadyFlow_Qin_5ls.tab",
+        "bytes": 1124,
+        "checksum": {
+          "type": "MD5",
+          "value": "2ad80e43da694f8613ab7135dccbaa96"
+        }
+      }
+    ]
+  },
+  {
+    "source": "FAGOUR",
+    "doi": "10.57745/IEQVN6",
+    "version": "1.1",
+    "title": "Dataset of a laboratory experiment on the pollutant transport in a flooded street network under steady flow regime",
+    "authors": "Fagour, Clement and Mignot, Emmanuel and Proust, Sébastien",
+    "date": "2024-07-15",
+    "license": {
+      "name": "etalab 2.0",
+      "uri": "https://spdx.org/licenses/etalab-2.0.html",
+      "iconUri": "https://entrepot.recherche.data.gouv.fr/assets/licence-ouverte.png"
+    },
+    "metadata_sha256": "19453dffd8747771dfec48eeffc4875159a09fc70f7b29ddf0fd2559967ffc82",
+    "files": [
+      {
+        "name": "A_ReadMe.txt",
+        "bytes": 5490,
+        "checksum": {
+          "type": "MD5",
+          "value": "6ac9166fda268702315b7bba34045750"
+        }
+      },
+      {
+        "name": "Concentration_distribution_cu_S1.tab",
+        "bytes": 3276,
+        "checksum": {
+          "type": "MD5",
+          "value": "ed4e1b50b6adcdb4ca0a3bdd5f975e2a"
+        }
+      },
+      {
+        "name": "Concentration_distribution_cu_S2.tab",
+        "bytes": 3273,
+        "checksum": {
+          "type": "MD5",
+          "value": "78450926f688b3b108157da564d3a322"
+        }
+      },
+      {
+        "name": "Concentration_distribution_cu_S3.tab",
+        "bytes": 3269,
+        "checksum": {
+          "type": "MD5",
+          "value": "479d3c8e0e2b1f269995f4b83390ad77"
+        }
+      },
+      {
+        "name": "Concentration_distribution_cu_S4.tab",
+        "bytes": 3271,
+        "checksum": {
+          "type": "MD5",
+          "value": "8dbbaf09728682b39008f64948b7198f"
+        }
+      },
+      {
+        "name": "Concentration_distribution_cu_S5.tab",
+        "bytes": 3272,
+        "checksum": {
+          "type": "MD5",
+          "value": "3925534ff46ed4e134dd818f70d1ad74"
+        }
+      },
+      {
+        "name": "Depth_averaged_Concentration_cu_lu_ru_cup.tab",
+        "bytes": 667,
+        "checksum": {
+          "type": "MD5",
+          "value": "01a62e5305bc3b007801e594683910a9"
+        }
+      },
+      {
+        "name": "Pollutant_outflow_discharges.tab",
+        "bytes": 1056,
+        "checksum": {
+          "type": "MD5",
+          "value": "d47e09d28bd63234277f6226f9391b09"
+        }
+      },
+      {
+        "name": "Unique_street_Concentration_and_velocity_distributions.tab",
+        "bytes": 4446,
+        "checksum": {
+          "type": "MD5",
+          "value": "d864324325421f7ff5765cee7a4ef5e4"
+        }
+      },
+      {
+        "name": "Velocity_distribution_S1.tab",
+        "bytes": 3378,
+        "checksum": {
+          "type": "MD5",
+          "value": "bb2a59d1e5951347d186f2b99f60f4e4"
+        }
+      },
+      {
+        "name": "Velocity_distribution_S2.tab",
+        "bytes": 3373,
+        "checksum": {
+          "type": "MD5",
+          "value": "e70694fe2a4616fada81a46a059bb38c"
+        }
+      },
+      {
+        "name": "Velocity_distribution_S3.tab",
+        "bytes": 7082,
+        "checksum": {
+          "type": "MD5",
+          "value": "9d6a04360d87e57b9d32dc1c8fc5a215"
+        }
+      },
+      {
+        "name": "Velocity_distribution_S4.tab",
+        "bytes": 6938,
+        "checksum": {
+          "type": "MD5",
+          "value": "949a6df780e3673ee85fac212dbd6b83"
+        }
+      },
+      {
+        "name": "Velocity_distribution_S5.tab",
+        "bytes": 6995,
+        "checksum": {
+          "type": "MD5",
+          "value": "4e0cfc59b7504383e4458085bb86b7ed"
+        }
+      },
+      {
+        "name": "Velocity_field_LSPIV_b1.tab",
+        "bytes": 12579565,
+        "checksum": {
+          "type": "MD5",
+          "value": "b14eba3bfbdf849ec14fd9b87eb3c1ed"
+        }
+      },
+      {
+        "name": "Velocity_field_LSPIV_b2.tab",
+        "bytes": 44245631,
+        "checksum": {
+          "type": "MD5",
+          "value": "f72876e83823ad9c94de0c630e73b8b6"
+        }
+      },
+      {
+        "name": "Velocity_field_LSPIV_c1.tab",
+        "bytes": 41511997,
+        "checksum": {
+          "type": "MD5",
+          "value": "152ba6b68337243e18c797379c383139"
+        }
+      },
+      {
+        "name": "Velocity_field_LSPIV_c2.tab",
+        "bytes": 41287350,
+        "checksum": {
+          "type": "MD5",
+          "value": "e2e04532f94345e3fb688b4e03b3fceb"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+﻿case,method,frozen_equal_snapshot_EPE,endpoint_corrected_trapezoidal_EPE,time_extent_s,snapshot_count,scope
+V21_H08,background,0.20906250122680367,0.21116896518163517,180.0,91,post-freeze quadrature sensitivity only; no test-based rule selection
+V21_H08,frozen_v20,0.20910208368286215,0.21120903712309685,180.0,91,post-freeze quadrature sensitivity only; no test-based rule selection
+V21_H08,development_error_revision,0.2089408727304312,0.21104583259352375,180.0,91,post-freeze quadrature sensitivity only; no test-based rule selection
+V21_H09,background,0.18659445591483767,0.18847983951125324,180.0,91,post-freeze quadrature sensitivity only; no test-based rule selection
+V21_H09,frozen_v20,0.18665959327865453,0.18854581806615503,180.0,91,post-freeze quadrature sensitivity only; no test-based rule selection
+V21_H09,development_error_revision,0.18657504191538715,0.18846017479748345,180.0,91,post-freeze quadrature sensitivity only; no test-based rule selection

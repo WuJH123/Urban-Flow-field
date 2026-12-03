@@ -1,0 +1,10 @@
+﻿source,doi,location,supports,limitation
+Li2022,10.1038/s41597-022-01282-w,Methods and actual LSPIV-ParameterDescription Figures S1–S3; HDF5 files,1cm grid; source visual steady averages; unmeasurable wall regions retained missing,CE textual extent conflicts with actual HDF dimensions; no absolute dense instrument truth
+MejiaMorales2023,10.1029/2022WR032984,accepted manuscript velocity processing; original Phi*_U_*HLSS tables,2s/50images velocity support; two street locations; 0.04s table step overlaps,source time anchor not fully specified; conservative available=t+2 and ±1s sensitivity
+Li2024,10.1029/2023WR035149,Figure7 and discussion of surface/depth fields; publisher and author repository,surface and depth-average quantities differ in complex layouts,percentage normalized by characteristic0.2m/s in relevant comparison; do not use a universal local30% conversion
+Waller2018,10.5194/hess-22-3983-2018,primary abstract and observation-error discussion,observation quality includes representation and correlated errors,not new covariance theory in this project
+Dasgupta2021,10.1029/2020WR028238,primary paper abstract and experimental design,location timing and frequency affect flood extent assimilation,extent assimilation differs from surface velocity reconstruction
+Bakka2019,10.1016/j.spasta.2019.01.002,primary abstract and model construction,barriers should alter spatial dependencies; positive-definite precision construction,our finite graph resolvent is a simple analogue; not a reproduction of full SPDE Barrier model
+Diggle2010,10.1111/j.1467-9876.2009.00701.x,primary abstract,state-related sampling can cause preferential-sampling bias,path experiments here do not fit a full preferential-sampling likelihood
+Detert2021,10.1029/2020WR027833,primary title and local historical evidence,systematic geometry timing and motion biases require explicit checking,not new Tiber validation this round
+CEUS_requested_PII,,https://www.sciencedirect.com/science/article/pii/S0198971525000419,NONE: direct access failed; exact PII Crossref query yielded0items,BLOCKED_SOURCE_IDENTITY; do not cite guessed title authors or DOI

@@ -1,0 +1,9 @@
+[
+  {
+    "kind": "source_code",
+    "file": "attribution.py",
+    "old_sha256": "47d500702816cb0680b191a35fc1f5f7345093db469590b13ca409bcc75f9e6b",
+    "current_sha256": "95f6e7dca50a77854c140515564463533fbd753a5dcbd5e50d29f79ba80826cc",
+    "reason": "O5 diagnostic coordinates now taken from the same operational array as its velocity; solver and parameters unchanged; new independent outputs were not retuned"
+  }
+]

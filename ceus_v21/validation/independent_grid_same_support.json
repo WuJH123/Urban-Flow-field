@@ -1,0 +1,9 @@
+{
+  "case": "V21_H08",
+  "coarse_cells": 1033,
+  "fine_cells": 3847,
+  "fusion_nodes": 115,
+  "common_wet_samples": 6732,
+  "area_weighted_velocity_difference_m_s": 0.11930801393248616,
+  "comparison": "nearest fine centroid at same coarse fusion locations, 91 actual snapshots; different mesh and wet support, sensitivity not truth uncertainty"
+}

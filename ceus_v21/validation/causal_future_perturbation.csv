@@ -1,0 +1,13 @@
+﻿phi,method,future_reference_perturbation,earlier_prediction_max_change
+0,time_linear,100.0,0.0
+0,gp,100.0,0.0
+0,residual_update,100.0,0.0
+0,topology_fusion,100.0,0.0
+50,time_linear,100.0,0.0
+50,gp,100.0,0.0
+50,residual_update,100.0,0.0
+50,topology_fusion,100.0,0.0
+100,time_linear,100.0,0.0
+100,gp,100.0,0.0
+100,residual_update,100.0,0.0
+100,topology_fusion,100.0,0.0

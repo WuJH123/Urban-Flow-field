@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-12-03T09:19:49Z",
+  "source_code": {
+    "attribution.py": "47d500702816cb0680b191a35fc1f5f7345093db469590b13ca409bcc75f9e6b",
+    "audit.py": "c54636836bcc82a621c2cbe8a0f8408691d193ad4009fb36e308fc7ff9f9e356",
+    "bfh.py": "c9e55cc70c0bcf6ba58e208788d5aecc28bede3e99339b5bc74281ffbdc7fbb4",
+    "bfh_velocity_worker.py": "20d6ef540526c6e77782d09ed00e686a35bab3d3f710f5cf9ec9247802e581e4",
+    "city_response.py": "bb9a5c7236c8683a0b35cb6132b6a3d91eff111500ca15f2a69f8f4ee931bd66",
+    "common.py": "3160f8e6b2a9edb82797f5f78c8e5ee59388f53641ed4bdbb9ec65977910d12e",
+    "independent.py": "01047e122fca258a09e26615de17115f3165bb967547ca6aeae3fc898e6f09cc",
+    "independent_hydro_worker.py": "ada9840aeeca13b5b4d22c76cc8842bc4e28a3e42abd7962f1996d040cc95e03",
+    "kernels.py": "986c64d17d732a16ee49876b4f0d0c06ae626a97ac996455ce33f741ccd4b1e0",
+    "liege.py": "ad59a382008126c8e59ed98b346d7c0784f320f4aa2c6f3460b26ed33246de3a",
+    "response.py": "dc5c3710a8d0bc1dbd75bd8bc64db922ca41d40acb33e0677b0bdd489195a79c",
+    "__init__.py": "fa4193ccb40ebe04755ae49786dc1b3db5449d213b4fe725e898e074efcc09c1"
+  },
+  "parameter_files": {
+    "bfh_frozen_fusion.json": "31425ffef907ff3807f54d261234d70e18e4f2a50ff0c4adf77f30bb46d4a4de",
+    "bfh_velocity_model_inputs.json": "91d0560d54087b4308a66a76812ba0d30b8fc2803683a3ad7168869b3574ffdf",
+    "frozen_city_response_model.json": "6d69fe01da64b259790634fbeadf80cc17d6e039f60a1e4d173c91635841a35b",
+    "frozen_real_fusion.json": "dd28ab36a6b5b58eb2e328971d82024eff59997657d08596ed1c963ce3a88205",
+    "frozen_response_framework.json": "946273924b437347dbb026a05fa1614e87d6abcddeafb8abae8033786e964cad",
+    "tier_error_models.json": "456d3c68872980d81f9c7ad065913cb671c0ef0e975e1797e096098bd8360682"
+  },
+  "test_histories": [
+    "V21_H08 plateau/recession roughness-error background",
+    "V21_H09 asymmetric pulses delayed/amplitude-error background"
+  ],
+  "new_render_clips": 4,
+  "known_city_geometry": true,
+  "not_cross_city_generalization": true
+}

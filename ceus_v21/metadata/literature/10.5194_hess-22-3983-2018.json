@@ -1,0 +1,692 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          14
+        ]
+      ],
+      "date-time": "2026-09-14T16:04:31Z",
+      "timestamp": 1789401871846,
+      "version": "build-2803163510"
+    },
+    "reference-count": 49,
+    "publisher": "Copernicus GmbH",
+    "issue": "7",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              7,
+              23
+            ]
+          ],
+          "date-time": "2018-07-23T00:00:00Z",
+          "timestamp": 1532304000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000270",
+        "name": "Natural Environment Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "NE/K008900/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "NE/K008900/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000270",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000270",
+        "name": "Natural Environment Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "NE/N006682/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "NE/N006682/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000270",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000270",
+        "name": "Natural Environment Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "NE/K00896X/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "NE/K00896X/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000270",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000270",
+        "name": "Natural Environment Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "NE/1005242/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "NE/1005242/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000270",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000266",
+        "name": "Engineering and Physical Sciences Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "EP/P002331/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "EP/P002331/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000266",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Hydrol. Earth Syst. Sci."
+    ],
+    "abstract": "<jats:p>The assimilation of satellite-based water level observations (WLOs) into 2-D\nhydrodynamic models can keep flood forecasts on track or be used for\nreanalysis to obtain improved assessments of previous flood footprints. In\neither case, satellites provide spatially dense observation fields, but with\nspatially correlated errors. To date, assimilation methods in flood\nforecasting either incorrectly neglect the spatial correlation in the\nobservation errors or, in the best of cases, deal with it by thinning\nmethods. These thinning methods result in a sparse set of observations whose\nerror correlations are assumed to be negligible. Here, with a case study, we\nshow that the assimilation diagnostics that make use of statistical averages\nof observation-minus-background and observation-minus-analysis residuals are\nuseful to estimate error correlations in WLOs. The average estimated\ncorrelation length scale of 7 km is longer than the expected value of 250 m.\nFurthermore, the correlations do not decrease monotonically; this unexpected\nbehaviour is shown to be the result of assimilating some anomalous\nobservations. Accurate estimates of the observation error statistics can be\nused to support quality control protocols and provide insight into which\nobservations it is most beneficial to assimilate. Therefore, the\nunderstanding gained in this paper will contribute towards the correct\nassimilation of denser datasets.</jats:p>",
+    "DOI": "10.5194/hess-22-3983-2018",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          23
+        ]
+      ],
+      "date-time": "2018-07-23T04:52:19Z",
+      "timestamp": 1532321539000
+    },
+    "page": "3983-3992",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+      "Technical note: Assessment of observation quality  for data assimilation in flood models"
+    ],
+    "prefix": "10.5194",
+    "volume": "22",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-7783-6434",
+        "authenticated-orcid": false,
+        "given": "Joanne A.",
+        "family": "Waller",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Javier",
+        "family": "García-Pintado",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David C.",
+        "family": "Mason",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1690-3338",
+        "authenticated-orcid": false,
+        "given": "Sarah L.",
+        "family": "Dance",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nancy K.",
+        "family": "Nichols",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "3145",
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          23
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Andreadis, K. M., Clark, E. A., Lettenmaier, D. P., and Alsdorf, D. E.: Prospects for river discharge and depth estimation through assimilation of swath-altimetry into a raster-based hydrodynamics model, Geophys. Res. Lett., 34, L10403, 10.1029/2007GL029721, 2007.",
+        "DOI": "10.1029/2007GL029721"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Bates, P. and Roo, A. D.: A simple raster-based model for flood inundation simulation, J. Hydrol., 236, 54–77, 10.1016/S0022-1694(00)00278-X, 2000.",
+        "DOI": "10.1016/S0022-1694(00)00278-X"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Bormann, N., Bonavita, M., Dragani, R., Eresmaa, R., Matricardi, M., and McNally, A.: Enhancing the impact of IASI observations through an updated observation-error covariance matrix, Q. J. Roy. Meteorol. Soc., 142, 1767–1780, 10.1002/qj.2774, 2016.",
+        "DOI": "10.1002/qj.2774"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Campbell, W. F., Satterfield, E. A., Ruston, B., and Baker, N. L.: Accounting for Correlated Observation Error in a Dual-Formulation 4D Variational Data Assimilation System, Mon. Weather Rev., 145, 1019–1032, 10.1175/MWR-D-16-0240.1, 2017.",
+        "DOI": "10.1175/MWR-D-16-0240.1"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Cordoba, M., Dance, S., Kelly, G., Nichols, N., and Waller, J.: Diagnosing Atmospheric Motion Vector observation errors for an operational high resolution data assimilation system, Q. J. Roy. Meteorol. Soc., 143, 333–341, 10.1002/qj.2925, 2017.",
+        "DOI": "10.1002/qj.2925"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Dando, M., Thorpe, A., and Eyre, J.: The optimal density of atmospheric sounder observations in the Met Office NWP system, Q. J. Roy. Meteorol. Soc., 133, 1933–1943, 2007.",
+        "DOI": "10.1002/qj.175"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Dee, D. P.: Bias and data assimilation, Q. J. Roy. Meteorol. Soc., 131, 3323–3343, 10.1256/qj.05.137, 2005.",
+        "DOI": "10.1256/qj.05.137"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Desroziers, G., Berre, L., Chapnik, B., and Poli, P.: Diagnosis of observation, background and analysis-error statistics in observation space, Q. J. Roy. Meteorol. Soc., 131, 3385–3396, 2005.",
+        "DOI": "10.1256/qj.05.108"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Durand, M., Andreadis, K. M., Alsdorf, D. E., Lettenmaier, D. P., Moller, D., and Wilson, M.: Estimation of bathymetric depth and slope from data assimilation of swath altimetry into a hydrodynamic model, Geophys. Res. Lett., 35, L20401, 10.1029/2008GL034150, 2008.",
+        "DOI": "10.1029/2008GL034150"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Durand, M., Neal, J., Rodríguez, E., Andreadis, K. M., Smith, L. C., and Yoon, Y.: Estimating reach-averaged discharge for the River Severn from measurements of river water surface elevation and slope, J. Hydrol., 511, 92–104, 10.1016/j.jhydrol.2013.12.050, 2014.",
+        "DOI": "10.1016/j.jhydrol.2013.12.050"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "unstructured": "García-Pintado, J.: DEMON: Simulation output from ensemble assimilation of Synthetic Aperture Radar (SAR) water level observations into the Lisflood-FP flood forecast model, Centre for Environmental Data Analysis, 10.5285/b43ce022c8f94f79b5c3b3ede7aad975, 2018.",
+        "DOI": "10.5285/b43ce022c8f94f79b5c3b3ede7aad975"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Fowler, A., Dance, S., and Waller, J.: On the interaction of observation and prior error correlations in data assimilation, Q. J. Roy. Meteorol. Soc., 144, 48–62, 10.1002/qj.3183, 2018.",
+        "DOI": "10.1002/qj.3183"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "unstructured": "García-Pintado, J., Neal, J. C., Mason, D. C., Dance, S. L., and Bates, P. D.: Scheduling satellite-based SAR acquisition for sequential assimilation of water level observations into flood modelling, J. Hydrol., 495, 252–266, 10.1016/j.jhydrol.2013.03.050, 2013.",
+        "DOI": "10.1016/j.jhydrol.2013.03.050"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "unstructured": "García-Pintado, J., Mason, D., Dance, S., Cloke, H., Neal, J., Freer, J., and Bates, P.: Satellite-supported flood forecasting in river networks: A real case study, J. Hydrol., 523, 706–724, 10.1016/j.jhydrol.2015.01.084, 2015.",
+        "DOI": "10.1016/j.jhydrol.2015.01.084"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gaspari, G. and Cohn, S. E.: Construction of correlation functions in two and three dimensions, Q. J. Roy. Meteorol. Soc., 125, 723–757, 1999.",
+        "DOI": "10.1002/qj.49712555417"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Giustarini, L., Matgen, P., Hostache, R., Montanari, M., Plaza, D., Pauwels, V. R. N., De Lannoy, G. J. M., De Keyser, R., Pfister, L., Hoffmann, L., and Savenije, H. H. G.: Assimilating SAR-derived water level data into a hydraulic model: a case study, Hydrol. Earth Syst. Sci., 15, 2349–2365, 10.5194/hess-15-2349-2011, 2011.",
+        "DOI": "10.5194/hess-15-2349-2011"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Grimaldi, S., Li, Y., Pauwels, V. R. N., and Walker, J. P.: Remote Sensing-Derived Water Extent and Level to Constrain Hydraulic Flood Forecasting Models: Opportunities and Challenges, Surv. Geophys., 37, 977–1034, 10.1007/s10712-016-9378-y, 2016.",
+        "DOI": "10.1007/s10712-016-9378-y"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hodyss, D. and Nichols, N. K.: The error of representation: basic understanding, Tellus A, 67, 24822, 10.3402/tellusa.v67.24822, 2015.",
+        "DOI": "10.3402/tellusa.v67.24822"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hollingsworth, A. and Lönnberg, P.: The statistical structure of short-range forecast errors as determined from radiosonde data. Part I: The wind field, Tellus A, 38, 111–136, 10.1111/j.1600-0870.1986.tb00460.x, 1986.",
+        "DOI": "10.1111/j.1600-0870.1986.tb00460.x"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hunt, B. R., Kostelich, E. J., and Szunyogh, I.: Efficient data assimilation for spatiotemporal chaos: A local ensemble transform Kalman filter, Physica D, 230, 112–126, 10.1016/j.physd.2006.11.008, 2007.",
+        "DOI": "10.1016/j.physd.2006.11.008"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Janjić, T. and Cohn, S. E.: Treatment of Observation Error due to Unresolved Scales in Atmospheric Data Assimilation, Mon. Weather Rev., 134, 2900–2915, 2006.",
+        "DOI": "10.1175/MWR3229.1"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Janjić, T., Bormann, N., Bocquet, M., Carton, J. A., Cohn, S. E., Dance, S. L., Losa, S. N., Nichols, N. K., Potthast, R., Waller, J. A., and Weston, P.: On the representation error in data assimilation, Q. J. Roy. Meteorol. Soc., 10.1002/qj.3130, in press, 2017.",
+        "DOI": "10.1002/qj.3130"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Li, X., Zhu, J., Xiao, Y., and Wang, R.: A Model-Based Observation-Thinning Scheme for the Assimilation of High-Resolution SST in the Shelf and Coastal Seas around China, J. Atmos. Ocean. Tech., 27, 1044–1058, 10.1175/2010JTECHO709.1, 2010.",
+        "DOI": "10.1175/2010JTECHO709.1"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu, Z.-Q. and Rabier, F.: The interaction between model resolution observation resolution and observation density in data assimilation: A one dimensional study, Q. J. Roy. Meteorol. Soc., 128, 1367–1386, 2002.",
+        "DOI": "10.1256/003590002320373337"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lorenc, A. C.: A global three-dimensional multivariate statistical interpolation scheme, Mon. Weather Rev., 109, 701–721, 1981.",
+        "DOI": "10.1175/1520-0493(1981)109<0701:AGTDMS>2.0.CO;2"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Mason, D. C., Speck, R., Deveraux, B., Schumann, G., Neal, J., and Bates, P.: Flood detection in urban areas using TerraSAR-X, IEEE T. Geosci. Remote, 48, 882–894, 2010a.",
+        "DOI": "10.1109/TGRS.2009.2029236"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Mason, D. C., Schumann, G., and Bates, P. D.: Data Utilization in Flood Inundation Modelling, in: Flood Risk Science and Management, edited by: Pender, G. and Faulkner, H., Wiley-Blackwell, Chichester, 209–233, 10.1002/9781444324846.ch11, 2010b.",
+        "DOI": "10.1002/9781444324846.ch11"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Mason, D. C., Schumann, G. J.-P., Neal, J., Garcia-Pintado, J., and Bates, P.: Automatic near real-time selection of flood water levels from high resolution Synthetic Aperture Radar images for assimilation into hydraulic models: A case study, Remote Sens. Environ., 124, 705–716, 10.1016/j.rse.2012.06.017, 2012a.",
+        "DOI": "10.1016/j.rse.2012.06.017"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Mason, D. C., Davenport, I. J., Neal, J. C., Schumann, G. J. P., and Bates, P. D.: Near Real-Time Flood Detection in Urban and Rural Areas Using High-Resolution Synthetic Aperture Radar Images, IEEE T. Geosci. Remote, 50, 3041–3052, 10.1109/TGRS.2011.2178030, 2012b.",
+        "DOI": "10.1109/TGRS.2011.2178030"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Mason, D. C., Giustarini, L., Garcia-Pintado, J., and Cloke, H.: Detection of flooded urban areas in high resolution Synthetic Aperture Radar images using double scattering, Int. J. Appl. Earth Obs. Geoinf., 28, 150–159, 10.1016/j.jag.2013.12.002, 2014.",
+        "DOI": "10.1016/j.jag.2013.12.002"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Matgen, P., Montanari, M., Hostache, R., Pfister, L., Hoffmann, L., Plaza, D., Pauwels, V. R. N., De Lannoy, G. J. M., De Keyser, R., and Savenije, H. H. G.: Towards the sequential assimilation of SAR-derived water stages into hydraulic models using the Particle Filter: proof of concept, Hydrol. Earth Syst. Sci., 14, 1773–1785, 10.5194/hess-14-1773-2010, 2010.",
+        "DOI": "10.5194/hess-14-1773-2010"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Ménard, R.: Error covariance estimation methods based on analysis residuals: theoretical foundation and convergence properties derived from simplified observation networks, Q. J. Roy. Meteorol. Soc., 142, 257–273, 10.1002/qj.2650, 2016.",
+        "DOI": "10.1002/qj.2650"
+      },
+      {
+        "key": "ref33",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Montanari, M., Hostache, R., Matgen, P., Schumann, G., Pfister, L., and Hoffmann, L.: Calibration and sequential updating of a coupled hydrologic-hydraulic model using remote sensing-derived water stages, Hydrol. Earth Syst. Sci., 13, 367–380, 10.5194/hess-13-367-2009, 2009.",
+        "DOI": "10.5194/hess-13-367-2009"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Neal, J., Schumann, G., Bates, P., Buytaert, W., Matgen, P., and Pappenberger, F.: A data assimilation approach to discharge estimation from space, Hydrol. Process., 23, 3641–3649, 2009.",
+        "DOI": "10.1002/hyp.7518"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Raclot, D.: Remote sensing of water levels on floodplains: a spatial approach guided by hydraulic functioning, Int. J. Remote Sens., 27, 2553–2574, 10.1080/01431160600554397, 2006.",
+        "DOI": "10.1080/01431160600554397"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Roux, H. and Dartus, D.: Sensitivity Analysis and Predictive Uncertainty Using Inundation Observations for Parameter Estimation in Open-Channel Inverse Problem, J. Hydraul. Eng., 134, 541–549, 10.1061/(ASCE)0733-9429(2008)134:5(541), 2008.",
+        "DOI": "10.1061/(ASCE)0733-9429(2008)134:5(541)"
+      },
+      {
+        "key": "ref37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Schumann, G. J.-P., Hostache, R., Puech, C., Hoffmann, L., Matgen, P., Pappenberger, F., and Pfister, L.: High-Resolution 3-D Flood Information From Radar Imagery for Flood Hazard Management, IEEE T. Geosci. Remote, 45, 1715–1725, 2007.",
+        "DOI": "10.1109/TGRS.2006.888103"
+      },
+      {
+        "key": "ref38",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Schumann, G. J.-P., Neal, J. C., Mason, D. C., and Bates, P. D.: The accuracy of sequential aerial photography and SAR data for observing urban flood dynamics, a case study of the UK summer 2007 floods, Remote Sens. Environ., 115, 2536–2546, 10.1016/j.rse.2011.04.039, 2011.",
+        "DOI": "10.1016/j.rse.2011.04.039"
+      },
+      {
+        "key": "ref39",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Stewart, L. M., Dance, S. L., Nichols, N. K., Eyre, J. R., and Cameron, J.: Estimating interchannel observation-error correlations for IASI radiance data in the Met Office system, Q. J. Roy. Meteorol. Soc., 140, 1236–1244, 10.1002/qj.2211, 2014.",
+        "DOI": "10.1002/qj.2211"
+      },
+      {
+        "key": "ref40",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Terasaki, K. and Miyoshi, T.: Data Assimilation with Error-Correlated and Non-Orthogonal Observations: Experiments with the Lorenz-96 Model, SOLA, 10, 210–213, 10.2151/sola.2014-044, 2014.",
+        "DOI": "10.2151/sola.2014-044"
+      },
+      {
+        "key": "ref41",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Todling, R.: A complementary note to `A lag-1 smoother approach to system-error estimation': the intrinsic limitations of residual diagnostics, Q. J. Roy. Meteorol. Soc., 141, 2917–2922, 10.1002/qj.2546, 2015.",
+        "DOI": "10.1002/qj.2546"
+      },
+      {
+        "key": "ref42",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Ueno, G. and Nakamura, N.: Bayesian estimation of the observation-error covariance matrix in ensemble-based filters, Q. J. Roy. Meteorol. Soc., 142, 2055–2080, 10.1002/qj.2803, 2016.",
+        "DOI": "10.1002/qj.2803"
+      },
+      {
+        "key": "ref43",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Vanden-Eijnden, E. and Weare, J.: Data Assimilation in the Low Noise Regime with Application to the Kuroshio, Mon. Weather Rev., 141, 1822–1841, 10.1175/MWR-D-12-00060.1, 2013.",
+        "DOI": "10.1175/MWR-D-12-00060.1"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Waller, J. A., Dance, S. L., Lawless, A. S., Nichols, N. K., and Eyre, J. R.: Representativity error for temperature and humidity using the Met Office high-resolution model, Q. J. Roy. Meteorol. Soc., 140, 1189–1197, 10.1002/qj.2207, 2014.",
+        "DOI": "10.1002/qj.2207"
+      },
+      {
+        "key": "ref45",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Waller, J. A., Ballard, S. P., Dance, S. L., Kelly, G., Nichols, N. K., and Simonin, D.: Diagnosing Horizontal and Inter-Channel Observation Error Correlations for SEVIRI Observations Using Observation-Minus-Background and Observation-Minus-Analysis Statistics, Remote Sensing, 8, 581, 10.3390/rs8070581, 2016a.",
+        "DOI": "10.3390/rs8070581"
+      },
+      {
+        "key": "ref46",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Waller, J. A., Dance, S. L., and Nichols, N. K.: Theoretical insight into diagnosing observation error correlations using observation-minus-background and observation-minus-analysis statistics, Q. J. Roy. Meteorol. Soc., 142, 418–431, 10.1002/qj.2661, 2016b.",
+        "DOI": "10.1002/qj.2661"
+      },
+      {
+        "key": "ref47",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Waller, J. A., Simonin, D., Dance, S. L., Nichols, N. K., and Ballard, S. P.: Diagnosing observation error correlations for Doppler radar radial winds in the Met Office UKV model using observation-minus-background and observation-minus-analysis statistics, Mon. Weather Rev., 144, 3533–3551, 10.1175/MWR-D-15-0340.1, 2016c.",
+        "DOI": "10.1175/MWR-D-15-0340.1"
+      },
+      {
+        "key": "ref48",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Waller, J. A., Dance, S. L., and Nichols, N. K.: On diagnosing observation error statistics in localized ensemble data assimilation, Q. J. Roy. Meteorol. Soc., 143, 2677–2686, 10.1002/qj.3117, 2017.",
+        "DOI": "10.1002/qj.3117"
+      },
+      {
+        "key": "ref49",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Weston, P. P., Bell, W., and Eyre, J. R.: Accounting for correlated error in the assimilation of high-resolution sounder data, Q. J. Roy. Meteorol. Soc., 140, 2420–2429, 10.1002/qj.2306, 2014.",
+        "DOI": "10.1002/qj.2306"
+      }
+    ],
+    "container-title": [
+      "Hydrology and Earth System Sciences"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://hess.copernicus.org/articles/22/3983/2018/hess-22-3983-2018.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          14
+        ]
+      ],
+      "date-time": "2026-09-14T15:23:18Z",
+      "timestamp": 1789399398000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://hess.copernicus.org/articles/22/3983/2018/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          23
+        ]
+      ]
+    },
+    "references-count": 49,
+    "journal-issue": {
+      "issue": "7",
+      "published-online": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.5194/hess-22-3983-2018",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43",
+          "asserted-by": "object"
+        }
+      ],
+      "has-review": [
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-RC1",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-AC1",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-RC2",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-AC2",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-AC2",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-AC1",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-RC2",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.5194/hess-2018-43-RC1",
+          "asserted-by": "object"
+        }
+      ],
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "10.5285/b43ce022c8f94f79b5c3b3ede7aad975",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "ISSN": [
+      "1607-7938"
+    ],
+    "issn-type": [
+      {
+        "value": "1607-7938",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          23
+        ]
+      ]
+    }
+  }
+}

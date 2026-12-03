@@ -1,0 +1,16 @@
+{
+  "CEUS_PII": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0198971525000419",
+    "attempts": [
+      "web open: inaccessible",
+      "exact PII Crossref query:0items",
+      "web exact PII and descriptive search: no identity verified"
+    ],
+    "status": "BLOCKED_IDENTITY"
+  },
+  "Bakka_PII": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S221167531830099X",
+    "doi": "10.1016/j.spasta.2019.01.002",
+    "status": "VERIFIED_PRIMARY"
+  }
+}

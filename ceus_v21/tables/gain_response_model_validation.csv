@@ -1,0 +1,9 @@
+﻿group,n_designs,MAE_gain,RMSE_gain,independent_unit,model
+BD,48,0.04666644813345087,0.07150292051011896,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+BS,48,0.06900956135566393,0.11893295480046298,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+BU,48,0.10433578126449665,0.20294447059305565,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+CE,48,0.08613819836089694,0.12894393543861773,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+CO,48,0.07427951801257267,0.11099413591904506,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+Px5,48,0.05560495513341764,0.08938902088544112,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+Py5,48,0.053766121805889654,0.08687481700853382,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"
+Ref,48,0.08892931279794397,0.2249536401327324,layout,"fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values"

@@ -1,0 +1,49 @@
+﻿check,pass_,detail
+future perturbation invariance,True,"(0, 'time_linear', 0.0)"
+future perturbation invariance,True,"(0, 'gp', 0.0)"
+future perturbation invariance,True,"(0, 'residual_update', 0.0)"
+future perturbation invariance,True,"(0, 'topology_fusion', 0.0)"
+future perturbation invariance,True,"(50, 'time_linear', 0.0)"
+future perturbation invariance,True,"(50, 'gp', 0.0)"
+future perturbation invariance,True,"(50, 'residual_update', 0.0)"
+future perturbation invariance,True,"(50, 'topology_fusion', 0.0)"
+future perturbation invariance,True,"(100, 'time_linear', 0.0)"
+future perturbation invariance,True,"(100, 'gp', 0.0)"
+future perturbation invariance,True,"(100, 'residual_update', 0.0)"
+future perturbation invariance,True,"(100, 'topology_fusion', 0.0)"
+no graph edge through solid,True,"('BD', 0)"
+positive covariance,True,0.15753689415503586
+no graph edge through solid,True,"('BS', 0)"
+positive covariance,True,0.1575447421212402
+no graph edge through solid,True,"('BU', 0)"
+positive covariance,True,0.15783214555431238
+no graph edge through solid,True,"('CE', 0)"
+positive covariance,True,0.1591387741301372
+no graph edge through solid,True,"('CO', 0)"
+positive covariance,True,0.15744651369459056
+no graph edge through solid,True,"('Px5', 0)"
+positive covariance,True,0.15764525484233943
+no graph edge through solid,True,"('Py5', 0)"
+positive covariance,True,0.15757601103188484
+no graph edge through solid,True,"('Ref', 0)"
+positive covariance,True,0.15756315382371114
+frozen method parameters preserved,True,"('src', 'attribution.py', True)"
+frozen method parameters preserved,True,"('src', 'audit.py', False)"
+frozen method parameters preserved,True,"('src', 'bfh.py', False)"
+frozen method parameters preserved,True,"('src', 'bfh_velocity_worker.py', False)"
+frozen method parameters preserved,True,"('src', 'city_response.py', False)"
+frozen method parameters preserved,True,"('src', 'common.py', False)"
+frozen method parameters preserved,True,"('src', 'independent.py', False)"
+frozen method parameters preserved,True,"('src', 'independent_hydro_worker.py', False)"
+frozen method parameters preserved,True,"('src', 'kernels.py', False)"
+frozen method parameters preserved,True,"('src', 'liege.py', False)"
+frozen method parameters preserved,True,"('src', 'response.py', False)"
+frozen method parameters preserved,True,"('src', '__init__.py', False)"
+frozen method parameters preserved,True,"('configs', 'bfh_frozen_fusion.json', False)"
+frozen method parameters preserved,True,"('configs', 'bfh_velocity_model_inputs.json', False)"
+frozen method parameters preserved,True,"('configs', 'frozen_city_response_model.json', False)"
+frozen method parameters preserved,True,"('configs', 'frozen_real_fusion.json', False)"
+frozen method parameters preserved,True,"('configs', 'frozen_response_framework.json', False)"
+frozen method parameters preserved,True,"('configs', 'tier_error_models.json', False)"
+all historical inputs unchanged,True,[]
+v2 G6 remains BLOCKED,True,"[{'gate': 'G6', 'status': 'BLOCKED', 'evidence': 'Image-observation topology fusion must beat unchanged background; no forced positive conclusion'}]"

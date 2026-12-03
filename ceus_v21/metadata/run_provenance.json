@@ -1,0 +1,16 @@
+{
+  "base_commit": "5ddd2c5a83835206b526728cc8d8b83905a2ee40",
+  "current_branch": "ceus-v21",
+  "current_precommit": "5ddd2c5a83835206b526728cc8d8b83905a2ee40",
+  "protocol_sha256": "1351f87608405a79c31835da9d3e8482db0536907cea1422dceefbbdef6ae4d0",
+  "independent_freeze_sha256": "78561fac9cb9e4bdc2649a576050d12265989526413fc81b40dccce7b2bfe78b",
+  "generated_utc": "2026-12-03T09:48:59Z",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "threads": "OPENBLAS_NUM_THREADS=1; OMP_NUM_THREADS=1",
+  "source_manifests": [
+    "input_manifest.csv",
+    "additional_input_manifest.csv"
+  ]
+}

@@ -1,0 +1,4 @@
+﻿claim,status,allowed_statement,evidence
+C1,SUPPORTED_LIMITED,Published laboratory visual velocities improve some spatial/time-block reconstructions under explicit support and surface-conversion assumptions,tables/liege_layout_fusion_metrics.csv;tables/bfh_temporal_holdout_metrics.csv
+C2,SUPPORTED_LIMITED,Actual rendered-image substitutions identify measurement loss and conservative/shared-error update mechanisms,tables/observation_error_attribution.csv;tables/objective_term_diagnostics.csv
+C3,SUPPORTED_LIMITED,"Layout, coverage, error and revisit jointly affect controlled sensing value; strategies can reverse across two new histories",tables/observation_gain_response.csv;tables/independent_validation_metrics.csv

@@ -1,0 +1,13 @@
+{
+  "numeric_readback": {
+    "checks": 9832,
+    "failed": 0,
+    "numeric_metrics_recomputed": 2800,
+    "scope": "actual stored predictions and reference arrays, not a rerun of image algorithms or metrology validation"
+  },
+  "scientific_checks": 48,
+  "scientific_failed": 0,
+  "future_perturbation_test": "executed",
+  "historical_hashes_recomputed": true,
+  "not_a_physical_accuracy_certificate": true
+}

@@ -1,0 +1,7 @@
+{
+  "case": "V21_H08",
+  "common_wet_fraction": 0.5939039326533777,
+  "velocity_EPE_m_s": 0.12093914300203323,
+  "depth_RMSE_m": 0.03290369734168053,
+  "interpretation": "different actual reference mesh; numerical sensitivity, not physical truth uncertainty"
+}

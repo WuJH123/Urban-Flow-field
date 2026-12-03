@@ -1,0 +1,90 @@
+{
+  "figures": [
+    {
+      "figure": 1,
+      "png_shape": [
+        865,
+        2438,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 695
+    },
+    {
+      "figure": 2,
+      "png_shape": [
+        1429,
+        2146,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 690
+    },
+    {
+      "figure": 3,
+      "png_shape": [
+        960,
+        2391,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 489
+    },
+    {
+      "figure": 4,
+      "png_shape": [
+        1430,
+        2389,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 563
+    },
+    {
+      "figure": 5,
+      "png_shape": [
+        846,
+        2376,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 321
+    },
+    {
+      "figure": 6,
+      "png_shape": [
+        841,
+        2369,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 478
+    },
+    {
+      "figure": 7,
+      "png_shape": [
+        886,
+        2390,
+        4
+      ],
+      "png_nonconstant": true,
+      "svg_root": "{http://www.w3.org/2000/svg}svg",
+      "pdf_pages": 1,
+      "pdf_text_chars": 451
+    }
+  ],
+  "passed": true,
+  "visual_QA": "Python contact sheet visually inspected; axis labels and negative results retained"
+}

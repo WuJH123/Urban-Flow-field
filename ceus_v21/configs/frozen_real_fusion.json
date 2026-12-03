@@ -1,0 +1,28 @@
+{
+  "development": "CO spatial block only",
+  "length": 0.2,
+  "ratio": 0.1,
+  "EPE": 0.0497521502302311,
+  "background_variance": 0.002561753587156506,
+  "conditional_alpha": 1.1057347268711326,
+  "alpha_values": [
+    [
+      "unit",
+      1.0
+    ],
+    [
+      "external_straight",
+      1.1057347268711326
+    ],
+    [
+      "external_p05",
+      1.0496864672811834
+    ],
+    [
+      "external_p95",
+      1.2067003725722627
+    ]
+  ],
+  "reference_uncertainty": "unknown absolute accuracy; working R selected on development, not instrument precision",
+  "no_test_velocity_alpha_fit": true
+}

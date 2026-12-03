@@ -1,0 +1,33 @@
+{
+  "training_cases": [
+    "CEUS_H06",
+    "CEUS_H07"
+  ],
+  "features": [
+    "Pi_e",
+    "Pi_t",
+    "Pi_c",
+    "background_EPE"
+  ],
+  "mean": [
+    2.259492190478038,
+    9.59439513270645,
+    0.00206641423048489,
+    0.15088363035386876
+  ],
+  "std": [
+    1.7728540692327044,
+    5.9344604255789815,
+    4.868443844410303e-05,
+    0.019647713227275362
+  ],
+  "beta": [
+    0.020140285243172247,
+    -0.026018188200139937,
+    0.00419412386041729,
+    0.0002275392537065845,
+    0.0006384512544288477
+  ],
+  "model": "fixed ridge; two exposed histories; mechanism relation only, not an operational gain oracle",
+  "Pi_e_reference_diagnostic": true
+}

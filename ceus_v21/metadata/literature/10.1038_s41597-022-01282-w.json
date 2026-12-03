@@ -1,0 +1,673 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        4
+      ]
+    ],
+    "date-time": "2026-06-04T21:01:43Z",
+    "timestamp": 1780606903367,
+    "version": "3.54.1"
+  },
+  "reference-count": 21,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            11
+          ]
+        ],
+        "date-time": "2022-04-11T00:00:00Z",
+        "timestamp": 1649635200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            11
+          ]
+        ],
+        "date-time": "2022-04-11T00:00:00Z",
+        "timestamp": 1649635200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100003134",
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FRIA2018-2021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FRIA2018-2021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003134",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003134",
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FRIA2018-2021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FRIA2018-2021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003134",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003134",
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FRIA 2018-2021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FRIA 2018-2021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003134",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003134",
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FRIA2018-2021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FRIA2018-2021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003134",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003134",
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FRIA2018-2021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FRIA2018-2021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003134",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003134",
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FRIA2018 -2021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FRIA2018 -2021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003134",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Fonds Spéciaux de la Recherche” (FSR) of the University of Liege"
+    },
+    {
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture"
+    },
+    {
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture"
+    },
+    {
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture"
+    },
+    {
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture"
+    },
+    {
+      "name": "Belgian National Fund for Scientific Research | Fonds pour la Formation à la Recherche dans l&apos;Industrie et dans l&apos;Agriculture"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Sci Data"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>This paper presents two datasets obtained from laboratory experiments of urban flooding in a street network performed at the University of Liège. The experimental model represents a part of a synthetic urban district that consists of three inlets, three outlets and several three- and four- branches crossroads. The following experimental data was produced: (i) dataset 1: time-series of flow depths at model inlets and time-series of discharges at model outlets for a two-branch junction model, a two-branch bifurcation model and a district model. The datasets were generated by varying the upstream and downstream boundary conditions, i.e. flooding conditions; (ii) dataset 2 includes the same data type as dataset 1 complemented by 2D surface velocity measured using the non-intrusive LSPIV technique for eight urban form configurations in the district model. The collected data enable improving the understanding of the effect of urban forms on the urban flood processes. These two datasets are valuable for validating and improving numerical or analytical models of urban flooding and may contribute to flood risk management and flood-resilient urban design.</jats:p>",
+  "DOI": "10.1038/s41597-022-01282-w",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        4,
+        11
+      ]
+    ],
+    "date-time": "2022-04-11T10:04:18Z",
+    "timestamp": 1649671458000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 14,
+  "title": [
+    "Laboratory modelling of urban flooding"
+  ],
+  "prefix": "10.1038",
+  "volume": "9",
+  "author": [
+    {
+      "given": "Xuefang",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7094-9604",
+      "authenticated-orcid": false,
+      "given": "Sébastien",
+      "family": "Erpicum",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emmanuel",
+      "family": "Mignot",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7712-3453",
+      "authenticated-orcid": false,
+      "given": "Pierre",
+      "family": "Archambeau",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michel",
+      "family": "Pirotton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0960-1892",
+      "authenticated-orcid": false,
+      "given": "Benjamin",
+      "family": "Dewals",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2022,
+        4,
+        11
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "1282_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "3",
+      "DOI": "10.1016/j.envres.2015.02.028",
+      "volume": "139",
+      "author": "Y Chen",
+      "year": "2015",
+      "unstructured": "Chen, Y., Zhou, H., Zhang, H., Du, G. & Zhou, J. Urban flood risk warning under rapid urbanization. Environmental Research 139, 3–10 (2015).",
+      "journal-title": "Environmental Research"
+    },
+    {
+      "key": "1282_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "2041",
+      "DOI": "10.5194/hess-22-2041-2018",
+      "volume": "22",
+      "author": "S Hettiarachchi",
+      "year": "2018",
+      "unstructured": "Hettiarachchi, S., Wasko, C. & Sharma, A. Increase in flood risk resulting from climate change in a developed urban watershed - the role of storm temporal patterns. Hydrology and Earth System Sciences 22, 2041–2056 (2018).",
+      "journal-title": "Hydrology and Earth System Sciences"
+    },
+    {
+      "key": "1282_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "e2020EF001739",
+      "DOI": "10.1029/2020EF001739",
+      "volume": "9",
+      "author": "BR Rosenzweig",
+      "year": "2021",
+      "unstructured": "Rosenzweig, B. R. et al. The Value of Urban Flood Modeling. Earth’s Future 9, e2020EF001739 (2021).",
+      "journal-title": "Earth’s Future"
+    },
+    {
+      "key": "1282_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "201",
+      "DOI": "10.1016/j.envsoft.2017.01.006",
+      "volume": "90",
+      "author": "J Teng",
+      "year": "2017",
+      "unstructured": "Teng, J. et al. Flood inundation modelling: A review of methods, recent advances and uncertainty analysis. Environmental Modelling & Software 90, 201–216 (2017).",
+      "journal-title": "Environmental Modelling & Software"
+    },
+    {
+      "key": "1282_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "139",
+      "DOI": "10.1016/j.cageo.2017.11.008",
+      "volume": "111",
+      "author": "R-Q Wang",
+      "year": "2018",
+      "unstructured": "Wang, R.-Q., Mao, H., Wang, Y., Rae, C. & Shaw, W. Hyper-resolution monitoring of urban flooding with social media and crowdsourcing data. Computers & Geosciences 111, 139–147 (2018).",
+      "journal-title": "Computers & Geosciences"
+    },
+    {
+      "key": "1282_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "303",
+      "DOI": "10.1038/nclimate2182",
+      "volume": "4",
+      "author": "H Kreibich",
+      "year": "2014",
+      "unstructured": "Kreibich, H. et al. Costing natural hazards. Nature Climate Change 4, 303–306 (2014).",
+      "journal-title": "Nature Climate Change"
+    },
+    {
+      "key": "1282_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "334",
+      "DOI": "10.1016/j.jhydrol.2018.11.001",
+      "volume": "568",
+      "author": "E Mignot",
+      "year": "2019",
+      "unstructured": "Mignot, E., Li, X. & Dewals, B. Experimental modelling of urban flooding: A review. Journal of Hydrology 568, 334–342 (2019).",
+      "journal-title": "Journal of Hydrology"
+    },
+    {
+      "key": "1282_CR8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rubinato, M., Lashford, C. & Goerke, M. Advances in experimental modelling of urban flooding. 235–257 (2020).",
+      "DOI": "10.2166/9781789060768_0235"
+    },
+    {
+      "key": "1282_CR9",
+      "doi-asserted-by": "crossref",
+      "first-page": "e2021WR029666",
+      "DOI": "10.1029/2021WR029666",
+      "volume": "57",
+      "author": "X Li",
+      "year": "2021",
+      "unstructured": "Li, X. et al. Experimental and Numerical Study of the Effect of Model Geometric Distortion on Laboratory Modeling of Urban Flooding. Water Resources Research 57, e2021WR029666 (2021).",
+      "journal-title": "Water Resources Research"
+    },
+    {
+      "key": "1282_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "1567",
+      "DOI": "10.5194/hess-23-1567-2019",
+      "volume": "23",
+      "author": "X Li",
+      "year": "2019",
+      "unstructured": "Li, X. et al. Technical note: Laboratory modelling of urban flooding: strengths and challenges of distorted scale models. Hydrology and Earth System Sciences 23, 1567–1580 (2019).",
+      "journal-title": "Hydrology and Earth System Sciences"
+    },
+    {
+      "key": "1282_CR11",
+      "doi-asserted-by": "crossref",
+      "first-page": "e2019WR026774",
+      "DOI": "10.1029/2019WR026774",
+      "volume": "56",
+      "author": "X Li",
+      "year": "2020",
+      "unstructured": "Li, X. et al. Numerical Insights Into the Effects of Model Geometric Distortion in Laboratory Experiments of Urban Flooding. Water Resources Research 56, e2019WR026774 (2020).",
+      "journal-title": "Water Resources Research"
+    },
+    {
+      "key": "1282_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "127034",
+      "DOI": "10.1016/j.jhydrol.2021.127034",
+      "volume": "603",
+      "author": "X Li",
+      "year": "2021",
+      "unstructured": "Li, X. et al. Influence of urban forms on long-duration urban flooding: laboratory experiments and computation analysis. Journal of Hydrology 603, 127034 (2021).",
+      "journal-title": "Journal of Hydrology"
+    },
+    {
+      "key": "1282_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Li, X. et al. Influence of model geometric distortion in laboratory scale modelling of urban flooding. River Flow 2020 (2020).",
+      "DOI": "10.1201/b22619-274"
+    },
+    {
+      "key": "1282_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "126715",
+      "DOI": "10.1016/j.jhydrol.2021.126715",
+      "volume": "602",
+      "author": "MA Mejia-Morales",
+      "year": "2021",
+      "unstructured": "Mejia-Morales, M. A., Mignot, E., Paquier, A., Sigaud, D. & Proust, S. Impact of the porosity of an urban block on the flood risk assessment: A laboratory experiment. Journal of Hydrology 602, 126715 (2021).",
+      "journal-title": "Journal of Hydrology"
+    },
+    {
+      "key": "1282_CR15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Muste, M., Fujita, I. & Hauet, A. Large-scale particle image velocimetry for measurements in riverine environments. Water Resources Research 44, (2008).",
+      "DOI": "10.1029/2008WR006950"
+    },
+    {
+      "key": "1282_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "160",
+      "DOI": "10.1016/j.advwatres.2014.04.004",
+      "volume": "70",
+      "author": "M Muste",
+      "year": "2014",
+      "unstructured": "Muste, M., Hauet, A., Fujita, I., Legout, C. & Ho, H.-C. Capabilities of Large-scale Particle Image Velocimetry to characterize shallow free-surface flows. Advances in Water Resources 70, 160–171 (2014).",
+      "journal-title": "Advances in Water Resources"
+    },
+    {
+      "key": "1282_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "54",
+      "DOI": "10.1016/j.jhydrol.2019.05.003",
+      "volume": "575",
+      "author": "J Naves",
+      "year": "2019",
+      "unstructured": "Naves, J., Anta, J., Puertas, J., Regueiro-Picallo, M. & SuÃ¡rez, J. Using a 2D shallow water model to assess Large-Scale Particle Image Velocimetry (LSPIV) and Structure from Motion (SfM) techniques in a street-scale urban drainage physical model. Journal of Hydrology 575, 54–65 (2019).",
+      "journal-title": "Journal of Hydrology"
+    },
+    {
+      "key": "1282_CR18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5281/zenodo.5254164",
+      "author": "X Li",
+      "year": "2022",
+      "unstructured": "Li, X. et al. Laboratory modelling of urban flooding. Zenodo https://doi.org/10.5281/zenodo.5254164 (2022)."
+    },
+    {
+      "key": "1282_CR19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Le Coz, J., Jodeau, M., Hauet, A., Marchand, B. & Le Boursicaud, R. Image-based velocity and discharge measurements in field and laboratory river engineering studies using the free FUDAA-LSPIV software. In Proceedings of the International Conference on Fluvial Hydraulics (River Flow) 1961–1967, at https://hal.inrae.fr/hal-02600735 (2014).",
+      "DOI": "10.1201/b17133-262"
+    },
+    {
+      "key": "1282_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "984",
+      "DOI": "10.1002/esp.3220",
+      "volume": "37",
+      "author": "C Legout",
+      "year": "2012",
+      "unstructured": "Legout, C. et al. High spatial resolution mapping of surface velocities and depths for shallow overland flow. Earth Surface Processes and Landforms 37, 984–993 (2012).",
+      "journal-title": "Earth Surface Processes and Landforms"
+    },
+    {
+      "key": "1282_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "888",
+      "DOI": "10.1029/2018WR023813",
+      "volume": "55",
+      "author": "X Zhu",
+      "year": "2019",
+      "unstructured": "Zhu, X. & Lipeme Kouyi, G. An Analysis of LSPIV-Based Surface Velocity Measurement Techniques for Stormwater Detention Basin Management. Water Resources Research 55, 888–903 (2019).",
+      "journal-title": "Water Resources Research"
+    }
+  ],
+  "container-title": [
+    "Scientific Data"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s41597-022-01282-w.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41597-022-01282-w",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41597-022-01282-w.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        19
+      ]
+    ],
+    "date-time": "2023-11-19T21:35:36Z",
+    "timestamp": 1700429736000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/s41597-022-01282-w"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        4,
+        11
+      ]
+    ]
+  },
+  "references-count": 21,
+  "journal-issue": {
+    "issue": "1",
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "1282"
+  ],
+  "URL": "https://doi.org/10.1038/s41597-022-01282-w",
+  "relation": {
+    "references": [
+      {
+        "id-type": "doi",
+        "id": "10.5281/zenodo.5254164",
+        "asserted-by": "subject"
+      }
+    ]
+  },
+  "ISSN": [
+    "2052-4463"
+  ],
+  "issn-type": [
+    {
+      "value": "2052-4463",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        4,
+        11
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "1 October 2021",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "28 March 2022",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "11 April 2022",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "The authors declare no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ],
+  "article-number": "159"
+}

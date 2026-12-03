@@ -21,3 +21,10 @@ pilot_v01/
 /ceus_v2/logs/
 /ceus_v2/metadata/historical_sha256_manifest.json
 /ceus_v2/reports/git_sync.json
+/ceus_v21/experiments/
+/ceus_v21/figures/
+/ceus_v21/release/
+/ceus_v21/logs/
+/ceus_v21/metadata/checkpoints/
+/ceus_v21/reports/git_sync.json
+/ceus_v21/validation/package_verification.json

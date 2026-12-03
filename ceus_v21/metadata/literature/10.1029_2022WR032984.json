@@ -1,0 +1,492 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ],
+    "date-time": "2026-12-01T04:10:23Z",
+    "timestamp": 1796098223533,
+    "version": "4.11.3"
+  },
+  "reference-count": 36,
+  "publisher": "American Geophysical Union (AGU)",
+  "issue": "4",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            4,
+            4
+          ]
+        ],
+        "date-time": "2023-04-04T00:00:00Z",
+        "timestamp": 1680566400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 3,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001665",
+      "name": "Agence Nationale de la Recherche",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "ANR‐18‐CE01‐0020"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "ANR‐18‐CE01‐0020"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001665",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "agupubs.onlinelibrary.wiley.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Water Resources Research"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        4
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>The increasing occurrence of urban flooding in recent years demands a more accurate flood hazard assessment. Therefore, a better understanding of the predominant hydraulic processes in urban flood flows is required. The present paper reports an experimental study conducted in a laboratory scale model, which represents an urban area consisting of a rectangular city block and four surrounding streets. The objective is to quantify the impact of open areas within the city block on the key features of floodwaters. Tests are carried out under unsteady flow conditions, by using three inflow hydrographs with different unsteadiness levels. For each inflow hydrograph, the space available for floodwater volume storage within the block (storage capacity, <jats:italic>ϕ</jats:italic>) is varied, keeping the boundary conditions unchanged. A case where the city block has no space for floodwater storage (i.e., <jats:italic>ϕ</jats:italic> = 0) is used as a reference case. The results indicate that the unsteadiness level of the inflow hydrograph, especially during the rising stage, has a strong influence on the floodwater volume stored within the city block. The increase in storage capacity within the city block leads to a reduction of the global peak outflow discharge, a decrease in flow depths and a local increase in velocities in some streets and within the city block. Finally, with these variations in floodwater features, the level of risk to pedestrians is also impacted, increasing locally when the storage capacity of the block increases.</jats:p>",
+  "DOI": "10.1029/2022wr032984",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        3,
+        29
+      ]
+    ],
+    "date-time": "2023-03-29T04:01:02Z",
+    "timestamp": 1680062462000
+  },
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 20,
+  "title": [
+    "Laboratory Investigation Into the Effect of the Storage Capacity of a City Block on Unsteady Urban Flood Flows"
+  ],
+  "prefix": "10.1029",
+  "volume": "59",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-8141-789X",
+      "authenticated-orcid": false,
+      "given": "Miguel Angel",
+      "family": "Mejía‐Morales",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "INRAE—UR RiverLy  Villeurbanne France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4894-2254",
+      "authenticated-orcid": false,
+      "given": "Emmanuel",
+      "family": "Mignot",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Lyon LMFA INSA Lyon Ecole Centrale Lyon Université Claude Bernard Lyon 1  Villeurbanne France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5851-2442",
+      "authenticated-orcid": false,
+      "given": "André",
+      "family": "Paquier",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "INRAE—UR RiverLy  Villeurbanne France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2703-4633",
+      "authenticated-orcid": false,
+      "given": "Sébastien",
+      "family": "Proust",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "INRAE—UR RiverLy  Villeurbanne France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "13",
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        4,
+        4
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_2_8_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2166/hydro.2011.089"
+    },
+    {
+      "key": "e_1_2_8_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1752-1688.1989.tb05404.x"
+    },
+    {
+      "key": "e_1_2_8_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1061/(ASCE)WR.1943-5452.0000702"
+    },
+    {
+      "key": "e_1_2_8_5_1",
+      "volume-title": "Flood proofing rural residences: A “project Agnes” report",
+      "author": "Black R.",
+      "year": "1975"
+    },
+    {
+      "key": "e_1_2_8_6_1",
+      "unstructured": "Bonham A. &Hattersley R.(1967).Low‐level causeways(TechnicalReport 100).The University of New South Wales Water Research Laboratory."
+    },
+    {
+      "key": "e_1_2_8_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2017.09.051"
+    },
+    {
+      "key": "e_1_2_8_8_1",
+      "volume-title": "Hydraulics of open channel flow",
+      "author": "Chanson H.",
+      "year": "2004"
+    },
+    {
+      "key": "e_1_2_8_9_1",
+      "first-page": "369",
+      "volume-title": "International Conference on River Flood Hydraulics, 17–20 September 1990",
+      "author": "Clausen L.",
+      "year": "1990"
+    },
+    {
+      "key": "e_1_2_8_10_1",
+      "first-page": "085825",
+      "article-title": "Australian rainfall and runoff revision project 10: Appropriate safety criteria for people",
+      "volume": "978",
+      "author": "Cox R.",
+      "year": "2010",
+      "journal-title": "Water Research"
+    },
+    {
+      "key": "e_1_2_8_11_1",
+      "volume-title": "Human cost of disasters. An overview of the last 20 yr: 2000–2019",
+      "author": "CRED & UNDRR",
+      "year": "2020"
+    },
+    {
+      "key": "e_1_2_8_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3390/w13070960"
+    },
+    {
+      "key": "e_1_2_8_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/hyp.9370"
+    },
+    {
+      "key": "e_1_2_8_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.advwatres.2019.01.010"
+    },
+    {
+      "key": "e_1_2_8_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/1573062X.2018.1433861"
+    },
+    {
+      "key": "e_1_2_8_16_1",
+      "volume-title": "Car stability on road floodways",
+      "author": "Gordon A.",
+      "year": "1973"
+    },
+    {
+      "key": "e_1_2_8_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.advwatres.2017.02.009"
+    },
+    {
+      "key": "e_1_2_8_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3319/tao.2014.02.11.01(hy)"
+    },
+    {
+      "key": "e_1_2_8_19_1",
+      "unstructured": "Karvonen T. Hepojoki A. Kotala J. &Huhta H.‐K.(2000).The use of physical models in dam‐break flood analysis RESCDAM. Final report of Helsinki University of Technology(Tech. Rep.)."
+    },
+    {
+      "key": "e_1_2_8_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/02626667.2013.857411"
+    },
+    {
+      "key": "e_1_2_8_21_1",
+      "first-page": "2014",
+      "volume-title": "Proceedings of the International Conference on Fluvial Hydraulics, River Flow",
+      "author": "Le Coz J.",
+      "year": "2014"
+    },
+    {
+      "key": "e_1_2_8_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5194/hess-23-1567-2019"
+    },
+    {
+      "key": "e_1_2_8_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2021.127034"
+    },
+    {
+      "key": "e_1_2_8_24_1",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Mejía‐Morales M. A. Mignot E. Paquier A. &Proust S.(2022).Data set of a laboratory experiment on the effect of the storage capacity of a city block on unsteady urban floodwaters (version 1) [Dataset].Recherche Data Gouv.https://doi.org/10.57745/BFHGO3",
+      "DOI": "10.57745/BFHGO3"
+    },
+    {
+      "key": "e_1_2_8_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2021.126715"
+    },
+    {
+      "key": "e_1_2_8_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2020.124607"
+    },
+    {
+      "key": "e_1_2_8_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2018.11.001"
+    },
+    {
+      "key": "e_1_2_8_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2005.11.026"
+    },
+    {
+      "key": "e_1_2_8_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1029/2018WR022577"
+    },
+    {
+      "key": "e_1_2_8_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2009.01.026"
+    },
+    {
+      "key": "e_1_2_8_31_1",
+      "volume-title": "Proceedings of 9th International Symposium on Turbulent Shear Flows, Kyoto, Japan, 16–18 August 1993",
+      "author": "Nezu I.",
+      "year": "1993"
+    },
+    {
+      "key": "e_1_2_8_32_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.apm.2015.12.012"
+    },
+    {
+      "key": "e_1_2_8_33_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/1573062X.2019.1669200"
+    },
+    {
+      "key": "e_1_2_8_34_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhydrol.2008.08.009"
+    },
+    {
+      "key": "e_1_2_8_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.advwatres.2012.02.012"
+    },
+    {
+      "key": "e_1_2_8_36_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/00221686.2011.616318"
+    },
+    {
+      "key": "e_1_2_8_37_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/00221686.2008.9521842"
+    }
+  ],
+  "container-title": [
+    "Water Resources Research"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2022WR032984",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        8,
+        20
+      ]
+    ],
+    "date-time": "2023-08-20T00:34:53Z",
+    "timestamp": 1692491693000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032984"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        4
+      ]
+    ]
+  },
+  "references-count": 36,
+  "journal-issue": {
+    "issue": "4",
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          4
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1029/2022WR032984"
+  ],
+  "URL": "https://doi.org/10.1029/2022wr032984",
+  "archive": [
+    "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+    "0043-1397",
+    "1944-7973"
+  ],
+  "issn-type": [
+    {
+      "value": "0043-1397",
+      "type": "print"
+    },
+    {
+      "value": "1944-7973",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        4
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2022-06-09",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2023-03-26",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2023-04-04",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ],
+  "article-number": "e2022WR032984"
+}

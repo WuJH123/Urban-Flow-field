@@ -1,0 +1,17 @@
+﻿tier,component,image_grid_lag1_correlation,scope,n_pairs
+O0,eu,,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",27784
+O0,ev,,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",27784
+O1,eu,0.3255958261152072,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+O1,ev,0.20282465871805302,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+O2,eu,-0.07399622480200645,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+O2,ev,-0.13875460083714505,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+O3,eu,-0.04222118868464056,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+O3,ev,-0.12095037353777331,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+O5,eu,-0.10482499723306257,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15633
+O5,ev,-0.19760979939784964,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15633
+X_idealmotion_bg,eu,-0.17363561015021198,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",27784
+X_idealmotion_bg,ev,-0.19230448810772674,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",27784
+X_idealmotion_estpose,eu,-0.25651177012958165,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",27784
+X_idealmotion_estpose,ev,-0.23083842031557097,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",27784
+X_truepose_bg,eu,0.32698618216197717,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671
+X_truepose_bg,ev,0.2096397828287892,"development image-grid temporal lag, moving query positions; not fixed-world turbulence correlation",15671

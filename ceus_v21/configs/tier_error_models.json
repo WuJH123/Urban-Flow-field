@@ -1,0 +1,234 @@
+{
+  "O0": {
+    "training_scenario": "C_H04",
+    "bias": [
+      0.0,
+      0.0
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          1e-06,
+          1e-06
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      1e-06,
+      1e-06
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "O1": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.041257369283584366,
+      0.004329184830673627
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          0.38996096566836597,
+          0.09613276938000564
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.011320663177927107,
+      0.0004707604978789814
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "O2": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.07723662069536674,
+      -0.003976373433438539
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          1.2333672929883277,
+          0.22445921940798058
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.009445682976984329,
+      0.002726541868406923
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "O3": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.06881714884429052,
+      -0.005915336025026391
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          1.1284268874723853,
+          0.22665524196772646
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.004713505862394229,
+      0.0029801077261171205
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "O5": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.06276129263549057,
+      -0.012177165712117521
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          0.9143108386630412,
+          0.20449207112990966
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.004913812179775025,
+      0.00274365542671827
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "X_idealmotion_bg": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.004719759473807872,
+      0.0005290758907605664
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          0.45337325552032864,
+          0.13892512266022747
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.007639945627888847,
+      0.004565688474198681
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "X_idealmotion_estpose": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.008234896648975809,
+      0.0003225168126341632
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          0.46030960370152046,
+          0.13436385085793817
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.0022473409249992955,
+      0.004309426192919809
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  },
+  "X_truepose_bg": {
+    "training_scenario": "C_H04",
+    "bias": [
+      -0.03362811432811652,
+      0.0022258637599746056
+    ],
+    "bins": [
+      {
+        "lo": 0,
+        "hi": 1.01,
+        "variance": [
+          0.3720401254420818,
+          0.09802984348270394
+        ]
+      }
+    ],
+    "background_variance": 0.03745393827557564,
+    "shared_variance": [
+      0.004981220850987775,
+      0.0005678879291903455
+    ],
+    "calibrated_probability": false,
+    "hyperparameters": {
+      "ls": 8,
+      "lt": 10,
+      "lambda_g": 0.1
+    },
+    "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+  }
+}

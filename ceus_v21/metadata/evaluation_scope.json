@@ -1,0 +1,8 @@
+{
+  "primary_city_metric": "cell-area weighted, equal-cadence snapshot EPE on selected wet centroids; not a continuous exact time integral",
+  "time_snapshots": "0,2,...,180s; support endpoint quadrature sensitivity also saved",
+  "city_Pi_c": "conditional model-cell footprint times observation interval divided by a2s equal-snapshot wet support proxy; not certified optical footprint or vehicle access",
+  "liege_area": "uniform5cm reference sample support; source PIV footprint2cm",
+  "bfh": "only measured local scalar speeds; source2s support; conservative availability=t+2",
+  "shared_error": "working latent video bias; no instrument-certified covariance"
+}

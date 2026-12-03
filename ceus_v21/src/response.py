@@ -1,0 +1,35 @@
+from .common import *
+from .kernels import *
+from shapely.geometry import Polygon,Point,LineString
+from shapely.ops import unary_union
+def fit_grouped(df,features,outname,group='layout'):
+ d=df.dropna(subset=features+['gain']).copy();names=['intercept']+features+['error_x_coverage'];X=np.c_[np.ones(len(d)),d[features].to_numpy(),d.Pi_e.to_numpy()*d.Pi_c.to_numpy()];y=d.gain.to_numpy();groups=d[group].to_numpy();pred=np.full(len(d),np.nan);coefs=[]
+ for held in np.unique(groups):
+  train=groups!=held;test=~train;scale=np.std(X[train],axis=0);scale[scale<1e-12]=1;XX=X/scale;w=np.array([1/max(1,np.sum(groups[train]==g)) for g in groups[train]]);penalty=np.eye(X.shape[1]);penalty[0,0]=0;beta=np.linalg.solve(XX[train].T@(w[:,None]*XX[train])+penalty,XX[train].T@(w*y[train]));pred[test]=XX[test]@beta;coefs.extend(dict(heldout_group=held,term=n,coefficient=b/s) for n,b,s in zip(names,beta,scale))
+ table(OUT/f'tables/{outname}_coefficients.csv',coefs);d['predicted_gain_group_holdout']=pred;table(OUT/f'experiments/gain_response/{outname}_predictions.parquet',d);rows=[dict(group=g,n_designs=int((groups==g).sum()),MAE_gain=float(abs(pred[groups==g]-y[groups==g]).mean()),RMSE_gain=float(np.sqrt(np.mean((pred[groups==g]-y[groups==g])**2))),independent_unit=group,model='fixed ridge linear + error×coverage, group-balanced training, no pointwise p-values') for g in np.unique(groups)];return rows
+def run():
+ init();models=json.loads((OLD/'configs/liege_model_inputs.json').read_text(encoding='utf8'))['models'];frozen=json.loads((OUT/'configs/frozen_real_fusion.json').read_text(encoding='utf8'));indicators=pd.read_csv(OUT/'tables/urban_topology_indicators.csv');rows=[];blind=[]
+ from .liege import dataset,select
+ # Replicate identical source data mapping; only controlled observation design varies.
+ for model in models:
+  name=model['layout'];xy,ref,bg,domain=dataset(model);K=covariances(xy,domain,frozen['length']);D=shortest_path(K['graph'],directed=False);_,test=select(xy,'spatial_block');distance_to_test=cKDTree(xy[test]).query(xy)[0];eligible=np.flatnonzero(~test&(distance_to_test>.04));rng=np.random.default_rng(20261203);order=rng.permutation(eligible);station=eligible[np.argsort(np.linalg.norm(xy[eligible]-[.7,.7],axis=1))];path=eligible[(abs(xy[eligible,1]-.7)<.12)|(abs(xy[eligible,0]-.7)<.12)];path=path[np.argsort(xy[path,0]+xy[path,1])];junction=eligible[np.argsort(np.min(np.linalg.norm(xy[eligible,None]-np.array([[.7,.7],[.7,1.38],[2.18,.7],[2.18,1.38]])[None],axis=-1),axis=1))];strategies={'uniform':order,'fixed_FOV':station,'path':path,'junction_priority':junction};budget=min(60,min(len(v) for v in strategies.values()));bvar=frozen['background_variance'];base=np.mean(np.linalg.norm(bg[test]-ref[test],axis=-1));topo=indicators[indicators.layout==name].iloc[0]
+  for wanted in [15,30,60]:
+   n=min(wanted,budget)
+   for strategy,sequence in strategies.items():
+    ids=sequence[np.linspace(0,len(sequence)-1,n).astype(int)] if strategy=='path' else sequence[:n];support=unary_union([Point(p).buffer(.01) for p in xy[ids]]).intersection(domain);pc=support.area/domain.area;bg_at=bg[ids]-ref[ids];brms=np.sqrt(np.mean(bg_at**2));noise0=rng.normal(size=(len(ids),2))
+    for error in [0,.5,1.,4.]:
+     measured=ref.copy();measured[ids]+=error*brms*noise0;pi=np.sqrt(np.mean((measured[ids]-ref[ids])**2))/max(brms,1e-12)
+     for method in ['residual_update','v2_topology','topology_fusion']:
+      pred=predict(method,xy,bg,measured,ids,K,bvar,bvar*frozen['ratio']);e=np.linalg.norm(pred-ref,axis=-1);gain=1-e[test].mean()/base;geo=D[np.ix_(np.flatnonzero(test),ids)];ed=K['distance'][np.ix_(np.flatnonzero(test),ids)];route_ratio=np.mean(np.min(geo,axis=1)[np.isfinite(np.min(geo,axis=1))])/max(np.min(ed,axis=1).mean(),1e-8);rows.append(dict(layout=name,strategy=strategy,requested_budget=wanted,effective_vector_budget=n,error_factor=error,method=method,EPE=e[test].mean(),background_EPE=base,gain=gain,absolute_improvement=base-e[test].mean(),Pi_e=pi,Pi_e_status='ADDED_ERROR_REFERENCE_DIAGNOSTIC; unknown native PIV error excluded',Pi_c=pc,Pi_t=None,steady=True,coverage_definition='union of conditional1cm-radius measurement footprints / static steady fluid area',building_fraction=topo.building_fraction,geodesic_ratio=route_ratio,background_heterogeneity=topo.background_spatial_sd_m_s,reference_type='real laboratory visual mean plus controlled added error',road_access_verified=False))
+      if wanted==30 and error in [0,1,4] and method=='topology_fusion':np.savez_compressed(OUT/f'experiments/gain_response/{name}_{strategy}_err{error:g}.npz',xy=xy,reference=ref,background=bg,observation_ids=ids,test_mask=test,prediction=pred)
+    high=np.linalg.norm(bg,axis=-1)>=np.quantile(np.linalg.norm(bg,axis=-1),.75);observed=np.array([support.covers(Point(p)) for p in xy]);blind.append(dict(layout=name,strategy=strategy,budget=n,wet_support_coverage=pc,high_background_speed_coverage=float(observed[high].mean()),unobserved_node_fraction=float((~observed).mean()),reference_selection='source reference-valid points, not random missingness; high-speed category is background quartile, not pedestrian hazard',road_access_verified=False,blocked_straight_links_fraction=float(np.mean([not domain.covers(LineString([a,b])) for a in xy[test][::5] for b in xy[ids]]))))
+  print('RESPONSE_LAYOUT',name,flush=True)
+ df=table(OUT/'tables/observation_gain_response.csv',rows);table(OUT/'tables/mobile_static_matched_budget.csv',df);table(OUT/'tables/coverage_error_interaction.csv',df);table(OUT/'tables/spatial_blind_spots.csv',blind);valid=fit_grouped(df[df.method=='topology_fusion'],['Pi_e','Pi_c','building_fraction','geodesic_ratio','background_heterogeneity'],'spatial_response')
+ # Time scales are mechanism diagnostics; steady layouts never get invented revisit ratios.
+ bfh=pd.read_csv(OUT/'tables/bfh_temporal_holdout_metrics.csv');rr=[]
+ for case,g in bfh.groupby('case'):
+  from .bfh import data
+  phi=int(case.split('_')[0][3:]);t,loc,ref,bg=data(phi);flow=bg[loc==0];time=t[loc==0];tf=float(np.std(flow)/max(np.sqrt(np.mean((np.diff(flow)/np.diff(time))**2)),1e-9))
+  for r in g.itertuples():rr.append(dict(case=case,revisit_s=r.revisit_s,Pi_t=r.revisit_s/tf,T_flow_background_s=tf,T_flow_status='OPERATIONAL_PROXY state-change timescale of finite pulse record, not stationary decorrelation truth',method=r.method,mode=r.mode,gain=r.gain,alpha=r.alpha,observations=r.observations))
+ table(OUT/'tables/revisit_sensitivity.csv',rr);table(OUT/'tables/gain_response_model_validation.csv',valid);dump(OUT/'configs/frozen_response_framework.json',dict(frozen_after_development_before_new_histories=True,code_sha256=sha(Path(__file__)),primary='source-space E1 and actual-image E2 evidence; response designs are not independent physical replicates',model='group-balanced fixed ridge with explicit interaction',independent_units='8 layouts,3 BFH storage experiments,2 exposed numerical histories; never design-count significance',Pi_e_reference_only=True,Pi_t_from_background_operational_proxy=True,no_universal_threshold=True))
+if __name__=='__main__':run()

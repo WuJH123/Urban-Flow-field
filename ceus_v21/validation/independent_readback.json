@@ -1,0 +1,6 @@
+{
+  "checks": 9832,
+  "failed": 0,
+  "numeric_metrics_recomputed": 2800,
+  "scope": "actual stored predictions and reference arrays, not a rerun of image algorithms or metrology validation"
+}

@@ -1,0 +1,10 @@
+﻿dataset_id,doi,license,reference,independence_group,version_relation
+TWEED,10.5285/c5563ca5-60b9-475b-a4a4-c2d6209674ea,OGL-UK-3.0,near-surface current meter,TWEED,
+VGC2020,10.57745/KVNIHX,Etalab-2.0,discharge instruments and participant LSPIV,VGC_SHARED,
+USGS_IVY,10.5066/P13RF37Q,CC0-1.0,"same VGC videos; visual STIV, discharge reference",VGC_SHARED,
+BFHGO3,10.57745/BFHGO3,Etalab-2.0,ensemble h/Q instruments,BFHGO3,
+FAGOUR,10.57745/IEQVN6,Etalab-2.0,steady vertical profiles,FAGOUR,
+LIEGE,10.5281/zenodo.5254164,CC-BY-4.0,instrument h/Q and visual surface means,LIEGE,
+BODART,10.5281/zenodo.6956608,CC-BY-4.0,numerical surface fields; regression,BODART,"concept6257391 resolves to version3 record6956608, identical file checksums in both metadata responses"
+RIVE,v1.1 df26e186; IGN upstream metadata,refer to frozen source registry,"numerical/rendered reference, actual geographic inputs",RIVE,
+RIVE_REAL_EITAMZ,10.57745/EITAMZ,Etalab-2.0,published source visual V1 and unqualified new geometry Q; no instrument truth,RIVE_REAL_EITAMZ,
