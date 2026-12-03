@@ -1,0 +1,11 @@
+﻿source_id,url,local_path,status,sha256
+tweed_doi,https://api.datacite.org/dois/10.5285/c5563ca5-60b9-475b-a4a4-c2d6209674ea,E:\城市流量场重建\ceus_v2\data_cache\metadata\tweed_doi.json,METADATA_FETCHED,cfa83828374b7e5e7ea8ec7f70e69bc0db085301a5bcd8f2fef148f8c7b9e603
+tweed_landing,https://catalogue.ceh.ac.uk/documents/c5563ca5-60b9-475b-a4a4-c2d6209674ea,E:\城市流量场重建\ceus_v2\data_cache\metadata\tweed_landing.html,METADATA_FETCHED,0e4a298808408e6ce29e49df403e555752ce0dad22596b29f7d923fbe9616ff5
+vgc2020,https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/,E:\城市流量场重建\ceus_v2\data_cache\metadata\vgc2020.json,METADATA_FETCHED,6f233dd626f53d3dde4656e735e577d318e742a6f639be135514da42d2744027
+fagour,https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/,E:\城市流量场重建\ceus_v2\data_cache\metadata\fagour.json,METADATA_FETCHED,19453dffd8747771dfec48eeffc4875159a09fc70f7b29ddf0fd2559967ffc82
+bfhgo3,https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/,E:\城市流量场重建\ceus_v2\data_cache\metadata\bfhgo3.json,METADATA_FETCHED,17531e3bdedfe2f5d29b4a36df907a73177a8e662d87d8b7b4566b61d7495219
+liege,https://zenodo.org/api/records/5254164,E:\城市流量场重建\ceus_v2\data_cache\metadata\liege.json,METADATA_FETCHED,b57424bef9e9c86ea35f07bcff99f84c9bc9d82f1535d7f3289d3d03dd2e77eb
+bodart_requested,https://zenodo.org/api/records/6257391,E:\城市流量场重建\ceus_v2\data_cache\metadata\bodart_requested.json,METADATA_FETCHED,3f4991e1e2c5117b236747505ee469dc0659ea20b18fd5b0f5a675a4b641cc8e
+bodart_historical,https://zenodo.org/api/records/6956608,E:\城市流量场重建\ceus_v2\data_cache\metadata\bodart_historical.json,METADATA_FETCHED,3f4991e1e2c5117b236747505ee469dc0659ea20b18fd5b0f5a675a4b641cc8e
+usgs_doi,https://api.datacite.org/dois/10.5066/P13RF37Q,E:\城市流量场重建\ceus_v2\data_cache\metadata\usgs_doi.json,METADATA_FETCHED,bdfdd7e6a50e54ded25e867dfc2aef111d4412457e1c076cb229e888db24e27a
+ceus_guide,https://www.sciencedirect.com/journal/computers-environment-and-urban-systems/about/guide-for-authors,E:\城市流量场重建\ceus_v2\data_cache\metadata\ceus_guide.html,ACCESS_BLOCKED,

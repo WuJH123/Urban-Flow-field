@@ -1,0 +1,7 @@
+﻿case,time_operator,EPE_m_s,gain_fraction,scope
+CEUS_H06,TRUE_INTERVAL,0.16362376756289154,0.03384887021577421,post-primary known-noise oracle capacity; not image gain
+CEUS_H06,POINT_SNAPPING,0.16440203297745856,0.02925343753044074,post-primary known-noise oracle capacity; not image gain
+CEUS_H06,SYNCHRONOUS_COLLAPSE,0.1673868880579646,0.011628729633621049,post-primary known-noise oracle capacity; not image gain
+CEUS_H07,TRUE_INTERVAL,0.12675110287119165,0.030682289736489787,post-primary known-noise oracle capacity; not image gain
+CEUS_H07,POINT_SNAPPING,0.12755505503394557,0.024534137555486946,post-primary known-noise oracle capacity; not image gain
+CEUS_H07,SYNCHRONOUS_COLLAPSE,0.1308050487266545,-0.0003198982140391049,post-primary known-noise oracle capacity; not image gain

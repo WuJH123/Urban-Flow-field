@@ -1,0 +1,14 @@
+{
+  "initial_full_run_log": "logs/full_offline_run.log",
+  "incremental_runs": [
+    "logs/modes_stage.log",
+    "logs/holdout_stage.log",
+    "logs/vision_support_revision.log",
+    "logs/products_final.log",
+    "logs/figures_final.log",
+    "logs/report_final.log",
+    "logs/verify_final.log"
+  ],
+  "checkpoint_registration": "after actual executions and independent numerical readback, not planned outputs",
+  "history_audit": "validation/history_postflight.json"
+}

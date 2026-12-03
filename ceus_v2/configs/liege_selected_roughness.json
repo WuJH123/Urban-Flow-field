@@ -1,0 +1,5 @@
+{
+  "selected": 0.008,
+  "selection_layout": "CO",
+  "criterion": "mean absolute inlet-depth error, no heldout layout used"
+}

@@ -1,0 +1,13 @@
+﻿scene,algorithm,layer,historical_regression,n,common_n,own_EPE_m_s,common_EPE_m_s,coverage,u_MAE_m_s,v_MAE_m_s,speed_bias_m_s,median_relative_speed_bias_pct,direction_median_deg,reference_relation,same_reference_arrays
+particles,ncc,frame_pair,True,52144,33162,0.048813447,0.044456188,0.6821559392987965,0.032595597,0.029915001,0.008170572,0.56356835,0.9808731,historical field_i hypothesis remains unresolved; no new time-index optimization,True
+particles,openpiv,frame_pair,True,51896,33162,0.05724551,0.052479926,0.6789115646258503,0.03345593,0.03914433,-0.01583431,-0.9234756,1.2339783,historical field_i hypothesis remains unresolved; no new time-index optimization,True
+particles,farneback,frame_pair,True,73305,33162,0.23997675,0.22832637,0.9589874411302983,0.22130226,0.05640664,-0.18680952,-4.973977,1.433075,historical field_i hypothesis remains unresolved; no new time-index optimization,True
+particles,ncc,1s,True,990,422,0.0232413,0.021772414,0.3626373626373626,0.015701473,0.014152277,0.007301267,0.6148482,0.51963806,historical field_i hypothesis remains unresolved; no new time-index optimization,False
+particles,openpiv,1s,True,1330,422,0.029959489,0.027902264,0.48717948717948717,0.016798232,0.02132196,-0.012842632,-0.76568353,0.6886673,historical field_i hypothesis remains unresolved; no new time-index optimization,False
+particles,farneback,1s,True,2593,422,0.21096866,0.18315117,0.9498168498168498,0.2052285,0.031773355,-0.19908209,-5.55838,0.73127747,historical field_i hypothesis remains unresolved; no new time-index optimization,False
+mesh,ncc,frame_pair,True,74764,2646,0.11233601,0.09821079,0.9780743066457352,0.07599973,0.06713786,0.04281279,2.951235,2.2075043,historical field_i hypothesis remains unresolved; no new time-index optimization,True
+mesh,openpiv,frame_pair,True,2793,2646,0.15956815,0.15858975,0.03653846153846154,0.11488023,0.09064092,-0.10749246,-7.1966743,3.3611908,historical field_i hypothesis remains unresolved; no new time-index optimization,True
+mesh,farneback,frame_pair,True,73429,2646,0.47430432,0.4293942,0.9606096284667713,0.46086743,0.07731906,-0.46320155,-28.37082,1.9299622,historical field_i hypothesis remains unresolved; no new time-index optimization,True
+mesh,ncc,1s,True,2727,0,0.05815162,,0.9989010989010989,0.046492044,0.027562639,0.04294732,3.0602286,1.0003815,historical field_i hypothesis remains unresolved; no new time-index optimization,False
+mesh,openpiv,1s,True,0,0,,,0.0,,,,,,historical field_i hypothesis remains unresolved; no new time-index optimization,False
+mesh,farneback,1s,True,2708,0,0.46137503,,0.991941391941392,0.4570301,0.050138447,-0.4599772,-32.049786,1.0183716,historical field_i hypothesis remains unresolved; no new time-index optimization,False

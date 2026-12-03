@@ -1,0 +1,15 @@
+{
+  "source_table_sha256": "690eef9bdbd941331efe19ad884d98c7a75fffd4fccf49e90705cba87b0ad5b9",
+  "records": 111324,
+  "author_conditional_V1": 31405,
+  "new_unqualified_Q": 79919,
+  "videos": 6,
+  "published_author_manual_tracks": 21,
+  "new_human_annotations": 0,
+  "source_time_chain_valid": true,
+  "coordinate_systems": [
+    "author_cldrivon_local_m",
+    "author_republique_local_m"
+  ],
+  "numerical_assimilation": "not combined with numerical geographic test as a validated same-event state; source coordinate and reference assumptions remain explicit"
+}

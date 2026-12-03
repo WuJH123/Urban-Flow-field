@@ -1,0 +1,79 @@
+{
+  "status": "EXPLORATORY_POST_PRIMARY_TEST",
+  "selection": "fixed illustrative physical factors, not optimized for positive gain",
+  "variants": [
+    [
+      "BASE",
+      1.0,
+      0.05,
+      1.0,
+      "ALL"
+    ],
+    [
+      "LOW_COVERAGE",
+      0.1,
+      0.05,
+      1.0,
+      "ALL"
+    ],
+    [
+      "HALF_COVERAGE",
+      0.5,
+      0.05,
+      1.0,
+      "ALL"
+    ],
+    [
+      "ACCURATE",
+      1.0,
+      0.01,
+      1.0,
+      "ALL"
+    ],
+    [
+      "NOISY",
+      1.0,
+      0.3,
+      1.0,
+      "ALL"
+    ],
+    [
+      "SMALL_BG_ERROR",
+      1.0,
+      0.05,
+      0.5,
+      "ALL"
+    ],
+    [
+      "LARGE_BG_ERROR",
+      1.0,
+      0.05,
+      2.0,
+      "ALL"
+    ],
+    [
+      "FIXED",
+      1.0,
+      0.05,
+      1.0,
+      "FIXED"
+    ],
+    [
+      "REVISIT",
+      1.0,
+      0.05,
+      1.0,
+      "REVISIT"
+    ],
+    [
+      "ASYNC",
+      1.0,
+      0.05,
+      1.0,
+      "ASYNC"
+    ]
+  ],
+  "mode": "ORACLE_OPERATOR_CAPACITY",
+  "observation": "H applied to numerical state + explicitly seeded synthetic noise; not a video-estimator result",
+  "background": "counterfactual perturbation magnitude relative to original reference-background discrepancy; target construction allowed only in oracle control"
+}

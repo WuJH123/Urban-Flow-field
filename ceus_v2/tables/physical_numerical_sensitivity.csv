@@ -1,0 +1,7 @@
+﻿source,file,depth_gauge_RMS_difference_m,outlet_Q_RMS_difference_m3_s,interpretation
+bfh,BFH_Phi0_HLSS_dx0.07_dt1_cfl0.8.npz,0.0016566260126344504,4.761741765367726e-05,"mesh/output_dt/internal_CFL sensitivity, not a probability uncertainty bound"
+bfh,BFH_Phi0_HLSS_dx0.1_dt0.5_cfl0.8.npz,8.071883226295053e-06,2.880497240483977e-07,"mesh/output_dt/internal_CFL sensitivity, not a probability uncertainty bound"
+bfh,BFH_Phi0_HLSS_dx0.1_dt1_cfl0.4.npz,0.0006300896966744981,3.6767400021723504e-06,"mesh/output_dt/internal_CFL sensitivity, not a probability uncertainty bound"
+liege,CO_n0.008_dx0.04.npz,0.0006492755931601929,0.0004918617672463487,"mesh/output_dt/internal_CFL sensitivity, not a probability uncertainty bound"
+liege,CO_n0.008_dx0.08_dt0.5_cfl0.8.npz,3.220222363109356e-06,1.2130207150227402e-07,"mesh/output_dt/internal_CFL sensitivity, not a probability uncertainty bound"
+liege,CO_n0.008_dx0.08_dt1_cfl0.4.npz,0.00025639335222196904,4.7132523469399965e-06,"mesh/output_dt/internal_CFL sensitivity, not a probability uncertainty bound"

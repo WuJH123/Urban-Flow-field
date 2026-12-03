@@ -1,0 +1,4 @@
+﻿video,status,fps,decoded_frames,decoded_span_s,t_start_s,t_end_s,sampled_duration_s,sampling_support_fraction,source_scale_m_px,reference_file,limitation
+2,COMPUTED_LIMITED_SUPPORT,29.97002997002997,150.0,4.971633333333334,0.0,4.8048,2.0020000000000007,0.4166666666666668,0.045,GDH2_stiv_results.csv,"STIV external visual reference, not instrument; sparse intervals vs full-video mean; no claimed instantaneous ground truth"
+4,COMPUTED_LIMITED_SUPPORT,29.97002997002997,150.0,4.971633333333334,0.0,4.8048,2.0020000000000007,0.4166666666666668,0.025,GDH4_stiv_results.csv,"STIV external visual reference, not instrument; sparse intervals vs full-video mean; no claimed instantaneous ground truth"
+7,REFERENCE_DOWNLOAD_BLOCKED,,,,,,,,,,

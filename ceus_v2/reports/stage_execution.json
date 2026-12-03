@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "preflight",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.12985873222351074
+  },
+  {
+    "stage": "acquire",
+    "status": "EXECUTED",
+    "seconds": 6.355849504470825
+  },
+  {
+    "stage": "audit",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.10635828971862793
+  },
+  {
+    "stage": "vision",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.16704249382019043
+  },
+  {
+    "stage": "hydrodynamics",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.6386821269989014
+  },
+  {
+    "stage": "fusion",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.35512590408325195
+  },
+  {
+    "stage": "mobile",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.2484726905822754
+  },
+  {
+    "stage": "figures",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.18010544776916504
+  },
+  {
+    "stage": "manuscript",
+    "status": "CACHED_HASH_VERIFIED",
+    "seconds": 0.1397559642791748
+  }
+]

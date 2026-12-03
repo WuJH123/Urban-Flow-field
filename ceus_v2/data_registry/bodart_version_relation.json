@@ -1,0 +1,10 @@
+{
+  "requested_record": "6257391",
+  "resolved_record": 6956608,
+  "concept_doi": "10.5281/zenodo.6257391",
+  "version": "3",
+  "same_files": true,
+  "license": {
+    "id": "cc-by-4.0"
+  }
+}

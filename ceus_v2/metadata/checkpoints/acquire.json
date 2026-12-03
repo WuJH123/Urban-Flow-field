@@ -1,0 +1,23 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "acquire",
+  "files": [
+    {
+      "path": "data_registry/citation_verification.csv",
+      "bytes": 1947,
+      "sha256": "6fa9947ed69262c42765e05174b4d5285f84a8a78c2f828f793ca0c713bcb8f6"
+    },
+    {
+      "path": "data_registry/new_raw_files.csv",
+      "bytes": 6868,
+      "sha256": "bd7614da4d5cc8df3d7b9dff3cde50ad215bc9d375ee56eef2cf049c7d8daf86"
+    },
+    {
+      "path": "data_registry/usgs_files.csv",
+      "bytes": 12498,
+      "sha256": "257ccdc3709aee9ab5a68ea4537929a585d06da8bd4ea4ae15ad517ad032db0b"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

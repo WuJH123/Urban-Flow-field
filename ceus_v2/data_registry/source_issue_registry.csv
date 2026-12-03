@@ -1,0 +1,2 @@
+﻿dataset,file,row,issue,reported_delta_pct,recomputed_delta_pct,action
+USGS_IVY,IVyTools_VGC2020_discharge_summary.csv,GDH5,reported Delta_Q_pct sign conflicts with published Q_IVy and Q_ref values,-6.1,6.142131979695436,retain both; do not silently repair source; no reference-based tuning

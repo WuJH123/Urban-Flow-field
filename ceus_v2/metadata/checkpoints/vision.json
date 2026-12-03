@@ -1,0 +1,48 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "vision",
+  "files": [
+    {
+      "path": "data_processed/tweed_I_pixel_motion.parquet",
+      "bytes": 181337,
+      "sha256": "e843b1dc9f14ee5eb81366968fa5543a9354019b63e8897857a72aab5258a5a0"
+    },
+    {
+      "path": "data_processed/vgc_visual_pairs.parquet",
+      "bytes": 14841,
+      "sha256": "696970334682e1923dd7e334fd4920e601a25cc9c2791ad9888e33fea74fa8b5"
+    },
+    {
+      "path": "experiments/vision/VGC2_Farneback_arrays.npz",
+      "bytes": 9444,
+      "sha256": "cc79ddaf9d619dc75caac1be28841a62e5515716741d4e429ddd5b6b0a3ad37f"
+    },
+    {
+      "path": "experiments/vision/VGC2_NCC_arrays.npz",
+      "bytes": 8516,
+      "sha256": "b57b8893dbc6db18597fcb1c7742acfff928f6238e896733918fe4f83bdc7edb"
+    },
+    {
+      "path": "experiments/vision/VGC4_Farneback_arrays.npz",
+      "bytes": 6756,
+      "sha256": "a497539364dd55e339bef61ccb0443792049fbbd811cc5e6d328a89b5275d00b"
+    },
+    {
+      "path": "experiments/vision/VGC4_NCC_arrays.npz",
+      "bytes": 6948,
+      "sha256": "8999be264a81aca6762a02e51146ca4c676c8cbd2b52aed5b41d7ef7dd858690"
+    },
+    {
+      "path": "tables/vgc_visual_metrics.csv",
+      "bytes": 555,
+      "sha256": "2d7ff078a341cf0300cc2c7bf96838e847516c84987123f649adb03c8d6f4973"
+    },
+    {
+      "path": "validation/tweed_pixel_motion_audit.json",
+      "bytes": 675,
+      "sha256": "cf49e40d489986cb05bc7c7730ce7044dbaa13c267588794b107a5993650d830"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

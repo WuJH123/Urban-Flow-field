@@ -1,0 +1,358 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "fusion",
+  "files": [
+    {
+      "path": "experiments/fusion/CEUS_H06_ALL_H.npz",
+      "bytes": 25013,
+      "sha256": "3de90b08edc151e2e0dbf37eef785d534594f916f742e1d0087c2a39c533bed1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ALL_input.parquet",
+      "bytes": 31710,
+      "sha256": "be39ca84b6776e8446d8cff28e29d1e6708709e1d6ba655267f8ba2b5749bc7e"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ALL_predictions.npz",
+      "bytes": 1095476,
+      "sha256": "9f3e4f0685f0473095388ddde07cd23ab0894f839143a3cf4e818646d04bbf46"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ALL_target.npz",
+      "bytes": 116546,
+      "sha256": "3b3a086c61a7f9adc5f7631741fbe9a1e3b26a5b5ca9ac802ee6daae172df9dd"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ASYNC_H.npz",
+      "bytes": 9482,
+      "sha256": "077740cc8318a076d949940243dc2e3a61ac580c973987e04d865984c53c03a0"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ASYNC_input.parquet",
+      "bytes": 18583,
+      "sha256": "a73cd2f2bd22081c603a3f594f695c6394db08d69692f1fecb9bcd85cbb9d176"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ASYNC_predictions.npz",
+      "bytes": 206423,
+      "sha256": "a09825d19ed04643db65e6f30761096d7eaecca2488ef43a507f2d303095f8a3"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_ASYNC_target.npz",
+      "bytes": 116546,
+      "sha256": "3b3a086c61a7f9adc5f7631741fbe9a1e3b26a5b5ca9ac802ee6daae172df9dd"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_div0.1.npz",
+      "bytes": 154898,
+      "sha256": "5387e49c544d4597c624b1d3b3d18f36754e7647a1f54f38eadca81d830dd3f8"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_div0.npz",
+      "bytes": 152353,
+      "sha256": "129a8e7fd87bae2e0165b6f3eef7b325a32ae2871153ab9e1c39c4706cc17c76"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_div1.npz",
+      "bytes": 154895,
+      "sha256": "3cf898aad6777ea34bf511cc83c1c509ec2068f15416da3bb06759b016d16a1d"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_FIXED_H.npz",
+      "bytes": 21506,
+      "sha256": "120519622486553cf139a35e8f0917357490cc9d775c6c050dedacb461269065"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_FIXED_input.parquet",
+      "bytes": 27850,
+      "sha256": "dc96517261ca5792105a1ec7a295873f8b6ee06e4521375d2e280b7bb153f9bb"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_FIXED_predictions.npz",
+      "bytes": 207433,
+      "sha256": "48f34997ac820b7523e71857e0edfca6e7f38826eb493969bc2622a704c256c1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_FIXED_target.npz",
+      "bytes": 116546,
+      "sha256": "3b3a086c61a7f9adc5f7631741fbe9a1e3b26a5b5ca9ac802ee6daae172df9dd"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_LOW_QUALITY_H.npz",
+      "bytes": 12799,
+      "sha256": "7b8e19f612f29a82e070c94ef5099ec0d179e133d560bddf40a5834ad5679c5c"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_LOW_QUALITY_input.parquet",
+      "bytes": 22429,
+      "sha256": "abcaf32e26126d1431f9d21d790df0421d431be5b8553f502a08dcc00c0c0427"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_LOW_QUALITY_predictions.npz",
+      "bytes": 207891,
+      "sha256": "e8ec27f9d0cd7ec32ad709800c2b746f4ba0bda48784e5e0a70c3b41f5ba38f8"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_LOW_QUALITY_target.npz",
+      "bytes": 116546,
+      "sha256": "3b3a086c61a7f9adc5f7631741fbe9a1e3b26a5b5ca9ac802ee6daae172df9dd"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_operational_proxy.npz",
+      "bytes": 268013,
+      "sha256": "8024752391b1e293537b8378faab919d90630939249c41019d052f269ddba7e1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_operational_proxy_input.parquet",
+      "bytes": 37307,
+      "sha256": "5552b578e3c1ba55ef6eab3f3964804a01faeb456dddecf2ee43d81d9458f4f5"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_REVISIT_H.npz",
+      "bytes": 21704,
+      "sha256": "97b8aea604e24382886a14f2fc08b72d5d7612c424d2c4a066ea6749d14c40fd"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_REVISIT_input.parquet",
+      "bytes": 27857,
+      "sha256": "3bc73a58d285b84032bf7c583641ad9e0553563098ba273acad8f0af871fcda8"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_REVISIT_predictions.npz",
+      "bytes": 207632,
+      "sha256": "37f14e97fdac09a4daed7a40c0256f89942d996e5478538aa33274813684e0d0"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_REVISIT_target.npz",
+      "bytes": 116546,
+      "sha256": "3b3a086c61a7f9adc5f7631741fbe9a1e3b26a5b5ca9ac802ee6daae172df9dd"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_SPATIAL_BLOCK_H_train.npz",
+      "bytes": 18906,
+      "sha256": "96d5170cd130d0298e5652e94fcdebfb9a8ae494819562b26bc359c88dd06bc5"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_SPATIAL_BLOCK_holdout.npz",
+      "bytes": 582775,
+      "sha256": "304d6f9b7d56123b600e65100cb754d40a581059a1af66708282af7b5b74333a"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_SPATIAL_BLOCK_input.parquet",
+      "bytes": 26847,
+      "sha256": "1cc94f422b52775e304fcb5057341cd81bf8ef0b55b64bc964a15feab3c407ae"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_TEMPORAL_BLOCK_H_train.npz",
+      "bytes": 16858,
+      "sha256": "cf3c209cd0d866dbd4e259ff9709f361e1b17e49511563676018132ca8a89350"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_TEMPORAL_BLOCK_holdout.npz",
+      "bytes": 600821,
+      "sha256": "cb85ffa3389329e30e404a064787ca04c758aaa181ef245c4b6da4085867a6c7"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_TEMPORAL_BLOCK_input.parquet",
+      "bytes": 25156,
+      "sha256": "93fe3c4fd47b558d579dc16ca7cfaf6cdd5b3f003b7baa6d1a39508b0b51027d"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_time_POINT_SNAPPING.npz",
+      "bytes": 214812,
+      "sha256": "02a0b127d0067662380a49913f586a622c622d07575a5bc43b1e02e3d6fa964f"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_time_SYNCHRONOUS_COLLAPSE.npz",
+      "bytes": 182242,
+      "sha256": "c074b8777119af510f3d566e79fd4ad907048e222254a3175f903d960829fbb5"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H06_time_TRUE_INTERVAL.npz",
+      "bytes": 214485,
+      "sha256": "535cc9a8076691fbd17f40c9e4fe1fb7f658c58479334f794b7a211da7f94210"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ALL_H.npz",
+      "bytes": 26268,
+      "sha256": "1d6e93ce529558a7ec89809dbf62d261347cb52af5c2039acd59d29831f931e6"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ALL_input.parquet",
+      "bytes": 32508,
+      "sha256": "db10a0c5c8e1cf847a490d086b8fd1561879b7bcb01c999046d9c07ba8e4700f"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ALL_predictions.npz",
+      "bytes": 1111712,
+      "sha256": "ef4ace2a991aa2306f2a86da0dbfb2dd22de7cdc1b1a43a0720af7e8febfc92a"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ALL_target.npz",
+      "bytes": 114190,
+      "sha256": "662a506c9a2059ae8a3f3a56c3abde25fe0b2c7e226a18730b0abb5b4f68d1c1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ASYNC_H.npz",
+      "bytes": 10838,
+      "sha256": "5816c0cb569c77893f153818b3d4fe9ac454eb991accc160f505d65b1fde6c0a"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ASYNC_input.parquet",
+      "bytes": 19685,
+      "sha256": "cd8e70aea229b3005e2ade852a1974eecef7d6104f88ddd8f4ddfa74e933d426"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ASYNC_predictions.npz",
+      "bytes": 209085,
+      "sha256": "16750c4a324f5be8dfbe3d74a79a8978e00481dae1dc089d4a5d5ee00b646a60"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_ASYNC_target.npz",
+      "bytes": 114190,
+      "sha256": "662a506c9a2059ae8a3f3a56c3abde25fe0b2c7e226a18730b0abb5b4f68d1c1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_div0.1.npz",
+      "bytes": 158211,
+      "sha256": "3dcec6b403bc99168c60258edc106e34aced833bbca97c532d9d7b63545dcfb7"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_div0.npz",
+      "bytes": 156776,
+      "sha256": "463cd2db1dd8327d66465455fcfc1d93f3359294023dd428282d428fdfd8e9c8"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_div1.npz",
+      "bytes": 158191,
+      "sha256": "bf2dddc8ac4ea16240cbdbdf741ec4a4bf9b26591f2d6885c4061c999949b939"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_FIXED_H.npz",
+      "bytes": 20072,
+      "sha256": "6f20c43d5e7418ffa7987f0f7c07b8d76a1b7d81b8ac69bd0b93ab7297fadc49"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_FIXED_input.parquet",
+      "bytes": 26721,
+      "sha256": "d69ccbcc2445f0b1a323308ce31493fd1f3f6c43f3532e6da9cc969b5614f532"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_FIXED_predictions.npz",
+      "bytes": 210517,
+      "sha256": "3809574b457769c0d9bd37a1b8c6f640fa52e3a82746d2aa134cae689c69b8be"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_FIXED_target.npz",
+      "bytes": 114190,
+      "sha256": "662a506c9a2059ae8a3f3a56c3abde25fe0b2c7e226a18730b0abb5b4f68d1c1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_LOW_QUALITY_H.npz",
+      "bytes": 8262,
+      "sha256": "db7e15a8a0a3642f4ab9322f3518e68205d9834499e105679667d1f21da01225"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_LOW_QUALITY_input.parquet",
+      "bytes": 18936,
+      "sha256": "ab9b9be5fc551da540a61eb102aa7b193554a599a2cf0d6411a01fd390343407"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_LOW_QUALITY_predictions.npz",
+      "bytes": 212017,
+      "sha256": "8889ff50f75e952a35fede178ee2d0256cbb54d8628c57957263d93eedcab420"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_LOW_QUALITY_target.npz",
+      "bytes": 114190,
+      "sha256": "662a506c9a2059ae8a3f3a56c3abde25fe0b2c7e226a18730b0abb5b4f68d1c1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_operational_proxy.npz",
+      "bytes": 270453,
+      "sha256": "2fddc3640cc4e1ab4092abca3a5344129c84848b7cfe83d5f153d36a4cf0c64a"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_operational_proxy_input.parquet",
+      "bytes": 37042,
+      "sha256": "e10ab487b12b9ce146ef092dc6a1679782bdf33d19c8e5a8dc7128942ac35091"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_REVISIT_H.npz",
+      "bytes": 20063,
+      "sha256": "c8306fc20cc2eb152949d546e01a603fd985b409aa0639940374dfc11ff937b0"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_REVISIT_input.parquet",
+      "bytes": 26769,
+      "sha256": "d457e5cf01df28dc0d324ee18a6087cbfec99d4798bf034aec38fc2892811d53"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_REVISIT_predictions.npz",
+      "bytes": 210582,
+      "sha256": "b75b5f8887c68716b9bb93559f85d019c4a25a4191c27993de4d13ec5a2ac9af"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_REVISIT_target.npz",
+      "bytes": 114190,
+      "sha256": "662a506c9a2059ae8a3f3a56c3abde25fe0b2c7e226a18730b0abb5b4f68d1c1"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_SPATIAL_BLOCK_H_train.npz",
+      "bytes": 20573,
+      "sha256": "8974433c912d998fba4c0e611464889031c95f6b2e09c7e6a4744359733e7362"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_SPATIAL_BLOCK_holdout.npz",
+      "bytes": 590925,
+      "sha256": "761f8eac4d577fc2002cd6a249c3f4db6899e3135be3c123a15ff7390676df71"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_SPATIAL_BLOCK_input.parquet",
+      "bytes": 28017,
+      "sha256": "3bfe2bdf75ba0a8ec63e88398924bdb1a70d9f9889fa67510e514ed0a0c0be2c"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_TEMPORAL_BLOCK_H_train.npz",
+      "bytes": 19137,
+      "sha256": "2adc30df384687183005e56370e63c57ae99f81d045c16ef496023baeef2b7e2"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_TEMPORAL_BLOCK_holdout.npz",
+      "bytes": 614027,
+      "sha256": "1d652b31704c046b779cfbe211d5569eec3fecc1c59e69c91b1fa89251391bbb"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_TEMPORAL_BLOCK_input.parquet",
+      "bytes": 26701,
+      "sha256": "9c9be7e9d81e3f75846726775d2ab4b41881dacbcdf5f15ed6a4a04d068ed9d7"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_time_POINT_SNAPPING.npz",
+      "bytes": 214304,
+      "sha256": "7c94360d0ca59a99fd49222b46f2cb71877085580703bf703fde2ec83b90fb52"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_time_SYNCHRONOUS_COLLAPSE.npz",
+      "bytes": 196877,
+      "sha256": "dbfe5f48f5abb940c0d9b2f69be1b9c5c6874c54047e003528ae84f180d1065f"
+    },
+    {
+      "path": "experiments/fusion/CEUS_H07_time_TRUE_INTERVAL.npz",
+      "bytes": 215262,
+      "sha256": "f210b69399608238738cb772d3c3f2df9251542a0f1a74329754d29ed9b3d0dc"
+    },
+    {
+      "path": "tables/conditional_physics_ablation.csv",
+      "bytes": 1356,
+      "sha256": "734c86008df3299e9744712348f6d4cf0be88bba67aac4c40cf8ba592cf090da"
+    },
+    {
+      "path": "tables/fusion_metrics.csv",
+      "bytes": 8759,
+      "sha256": "58a77edb5ccc74105d59eb1830c848fa249445af3bd44a1d4b276b4b20259936"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

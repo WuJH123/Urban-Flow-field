@@ -1,0 +1,321 @@
+{
+  "frozen_historical_commit": "df26e186bf7e43d5eda494932d98697cfa4da176",
+  "current_commit": "df26e186bf7e43d5eda494932d98697cfa4da176",
+  "branch": "ceus-v2",
+  "code_input_configuration_hashes": [
+    {
+      "path": "ceus_v2/src/__init__.py",
+      "bytes": 76,
+      "sha256": "d7650548f92bed7bd41e65e16a6ad81fc0a86fbc21b4830d5e69579ee36df447"
+    },
+    {
+      "path": "ceus_v2/src/acquire.py",
+      "bytes": 2653,
+      "sha256": "f9a6ebb0e567b8cd6395f65ed4f6bee70d938981cbc4783a82d64aaf447cb2ba"
+    },
+    {
+      "path": "ceus_v2/src/bfh_model.py",
+      "bytes": 4683,
+      "sha256": "02bec3c1efa134abd902a298af52c24d59ed67f6c17895e70eda24bd69410bc8"
+    },
+    {
+      "path": "ceus_v2/src/bfh_worker.py",
+      "bytes": 2905,
+      "sha256": "4c8933c0d44d22b6ccf3c3ca5625aaa370ad1b35de51d50728d78710723d13b2"
+    },
+    {
+      "path": "ceus_v2/src/checkpoint.py",
+      "bytes": 3401,
+      "sha256": "c832846e17c6c5ec08a5aff604d58bbc6d9bd2771ee1beedebd1ad3ef1f30d75"
+    },
+    {
+      "path": "ceus_v2/src/city_holdout_worker.py",
+      "bytes": 5037,
+      "sha256": "55c178edda31a469e8facbb0ce507b63cf1f025fb74a5a954aa720774694feb2"
+    },
+    {
+      "path": "ceus_v2/src/common.py",
+      "bytes": 2012,
+      "sha256": "6b050762441ca8cf95af2a9154c3ea2bbc1773c186ee9d9def660dba5bf3b6cc"
+    },
+    {
+      "path": "ceus_v2/src/diagnostics.py",
+      "bytes": 3714,
+      "sha256": "e272d020b93d115d822548b53dfc892a9ed085f59ae0c5dcdfb1df6e84862205"
+    },
+    {
+      "path": "ceus_v2/src/download.py",
+      "bytes": 2800,
+      "sha256": "1beeb07e8a6ea2f68a9bff0bcf41626925131495c7c94caa26c76e9a75c9cc68"
+    },
+    {
+      "path": "ceus_v2/src/external.py",
+      "bytes": 7914,
+      "sha256": "4e42bcbca1426344dffeaebba30378411e2e49ec53ab30e799cf53a529521234"
+    },
+    {
+      "path": "ceus_v2/src/extra_sources.py",
+      "bytes": 3485,
+      "sha256": "faa2dfcc976fba295a31b5a68da521ef0bf026b7e4335fb30323fa8e48125fd6"
+    },
+    {
+      "path": "ceus_v2/src/figures.py",
+      "bytes": 10250,
+      "sha256": "46a064024c8e267ecc88b38d9f6d0f41d314c9ccab4e5cef5e4bcf3caea72409"
+    },
+    {
+      "path": "ceus_v2/src/fusion.py",
+      "bytes": 11662,
+      "sha256": "eaf1d039dc8e3c937a6fda24f8c8a1ebe75f7cf8c829d0d98fde03b4928db0e4"
+    },
+    {
+      "path": "ceus_v2/src/holdout.py",
+      "bytes": 4278,
+      "sha256": "f86d17516a5b8395b2a5b7f050ea7c9f653d5e9cb0aeaee9faac05550898f136"
+    },
+    {
+      "path": "ceus_v2/src/hydrodynamics.py",
+      "bytes": 4338,
+      "sha256": "e3eb629398b72779642f8c2b4b1a1eca8fc3795502a10293b62f72d91e30dd04"
+    },
+    {
+      "path": "ceus_v2/src/liege_model.py",
+      "bytes": 3833,
+      "sha256": "ed76613a25f224d1d47f80cc4633d483372f6906d1e3c685c65347843917dd99"
+    },
+    {
+      "path": "ceus_v2/src/liege_worker.py",
+      "bytes": 2933,
+      "sha256": "f0135522468e179989ec21e7aea7dd210f4c2fa99c42a4f6e24debf3adeaddc6"
+    },
+    {
+      "path": "ceus_v2/src/mobile.py",
+      "bytes": 5272,
+      "sha256": "a52f027d27991699e64f019e3f8a78d7d46a33304ef0f80269ad0d2ac2011b61"
+    },
+    {
+      "path": "ceus_v2/src/modes.py",
+      "bytes": 5291,
+      "sha256": "a9b69c90e28bb6746e4149b03371f9ef4eeae6f723ea7d9e79a8c2438161b317"
+    },
+    {
+      "path": "ceus_v2/src/physical_sources.py",
+      "bytes": 3140,
+      "sha256": "dfcf674b7f9ab2ef0541960ad0efd2ae5f19ac5a7d3baa19f8fcf39357159f2e"
+    },
+    {
+      "path": "ceus_v2/src/physics_fusion.py",
+      "bytes": 3303,
+      "sha256": "d5b0fc391d7e82b32f7c3b6833ef10e51a1b6821640326b4cdbbd6896d9555ac"
+    },
+    {
+      "path": "ceus_v2/src/preflight.py",
+      "bytes": 3130,
+      "sha256": "aa2c6b99c0b1d6795e42a5ebbd42a795d899e97d98d7c8bbed9458f9fff9bad4"
+    },
+    {
+      "path": "ceus_v2/src/products.py",
+      "bytes": 8263,
+      "sha256": "73a129696187b9a3e61922e8717808f3194b42bf5beff9b2389104825ceac895"
+    },
+    {
+      "path": "ceus_v2/src/provenance.py",
+      "bytes": 2160,
+      "sha256": "b7d70af5404a3c0d9c2f2135cbe6b51ba60872aef50bd9141170b73da5ceabf6"
+    },
+    {
+      "path": "ceus_v2/src/release.py",
+      "bytes": 5368,
+      "sha256": "581ab0d27bf466df3f6f24ebe91fd0e0b9a15a5eb8fd33d6a689d9d93813e8fc"
+    },
+    {
+      "path": "ceus_v2/src/report.py",
+      "bytes": 34581,
+      "sha256": "7218161f21792eb2d6aa2a83148631af29ecafaeaa664677a7cc5b0143cb28f1"
+    },
+    {
+      "path": "ceus_v2/src/sensitivity.py",
+      "bytes": 1926,
+      "sha256": "d88d2324c59537d713644ba8849968412ef62a044dcc487fa0792c7a68862448"
+    },
+    {
+      "path": "ceus_v2/src/tweed_pixel.py",
+      "bytes": 2425,
+      "sha256": "19c8f73f8704ef809b3679ee279a7ad06896bf321e3b6b5417c218f69f866169"
+    },
+    {
+      "path": "ceus_v2/src/verify_science.py",
+      "bytes": 10142,
+      "sha256": "98470646c2c7a1bf68e80e719f1cf0b079b5a9be4c367606e7f426d6e7509b9e"
+    },
+    {
+      "path": "ceus_v2/src/vision.py",
+      "bytes": 6120,
+      "sha256": "1c3f681155fc52595a9004101d9546f36155ff784221a0a67ea5124cb39ef6d9"
+    },
+    {
+      "path": "ceus_v2/configs/bfh_model_inputs.json",
+      "bytes": 35942,
+      "sha256": "70714e9212b9f15f55b16c4c24f7ca6fed248ff3ff40c1738cabc9fe7407e3c4"
+    },
+    {
+      "path": "ceus_v2/configs/frozen_fusion_model.json",
+      "bytes": 940,
+      "sha256": "5419108fb8c447aade0c5f0abe3e770ff6dee44a9ac7d70de26de495d23594e5"
+    },
+    {
+      "path": "ceus_v2/configs/liege_model_inputs.json",
+      "bytes": 28040,
+      "sha256": "fb96668ebb20c44a38c72a0e2cb64997a3037462ca318d48eed218a9b1834e67"
+    },
+    {
+      "path": "ceus_v2/configs/liege_selected_roughness.json",
+      "bytes": 129,
+      "sha256": "79aad77bd04af81ddff9f70c7a70346028f70ec0c7d5e8386d5b912d02aa4e96"
+    },
+    {
+      "path": "ceus_v2/configs/mechanism_diagnostics.json",
+      "bytes": 1332,
+      "sha256": "70cea634bf308f504438874c86bd0f1eff579cbb259e8f0a8265855ec0e6a46c"
+    },
+    {
+      "path": "ceus_v2/configs/new_hydraulic_holdouts.json",
+      "bytes": 481,
+      "sha256": "f86513ef55b3c8327f2de52097ef3d5ca639f4d64045ff9bf69aad52c97874ed"
+    },
+    {
+      "path": "ceus_v2/configs/protocol.yaml",
+      "bytes": 1873,
+      "sha256": "1f6112b71b10e559fb52f9d42439c29d55e4be788689d0f5ff4a5ae3048e826f"
+    },
+    {
+      "path": "ceus_v2/configs/spatial_temporal_exclusion_protocol.json",
+      "bytes": 417,
+      "sha256": "3a931fd2eb439fb69d64b09eedca1d0f826a2d216774d81602c325419cea5500"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/spatial/model_domain.json",
+      "bytes": 686,
+      "sha256": "8cfe3514e872bb17e858a950788156ad3d63c5d9bc5f46e2115e677ace0d6a58"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/spatial/terrain_samples.npz",
+      "bytes": 10180,
+      "sha256": "0160360852ebf733b9e401ecea92251194554eb6b605605815eac336c5de1246"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/spatial/model_buildings.npz",
+      "bytes": 2818,
+      "sha256": "a9bd3801c16233e231122c14fb5720cda0e5451564cc576ce85ba3f43621b90a"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/transient/domain_geometry.json",
+      "bytes": 5250,
+      "sha256": "4097ceab18d942a5a2238196b3509d7a34c62c3527f966007a2c557ae7687d89"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/transient/C_H04_dx3_dt1_cfl0.9.npz",
+      "bytes": 3299745,
+      "sha256": "37e5257f278927c9397b612c99d7d4491117ca63d6dc1d580e0fe9ae96d37d2b"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/transient/C_H04_BG_dx3_dt1_cfl0.9.npz",
+      "bytes": 3278652,
+      "sha256": "e4bed2dcee8cadb6a8dacd20a6436e979392e3bfb35b38397afb148efbf1a073"
+    },
+    {
+      "path": "city_production_v11/rive_de_gier/motion/image_observations.parquet",
+      "bytes": 1802807,
+      "sha256": "19fbd401f36f7d0733dc6a29ff48202a2beb05cc5083e7b4381c5e2401240006"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_III_1TO1_VELOCITIES.csv",
+      "bytes": 1250,
+      "sha256": "f699f5e5f4d4d4273e1360bdebe34a35ca422b33d9bc27c9ed4df8197cf49363"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_III_ALL_VELOCITIES.csv",
+      "bytes": 7337905,
+      "sha256": "0ea8e19d321acf6a1304fda141f1a7b92e4d7f7cdbe020e47c0feb5ed21bc694"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_III_VELOCITIES_WIDTHS.csv",
+      "bytes": 14777207,
+      "sha256": "8524e519e4203ca4fd4c5cbe0f2637214a3489119975b7697fb6fba31c6bb157"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_II_1TO1_VELOCITIES.csv",
+      "bytes": 1273,
+      "sha256": "c33d552fccb79f255ce5994d90a41472f85b89fc42b22ea601e5491b0fc6229e"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_II_ALL_VELOCITIES.csv",
+      "bytes": 6625409,
+      "sha256": "6fdb8522057b3cd7262433ad7e71a81ad1cac488fc6e22a70983474c09f6f6a3"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_II_VELOCITIES_WIDTHS.csv",
+      "bytes": 7945283,
+      "sha256": "efa8aae52467934dd0adc7ddf7d6f9e01d8cf4942e651c8a33339d2fea8fedf5"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_IV_1TO1_VELOCITIES.csv",
+      "bytes": 1592,
+      "sha256": "e4c7cf819248d2eb1fcc2243b287bb98abe79d7ba03117549d8bcf6a80c31afc"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_IV_1TO1_VELOCITIES1.csv",
+      "bytes": 1592,
+      "sha256": "e4c7cf819248d2eb1fcc2243b287bb98abe79d7ba03117549d8bcf6a80c31afc"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_IV_ALL_VELOCITIES.csv",
+      "bytes": 8639998,
+      "sha256": "6cad2bcab2a6a4bd69d05041c57e98f954ba38403bb60e7fc15cdf6f0300ae41"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_IV_VELOCITIES_WIDTHS.csv",
+      "bytes": 60667,
+      "sha256": "b94bbe653963494841566f900f6f7c3dec96b186ec9aed1aaf73094c6e1629e8"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_I_1TO1_VELOCITIES.csv",
+      "bytes": 1150,
+      "sha256": "ed19f4eee850fdd5801bb2a44a510c1dfd591a1f0a3d919ea678f14f2d4cd05c"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_I_ALL_VELOCITIES.csv",
+      "bytes": 7138433,
+      "sha256": "31be386a99346c6c16f67141e100bc5dba4e0eab2b2944358b0ee276cdca082b"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_I_VELOCITIES_WIDTHS.csv",
+      "bytes": 14164540,
+      "sha256": "0ad11ad1a623a4ce0a4354f0da235cf05cd264aa796a20908b576457e7786815"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_V_1TO1_VELOCITIES.csv",
+      "bytes": 1500,
+      "sha256": "1f3673f62f2f25fef5c8703f68a5dd9b2b5491d547eeda089cac46b85d822235"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_V_ALL_VELOCITIES.csv",
+      "bytes": 9184294,
+      "sha256": "cb9f051818b0296d09f633087ad5108470cb32f5fe6674cd8a724855ea54a5f6"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Survey_V_VELOCITIES_WIDTHS.csv",
+      "bytes": 24868076,
+      "sha256": "ff037d7f1a8a9c51266878480a0f9d1dac2174550cc276afba13b42e42e654d1"
+    },
+    {
+      "path": "ceus_v2\\data_cache\\River_Tweed\\Tweed_nadir_scale.MP4",
+      "bytes": 48432368,
+      "sha256": "8c699330881b0a5478da5556d27060acf620e98b5146ebe74de3a6f3574805a6"
+    }
+  ],
+  "raw_repository_checksums": "data_registry/new_raw_files.csv",
+  "historical_manifest_sha256": "f8f12443e2e60041c988029c51d0aeccb6bde48086f962fdac10f2b26b340984",
+  "raw_sources": "data_registry/source_evidence_registry.csv",
+  "scientific_scope": "Primary image tests and post-primary oracle capacity controls explicitly separated"
+}

@@ -1,0 +1,7 @@
+﻿product,level,allowed,excluded
+Tweed author-paired statistics,source reference diagnostic,survey-grouped external audit,frame-level dense synchronized truth
+Tweed I raw pixel motion,V0,pixel motion/time diagnostics,metric water speed without scale/motion/water certification
+VGC2/4 local estimates,V1,limited-support external visual comparison,STIV as independent instrument velocity truth
+Liège/BFH h/Q reference pairs,independent instrument comparison,source-matched layout/history evaluation with assumptions,surface PIV equals depth average
+Rive new image observations,synthetic map-assisted proxy,negative results and algorithm regression,real mobile urban velocity validation
+Oracle operator capacity,controlled numerical diagnostic,known-noise coverage/revisit analysis,operational mobile benefit

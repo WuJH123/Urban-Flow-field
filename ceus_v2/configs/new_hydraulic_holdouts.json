@@ -1,0 +1,12 @@
+{
+  "frozen_before_run": true,
+  "source_worker_sha256": "ef6cb4e8451d0b9deb3d4c566506ebc2ceb708e118055fa68d685ba1674549ec",
+  "derived_worker_sha256": "55c178edda31a469e8facbb0ce507b63cf1f025fb74a5a954aa720774694feb2",
+  "model": "actual IGN terrain/footprints, synthetic stage forcing",
+  "new_cases": [
+    "CEUS_H06 double pulse",
+    "CEUS_H07 narrow pulse"
+  ],
+  "background": "forcing amplitude0.8, friction0.04 vs0.03",
+  "not_real_event_reconstruction": true
+}

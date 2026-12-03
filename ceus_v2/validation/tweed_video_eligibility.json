@@ -1,0 +1,15 @@
+{
+  "file": "ceus_v2\\data_cache\\River_Tweed\\Tweed_nadir_scale.MP4",
+  "bytes": 48432368,
+  "sha256": "8c699330881b0a5478da5556d27060acf620e98b5146ebe74de3a6f3574805a6",
+  "frames": 1160.0,
+  "nominal_fps": 30.025864143480273,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "status": "V0_PIXEL_MOTION_ELIGIBLE",
+  "metric_velocity": "BLOCKED until pixel endpoints of 1.130m scale tripod or source orthorectification established",
+  "source_scale_object_m": 1.13,
+  "scale_not_inferred_from_instrument_velocity": true
+}

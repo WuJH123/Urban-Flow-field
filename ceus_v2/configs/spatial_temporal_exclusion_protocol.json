@@ -1,0 +1,8 @@
+{
+  "status": "EXPOSED_POST_PRIMARY_DIAGNOSTIC",
+  "spatial_block": "x>=40m,y>=25m in fixed local domain",
+  "temporal_block": "70<=t<=100s",
+  "removal": "remove observation if any positive operator weight touches excluded state support",
+  "training": "parameters remain C_H04 only",
+  "evaluation": "independent numerical reference, target already exposed by primary whole-domain test; no new blind claim"
+}

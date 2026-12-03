@@ -1,0 +1,8 @@
+{
+  "primary_hypothesis": "unchanged original image MAP_ASSISTED tests",
+  "operational_proxy": "post-primary image-segmentation sensitivity, not new independent test",
+  "proxy_segmentation": "render colors from compressed first image; no reference water mask input",
+  "initial_map": "still supplied exact synthetic correspondence; not field-operative pose initialization",
+  "oracle": "capacity upper-control only; not an operational observation",
+  "comparability": "different evidence/inputs; not a common-support algorithm ranking"
+}

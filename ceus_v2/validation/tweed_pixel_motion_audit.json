@@ -1,0 +1,18 @@
+{
+  "source_sha256": "8c699330881b0a5478da5556d27060acf620e98b5146ebe74de3a6f3574805a6",
+  "frames": 151,
+  "decoded_intervals": 150,
+  "decoded_span_s": 5.0,
+  "motion_t_start_s": 0.0,
+  "motion_t_end_s": 4.933359375,
+  "unused_decoded_tail_s": 0.06664062499999979,
+  "frame_dt_min_s": 0.03328124999999993,
+  "frame_dt_max_s": 0.033359375000000746,
+  "vectors": 4662,
+  "valid_vectors": 3758,
+  "time_basis": "actual decoded frame PTS * time_base",
+  "certification": "V0",
+  "metric_scale": "not inferred from current-meter reference",
+  "camera_motion_separation": "not certified; no physical velocity claim",
+  "water_mask": "not verified; rectangular analysis support"
+}

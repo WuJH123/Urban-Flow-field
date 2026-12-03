@@ -1,0 +1,58 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "manuscript",
+  "files": [
+    {
+      "path": "manuscript/CEUS_v2_manuscript_draft.md",
+      "bytes": 21232,
+      "sha256": "89147018b3a2f4333c48ed807f0a1a516e688aeff29bc02babeea302ce1137e0"
+    },
+    {
+      "path": "manuscript/Table_1_sources.csv",
+      "bytes": 1044,
+      "sha256": "6341297a98e4993b4bac08005625ea0a9167a4b6139b321127cfc6ca164adb89"
+    },
+    {
+      "path": "manuscript/Table_2_external_quality.csv",
+      "bytes": 3459,
+      "sha256": "92e3faa571c265751600d6cec7dbd4ce286bf8e715f4fcccbe0a626d7eadc0e2"
+    },
+    {
+      "path": "manuscript/Table_3_baselines.csv",
+      "bytes": 8759,
+      "sha256": "58a77edb5ccc74105d59eb1830c848fa249445af3bd44a1d4b276b4b20259936"
+    },
+    {
+      "path": "manuscript/Table_4_hydraulic_validation.csv",
+      "bytes": 5898,
+      "sha256": "9836596f27a799104539c5d42e9ec475c14518e6c2edde92b2b18a41cc8650b9"
+    },
+    {
+      "path": "manuscript/Table_5_ablation.csv",
+      "bytes": 1356,
+      "sha256": "734c86008df3299e9744712348f6d4cf0be88bba67aac4c40cf8ba592cf090da"
+    },
+    {
+      "path": "manuscript/Table_6_group_statistics.csv",
+      "bytes": 1875,
+      "sha256": "c8cb003b961eb2081398d4088480d987d8fd588d757d6583821089b8cc9dd463"
+    },
+    {
+      "path": "manuscript/Table_7_uncertainty.csv",
+      "bytes": 1055,
+      "sha256": "f63e22817c43e4576e5a7deb5fb2ef8578de640c631ababa838544452d7d5942"
+    },
+    {
+      "path": "manuscript/Table_8_failures.csv",
+      "bytes": 650,
+      "sha256": "c27547e3305d4eb59174eca31a441a9b10cc3315da2a457fdc27a6a6de8599ff"
+    },
+    {
+      "path": "reports/CEUS_v2_final_scientific_acceptance_zh.md",
+      "bytes": 8875,
+      "sha256": "211cce44ef923a9225f075fae24a70b60c0eb81fb7ccfb2ca4c87f8318774a75"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

@@ -1,0 +1,27 @@
+{
+  "records": 129967,
+  "fields": [
+    "dataset_id",
+    "event_id",
+    "frame_id",
+    "t_start",
+    "t_end",
+    "x",
+    "y",
+    "u",
+    "v",
+    "speed",
+    "velocity_type",
+    "spatial_footprint",
+    "scale_source",
+    "quality",
+    "uncertainty",
+    "reference_id",
+    "validity_flag",
+    "reason_code"
+  ],
+  "missing_policy": "nullable; scalar speeds are not fabricated u/v components",
+  "coordinate_systems": "kept source-specific, not an EPSG-unified global point cloud",
+  "time_unknown": "Tweed author tables have no frame interval; cannot become instantaneous visual-velocity records",
+  "new_manual_annotations": 0
+}

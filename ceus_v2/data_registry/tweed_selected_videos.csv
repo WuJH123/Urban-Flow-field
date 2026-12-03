@@ -1,0 +1,4 @@
+﻿file_name,bytes,sha256,local_path,source_url,status,reason
+Tweed_nadir_scale.MP4,48432368,8c699330881b0a5478da5556d27060acf620e98b5146ebe74de3a6f3574805a6,E:\城市流量场重建\ceus_v2\data_cache\River_Tweed\Tweed_nadir_scale.MP4,https://catalogue.ceh.ac.uk/datastore/eidchub/c5563ca5-60b9-475b-a4a4-c2d6209674ea/Tweed_I_video/Tweed_nadir_scale.MP4,BROWSER_DOWNLOADED_DECODED,"smallest SurveyI nadir recording; source scale object known, metric pixel mapping unresolved"
+Tweed_floor.MOV,134789903,,,https://catalogue.ceh.ac.uk/datastore/eidchub/c5563ca5-60b9-475b-a4a4-c2d6209674ea/Tweed_I_video/Tweed_floor.MOV,OPTIONAL_NOT_DOWNLOADED,source paired comparison candidate after corresponding GCP image coordinates are available
+Tweed_height.MOV,119462419,,,https://catalogue.ceh.ac.uk/datastore/eidchub/c5563ca5-60b9-475b-a4a4-c2d6209674ea/Tweed_I_video/Tweed_height.MOV,OPTIONAL_NOT_DOWNLOADED,elevated-GCP geometry bias challenge; not a high-quality truth source

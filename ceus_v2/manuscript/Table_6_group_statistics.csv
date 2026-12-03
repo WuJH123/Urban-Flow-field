@@ -1,0 +1,10 @@
+﻿software,condition,independent_surveys,raw_survey_mean_MAE_m_s,LOSO_survey_mean_MAE_m_s,paired_MAE_reduction_m_s,group_bootstrap_p025,group_bootstrap_p975,interpretation
+FUDAA,nadir_scale,4,0.2813909082607143,0.3126828629821429,-0.03129195472142858,-0.10950623947857147,0.046922330035714305,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+FUDAA,oblique_floor,4,0.31385867617857144,0.2979458209214286,0.015912855257142866,-0.22203527999999997,0.16214252097142862,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+FUDAA,oblique_height,5,0.4391502118366667,0.3408796342433333,0.09827057759333335,-0.12042260741999997,0.21851276739999997,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+KLT,nadir_scale,5,0.2941602873527778,0.26795183075277773,0.026208456600000048,-0.06651886389999999,0.1189357771000001,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+KLT,oblique_floor,4,0.2731485861770834,0.29174870665625,-0.018600120479166662,-0.08300648081250003,0.022509585000000026,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+KLT,oblique_height,5,0.1719768310956349,0.17286279940515875,-0.0008859683095238213,-0.0018739066000000137,-4.7513242857150084e-05,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+STIV,nadir_scale,5,0.1652441474225275,0.15800575869154457,0.00723838873098292,-0.015268227745940176,0.02538359365000003,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+STIV,oblique_floor,5,0.2397764365395238,0.2857216116569841,-0.04594517511746032,-0.05599481197777778,-0.03589553825714285,"descriptive five-survey uncertainty, no pixel pseudo-replication"
+STIV,oblique_height,5,0.26443369609496337,0.24082522627402314,0.02360846982094019,-0.08635111184230768,0.11235756655726499,"descriptive five-survey uncertainty, no pixel pseudo-replication"

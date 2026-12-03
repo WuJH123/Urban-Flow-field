@@ -13,3 +13,11 @@ pilot_v01/
 /.venv-hydro-v1/
 /city_production_v11/
 /.venv-city-v11/
+/ceus_v2/data_cache/
+/ceus_v2/data_processed/
+/ceus_v2/experiments/
+/ceus_v2/figures/
+/ceus_v2/release/
+/ceus_v2/logs/
+/ceus_v2/metadata/historical_sha256_manifest.json
+/ceus_v2/reports/git_sync.json

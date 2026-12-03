@@ -1,0 +1,14 @@
+{
+  "algorithm": "Gaussian residual MAP with heteroscedastic diagonal R and shared clip latent offsets, static-map graph space/time precision",
+  "spatial_operator": "four inverse-distance coarse nodes, barriers enforced; footprint approximation, not exact IA integral",
+  "time_operator": "exact integration of piecewise-linear state over recorded frame interval",
+  "reference_wet_in_fusion": false,
+  "physical_divergence_penalty": "NOT_IMPLEMENTED: residual graph is not mass-conservation",
+  "real_world_gain": "not established by synthetic tests",
+  "online_prediction": "not claimed; offline asynchronous smoothing",
+  "independent_test": [
+    "CEUS_H06",
+    "CEUS_H07"
+  ],
+  "regression_only": "C_H05"
+}

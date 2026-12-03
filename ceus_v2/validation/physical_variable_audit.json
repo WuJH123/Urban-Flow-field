@@ -1,0 +1,9 @@
+{
+  "liege_Q_conversion": "m3/hour divided by3600; never assume L/s",
+  "liege_surface_reference": "visual time-mean; not independent depth-averaged speed",
+  "bfh_Q": "L/s divided by1000",
+  "bfh_depth": "mm divided by1000",
+  "bfh_surface": "PIV ensemble time windows, not depth-average",
+  "geometry_status": "reconstruct dimensions and gauge positions from primary figures before quantitative solver pairing",
+  "no_universal_alpha": true
+}

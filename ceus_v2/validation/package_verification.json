@@ -1,0 +1,13 @@
+{
+  "zip_file": "E:\\城市流量场重建\\ceus_v2\\release\\HydroFlow-CEUS-v2.0-local-scientific-evidence.zip",
+  "bytes": 71593198,
+  "sha256": "1aa60b05c701d09b66adc9904718c67b2ae4d84ff748a17c5ceffe01b9ce9906",
+  "files": 344,
+  "hash_failures": [],
+  "isolated_returncode": 0,
+  "isolated_stdout": "INDEPENDENT_VERIFY True 267 GAIN_NOT_ESTABLISHED\n",
+  "isolated_stderr": "",
+  "independent_of_original_cwd": true,
+  "package_scope": "numeric acceptance, not full raw video archive",
+  "success": true
+}

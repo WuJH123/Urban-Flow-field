@@ -1,0 +1,33 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "audit",
+  "files": [
+    {
+      "path": "data_processed/tweed_reference_pairs.parquet",
+      "bytes": 15756,
+      "sha256": "7d74d1c173b91160a1c984a2d3a4678862ecc284592ce5695b81edf3c126832a"
+    },
+    {
+      "path": "tables/bfh_hydrograph_audit.csv",
+      "bytes": 4332,
+      "sha256": "ac6e7f25dfb6d5d798ee906165d695ecabc6388e9a5b67b0f8a1b50ad2b45898"
+    },
+    {
+      "path": "tables/fagour_profile_alpha.csv",
+      "bytes": 19380,
+      "sha256": "f60eebe3d3b688fc417b0e45ac65008e380f9ca48c02ebe028209437d59f953a"
+    },
+    {
+      "path": "tables/liege_instrument_summary.csv",
+      "bytes": 3539,
+      "sha256": "8b891e63118e99e4e0f6ccfbbafef7ac68a3219db37482a96ef876e7caf51217"
+    },
+    {
+      "path": "tables/tweed_survey_metrics.csv",
+      "bytes": 3459,
+      "sha256": "92e3faa571c265751600d6cec7dbd4ce286bf8e715f4fcccbe0a626d7eadc0e2"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

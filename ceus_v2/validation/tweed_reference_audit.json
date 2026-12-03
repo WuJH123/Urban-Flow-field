@@ -1,0 +1,17 @@
+{
+  "status": "PASS_LIMITED",
+  "surveys": 5,
+  "paired_visual_records": 302,
+  "unique_meter_positions": 50,
+  "duplicate_IV_identical": true,
+  "support_document": "supporting_docs/supporting-documents/data_summary.docx",
+  "source_filter": "WIDTHS remove negative and >1.25m/s; ALL retains unfiltered values",
+  "reference_limits": [
+    "current meter within 5cm, not exact surface",
+    "videos within 10 minutes; not synchronous frame truth",
+    "author assumes width correspondence; spatial support uncertain",
+    "raw software outputs correlated within survey"
+  ],
+  "independence_unit": "survey",
+  "correction": "LOS survey bias, no held-out survey in fit"
+}

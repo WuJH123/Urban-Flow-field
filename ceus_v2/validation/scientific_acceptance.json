@@ -1,0 +1,79 @@
+{
+  "engineering_integrity": true,
+  "checks": 267,
+  "failed_checks": [],
+  "scientific_status": "GAIN_NOT_ESTABLISHED",
+  "publication_readiness": "NOT_SUBMISSION_READY",
+  "real_mobile_gain_certified": false,
+  "gates": [
+    {
+      "gate": "G0",
+      "status": "PASS_LIMITED",
+      "evidence": "Repository metadata/licenses and file hashes recorded; partial USGS file access; sources keep original license"
+    },
+    {
+      "gate": "G1",
+      "status": "PASS_LIMITED",
+      "evidence": "Metric image intervals are decoded; Tweed author tables lack frame-level timing and remain source statistics"
+    },
+    {
+      "gate": "G2",
+      "status": "PASS_LIMITED",
+      "evidence": "Tweed 302 paired estimates / 5 surveys; spatial and acquisition mismatch retained; VGC external STIV is B visual"
+    },
+    {
+      "gate": "G3",
+      "status": "PASS_LIMITED",
+      "evidence": "Actual Liège/BFH geometries and h/Q comparisons; numerical sensitivity and initial/boundary/gate assumptions remain"
+    },
+    {
+      "gate": "G4",
+      "status": "PASS_LIMITED",
+      "evidence": "Fagour conditional vertical integration; no universal real surface/depth-average conversion"
+    },
+    {
+      "gate": "G5",
+      "status": "PASS_LIMITED",
+      "evidence": "Survey/layout/history heldouts; H05 exposed regression; same geographic city for numerical tests"
+    },
+    {
+      "gate": "G6",
+      "status": "BLOCKED",
+      "evidence": "Image-observation topology fusion must beat unchanged background; no forced positive conclusion"
+    },
+    {
+      "gate": "G7",
+      "status": "PASS_LIMITED",
+      "evidence": "Actual image failures and oracle capacity are separate; real mobile sensing benefit not established"
+    },
+    {
+      "gate": "G8",
+      "status": "PASS_LIMITED",
+      "evidence": "Independent survey bootstrap; two numerical histories descriptive; no calibrated pixel confidence"
+    },
+    {
+      "gate": "G9",
+      "status": "PASS_LIMITED",
+      "evidence": "Space/time/topology/quality and conditional divergence ablations plus footprint/noise/background sensitivity; limited independent cases"
+    },
+    {
+      "gate": "G10",
+      "status": "PASS_LIMITED",
+      "evidence": "Numeric readback 267/267; package isolation verified separately"
+    }
+  ],
+  "quantitative_image_primary": [
+    {
+      "case": "CEUS_H06",
+      "EPE_m_s": 0.1694599440025811,
+      "background_EPE_m_s": 0.16935629,
+      "gain_fraction": -0.0006120674879053212
+    },
+    {
+      "case": "CEUS_H07",
+      "EPE_m_s": 0.1308023738354514,
+      "background_EPE_m_s": 0.13076322,
+      "gain_fraction": -0.0002994422230657712
+    }
+  ]
+}

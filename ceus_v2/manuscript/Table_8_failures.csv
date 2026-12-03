@@ -1,0 +1,6 @@
+﻿condition,evidence,effect
+Unreliable image velocities,fusion_metrics.csv,negative primary image update gain
+Spatial/temporal reference mismatch,Tweed supporting data_summary.docx,"source author-assumed width matching; within10min, not synchronous"
+Low-support optical tracking,vgc_visual_metrics.csv,coverage can be high while speed disagreement remains large
+Geometry/initial-condition approximation,bfh_model_inputs.json;physical_numerical_sensitivity.csv,h/Q agreement is limited; gate midpoint and initial-layer assumptions
+Unknown real surface-depth relation,fagour_profile_alpha.csv,no universal alpha and no calibrated physical uncertainty

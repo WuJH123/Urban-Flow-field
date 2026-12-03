@@ -1,0 +1,18 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "preflight",
+  "files": [
+    {
+      "path": "metadata/environment.json",
+      "bytes": 468,
+      "sha256": "daca276ac2f678c736198b2c5f38f7b571d041ee1b8603a55257dbbb19274d95"
+    },
+    {
+      "path": "metadata/historical_sha256_manifest.json",
+      "bytes": 11313831,
+      "sha256": "f8f12443e2e60041c988029c51d0aeccb6bde48086f962fdac10f2b26b340984"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

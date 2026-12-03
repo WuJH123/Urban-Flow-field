@@ -1,0 +1,10 @@
+﻿task,execution_status,scientific_note,seconds
+preflight,CACHED_HASH_VERIFIED,scope-limited actual evidence retained,0.12985873222351074
+acquire,EXECUTED,scope-limited actual evidence retained,6.355849504470825
+audit,CACHED_HASH_VERIFIED,scope-limited actual evidence retained,0.10635828971862793
+vision,CACHED_HASH_VERIFIED,scope-limited actual evidence retained,0.16704249382019043
+hydrodynamics,CACHED_HASH_VERIFIED,scope-limited actual evidence retained,0.6386821269989014
+fusion,CACHED_HASH_VERIFIED,G6 blocked: no achieved image gain; see separate scientific gates,0.35512590408325195
+mobile,CACHED_HASH_VERIFIED,G6 blocked: no achieved image gain; see separate scientific gates,0.2484726905822754
+figures,CACHED_HASH_VERIFIED,scope-limited actual evidence retained,0.18010544776916504
+manuscript,CACHED_HASH_VERIFIED,G6 blocked: no achieved image gain; see separate scientific gates,0.1397559642791748

@@ -1,0 +1,493 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "hydrodynamics",
+  "files": [
+    {
+      "path": "data_processed/new_mobile_observations.parquet",
+      "bytes": 602182,
+      "sha256": "95349cbef9663d173074ed53811d31f6f23f237aedd31d3e96dc6c5ff24f987a"
+    },
+    {
+      "path": "experiments/hydrodynamics/bfh/BFH_Phi0_HLSS.npz",
+      "bytes": 30300,
+      "sha256": "bac0b0c7d083e8b6c74511cf18f04556c9f72a8b391b328fcd61055280b4cc59"
+    },
+    {
+      "path": "experiments/hydrodynamics/bfh/BFH_Phi0_HLSS_dx0.07_dt1_cfl0.8.npz",
+      "bytes": 40878,
+      "sha256": "43cafa1f0bb7325b68ae70012d525074b9b8f286379134a0a7e30fdbdfbb4745"
+    },
+    {
+      "path": "experiments/hydrodynamics/bfh/BFH_Phi0_HLSS_dx0.1_dt0.5_cfl0.8.npz",
+      "bytes": 51469,
+      "sha256": "38db5e29dc6156ffdb8f98d082a8b7ac154fe9730a29db9ce8cb928b6a444c51"
+    },
+    {
+      "path": "experiments/hydrodynamics/bfh/BFH_Phi0_HLSS_dx0.1_dt1_cfl0.4.npz",
+      "bytes": 30241,
+      "sha256": "b58e1e91a4adbfabca154bab180d3099c2dd20126994448d3b2db0b2cf61beaa"
+    },
+    {
+      "path": "experiments/hydrodynamics/bfh/BFH_Phi100_HLLL.npz",
+      "bytes": 53986,
+      "sha256": "5517c87052c3197bd7bd3a062e9517f63e17b6909fb756049927e7acffe6ae83"
+    },
+    {
+      "path": "experiments/hydrodynamics/bfh/BFH_Phi50_HSLS.npz",
+      "bytes": 43952,
+      "sha256": "57e1f3ad882c413c6296f0219b36036152f42b7b8d49534946ee52138eb7439a"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_015/image_estimates.npz",
+      "bytes": 15969,
+      "sha256": "22f5f46e1f8682867a3a0cf0553f37460d22c820038d18c13b5fffa9b2ae524c"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_015/reference.npz",
+      "bytes": 397399,
+      "sha256": "c1a997b33c4c13d4b35633d9afee5cf1fc621dfd7029e049cc90ba46261b71b7"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_045/image_estimates.npz",
+      "bytes": 15138,
+      "sha256": "c2ffba49b60bd2fa8891266694ad44e116b9d8484f84867cf8b4eab285d4bc07"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_045/reference.npz",
+      "bytes": 411662,
+      "sha256": "a1cfc0e74cf2e3267ff95eaed771b9cc555c4264e7be5947772aa1b30f5d0b87"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_080/image_estimates.npz",
+      "bytes": 17648,
+      "sha256": "c217106c439f1c3ffc3bd57c810ec6909dd1f9b532ab779a003d7e9d70e33a34"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_080/reference.npz",
+      "bytes": 423423,
+      "sha256": "fe2f042c7f65fbd29fb94ba995a930c76d2effe57ec65a012bcfaa5b817d1033"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_135/image_estimates.npz",
+      "bytes": 15615,
+      "sha256": "be52cc7ea30b0e3ae17d12dff99501b8beb0941229b5d73a8aa8ef1357713dc7"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FIXED_135/reference.npz",
+      "bytes": 384329,
+      "sha256": "7ef003e37e5dc0bec6ebc9fc1ae67452b888c34db659a31d27e05296dda06c33"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_015/image_estimates.npz",
+      "bytes": 18199,
+      "sha256": "b4eaed4c2ebf0a5e4ac18a6c99224161759ad78e56eedc024cddf8a5c9a6aca4"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_015/reference.npz",
+      "bytes": 483669,
+      "sha256": "6808b2bcf9c2a3cea751094fbbf6e45f1bcd331d5336ff471289cc0d9d4da639"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_045/image_estimates.npz",
+      "bytes": 15809,
+      "sha256": "eb602853da5d5c0b0d5518893ffa7c70633dc8c4f13cf37f8de80d1abbb080fd"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_045/reference.npz",
+      "bytes": 488954,
+      "sha256": "c967481d0315b2ba850a0be7c170f89b8934a28a53d9b02cf0d4052a4cfe2926"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_080/image_estimates.npz",
+      "bytes": 18240,
+      "sha256": "bcfe7d88a290cae985d0af7371a2068b7f8e5c42a0b916106ae43a75ae70b590"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_080/reference.npz",
+      "bytes": 499776,
+      "sha256": "f521c5daddac6d00b3b63b18de66df630ec3f49ef9b2279ac966c133c7a4135f"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_135/image_estimates.npz",
+      "bytes": 20572,
+      "sha256": "9152199058f83ee453552eff713fd1a1595611e7643a55974b2da2771783b93e"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_FORWARD_135/reference.npz",
+      "bytes": 469989,
+      "sha256": "f2b0c24bc605edfa1622fc657bbd827d1c254e58e245bfe525538522adc6f858"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_015/image_estimates.npz",
+      "bytes": 15969,
+      "sha256": "22f5f46e1f8682867a3a0cf0553f37460d22c820038d18c13b5fffa9b2ae524c"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_015/reference.npz",
+      "bytes": 397399,
+      "sha256": "c1a997b33c4c13d4b35633d9afee5cf1fc621dfd7029e049cc90ba46261b71b7"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_045/image_estimates.npz",
+      "bytes": 15138,
+      "sha256": "c2ffba49b60bd2fa8891266694ad44e116b9d8484f84867cf8b4eab285d4bc07"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_045/reference.npz",
+      "bytes": 411662,
+      "sha256": "a1cfc0e74cf2e3267ff95eaed771b9cc555c4264e7be5947772aa1b30f5d0b87"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_080/image_estimates.npz",
+      "bytes": 17648,
+      "sha256": "c217106c439f1c3ffc3bd57c810ec6909dd1f9b532ab779a003d7e9d70e33a34"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_080/reference.npz",
+      "bytes": 423423,
+      "sha256": "fe2f042c7f65fbd29fb94ba995a930c76d2effe57ec65a012bcfaa5b817d1033"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_135/image_estimates.npz",
+      "bytes": 15615,
+      "sha256": "be52cc7ea30b0e3ae17d12dff99501b8beb0941229b5d73a8aa8ef1357713dc7"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_REVISIT_135/reference.npz",
+      "bytes": 384329,
+      "sha256": "7ef003e37e5dc0bec6ebc9fc1ae67452b888c34db659a31d27e05296dda06c33"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_015/image_estimates.npz",
+      "bytes": 18688,
+      "sha256": "ab0fdf155eb17c1c83fda623f0b84ae3534610c65fb597fbae28d1259534d748"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_015/reference.npz",
+      "bytes": 484646,
+      "sha256": "619da64d7ca1e635661fd933ab42e145c52e679344248a4c08096f63f07f3085"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_045/image_estimates.npz",
+      "bytes": 15917,
+      "sha256": "9a6e5a4f3d541843a07c10d6886f452f30cbb5428dcf6d7deec16daa892fe6a5"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_045/reference.npz",
+      "bytes": 491474,
+      "sha256": "6360f23f84a2bcf0daf5ce36dc560eb1c5580dbc6eae37e3a65209e2077364ff"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_080/image_estimates.npz",
+      "bytes": 18304,
+      "sha256": "7419e4613c6e3c31beae43429f1c2ac7a33c8140eefc11d90ea745bdc6c21dd6"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_080/reference.npz",
+      "bytes": 501434,
+      "sha256": "d28df71f63dbf7a29037249e4f1ec305fd9b4a3f4bd616271822e7a1d339dcde"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_135/image_estimates.npz",
+      "bytes": 16815,
+      "sha256": "0eccd422c0b080b67642c045c74974c058593fcbe85ed37e0a73feb8b2133ad5"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H06_TURN_135/reference.npz",
+      "bytes": 469645,
+      "sha256": "00beac56b841d03763b99711cf35bafa68cc3d76ab619b433ed19c204ff830f1"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_015/image_estimates.npz",
+      "bytes": 15969,
+      "sha256": "22f5f46e1f8682867a3a0cf0553f37460d22c820038d18c13b5fffa9b2ae524c"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_015/reference.npz",
+      "bytes": 397401,
+      "sha256": "ed5a4a5939734a78a04a8cf992e046feef3cd0c7b1b217123d212e0bc41971f9"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_045/image_estimates.npz",
+      "bytes": 17445,
+      "sha256": "09fae95080d452817a41af3cfbd89fc417702a8c4e31ab8749890749e2581e61"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_045/reference.npz",
+      "bytes": 403446,
+      "sha256": "70038462589e2c24664c484b2847f3089877c93f544b43c46490e58707b2e7fe"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_080/image_estimates.npz",
+      "bytes": 16449,
+      "sha256": "7cd7e74c779209381db582892a829b636d9d581f7993f784c497dee1de4aaae3"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_080/reference.npz",
+      "bytes": 380939,
+      "sha256": "5b0cb28f57b2f3a08546e3bb02c5542a2938eada6a243b067dcfa5c8cdd52b18"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_135/image_estimates.npz",
+      "bytes": 16198,
+      "sha256": "f50b796766bfcca55c3fd6bccb4e8c3fd7e916ebd7cf1173e70a8b8d950bcb9e"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FIXED_135/reference.npz",
+      "bytes": 421508,
+      "sha256": "5834bf9114680a52d80d7b10f0946c5b232e7f882cc5a6809651e74132f2007e"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_015/image_estimates.npz",
+      "bytes": 18199,
+      "sha256": "b4eaed4c2ebf0a5e4ac18a6c99224161759ad78e56eedc024cddf8a5c9a6aca4"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_015/reference.npz",
+      "bytes": 483671,
+      "sha256": "4279f387dc15fb13ed67be1e5716f15717265267712403b0c1c0b7367bddec94"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_045/image_estimates.npz",
+      "bytes": 18689,
+      "sha256": "6efa3bdfdd6ad23012b5f0057ae805853aea271bb91597b5b7dd1f5fb558d734"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_045/reference.npz",
+      "bytes": 481071,
+      "sha256": "4af49ef2838b4e711ca9626b52be853b09dbbf559b728ccb015565a9d4883a8c"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_080/image_estimates.npz",
+      "bytes": 16987,
+      "sha256": "4e7b17a15538ea7d9fca33ab3b793a2b6bc00621b279f8b6172161a570b1eedd"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_080/reference.npz",
+      "bytes": 453282,
+      "sha256": "d57ea8d0b8b8410b3b3bbec34bfabc7f846e3f34f84067980e7fd54ae7ef78d4"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_135/image_estimates.npz",
+      "bytes": 18741,
+      "sha256": "50ec84b5c9f48f43bc505cea0603860af4c5eb3d28333cd3e4e1a8c5ffe95cb4"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_FORWARD_135/reference.npz",
+      "bytes": 499401,
+      "sha256": "b56ff0bda1af5e76c1eee6efeb82521263fe5b6c8167305131461f6274ed948d"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_015/image_estimates.npz",
+      "bytes": 15969,
+      "sha256": "22f5f46e1f8682867a3a0cf0553f37460d22c820038d18c13b5fffa9b2ae524c"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_015/reference.npz",
+      "bytes": 397401,
+      "sha256": "ed5a4a5939734a78a04a8cf992e046feef3cd0c7b1b217123d212e0bc41971f9"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_045/image_estimates.npz",
+      "bytes": 17445,
+      "sha256": "09fae95080d452817a41af3cfbd89fc417702a8c4e31ab8749890749e2581e61"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_045/reference.npz",
+      "bytes": 403446,
+      "sha256": "70038462589e2c24664c484b2847f3089877c93f544b43c46490e58707b2e7fe"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_080/image_estimates.npz",
+      "bytes": 16449,
+      "sha256": "7cd7e74c779209381db582892a829b636d9d581f7993f784c497dee1de4aaae3"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_080/reference.npz",
+      "bytes": 380939,
+      "sha256": "5b0cb28f57b2f3a08546e3bb02c5542a2938eada6a243b067dcfa5c8cdd52b18"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_135/image_estimates.npz",
+      "bytes": 16198,
+      "sha256": "f50b796766bfcca55c3fd6bccb4e8c3fd7e916ebd7cf1173e70a8b8d950bcb9e"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_REVISIT_135/reference.npz",
+      "bytes": 421508,
+      "sha256": "5834bf9114680a52d80d7b10f0946c5b232e7f882cc5a6809651e74132f2007e"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_015/image_estimates.npz",
+      "bytes": 18688,
+      "sha256": "ab0fdf155eb17c1c83fda623f0b84ae3534610c65fb597fbae28d1259534d748"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_015/reference.npz",
+      "bytes": 484648,
+      "sha256": "878b212ebc7e0f67110892a99a560e0f83ac02ddec398ce87ac83ddb8110d2ce"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_045/image_estimates.npz",
+      "bytes": 18327,
+      "sha256": "2a0015ddc33e91cb8a7187ff6c1fe3865493e15bab1bcb4600ead16ec8e310b9"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_045/reference.npz",
+      "bytes": 482426,
+      "sha256": "e2836457e7e4e9c6b6b97170888e6feac4cae5507ad8669cfd6c9c86d7312ec1"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_080/image_estimates.npz",
+      "bytes": 18293,
+      "sha256": "96f39cfbb180a3c8f46bb4f98f757154a1781741a28e31f10efde4ad91c8c682"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_080/reference.npz",
+      "bytes": 463228,
+      "sha256": "31aaf94e59ff4e8079d5d073d8e627a279f2a18bd6957a776d7e4851ba2cc02f"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_135/image_estimates.npz",
+      "bytes": 18245,
+      "sha256": "69cb917aac1d1d1e205dfd1bb003146e0543f00ed46ceb742427852c51254704"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/motion/CEUS_H07_TURN_135/reference.npz",
+      "bytes": 499828,
+      "sha256": "41b4269413ba4e85731285cf91a24d92f3b65e33795200af2bf3c5f5d69a23f5"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/transient/CEUS_H06_BG_dx3_dt1_cfl0.9.npz",
+      "bytes": 3247286,
+      "sha256": "0bf9c1624aebeeb0594ed239ddcb9deec8be466fcb2e49929c8ccfd963a88004"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/transient/CEUS_H06_dx3_dt1_cfl0.9.npz",
+      "bytes": 3277457,
+      "sha256": "cc8ac2093ab72f6e5b6c0d85a2bec93c79386daf7ffba6d93cff2416ea8773fe"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/transient/CEUS_H07_BG_dx3_dt1_cfl0.9.npz",
+      "bytes": 3197184,
+      "sha256": "c7bd783d266ed8a55ca6376afe8ccb802f98f51d0846624c60599b14842862fb"
+    },
+    {
+      "path": "experiments/hydrodynamics/city/transient/CEUS_H07_dx3_dt1_cfl0.9.npz",
+      "bytes": 3209396,
+      "sha256": "d0036b2ec18cfb6429280bc45db176ac120d781a2515241b66335dc62ea994e9"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/BD_n0.008_dx0.08.npz",
+      "bytes": 1542393,
+      "sha256": "48c1778e5b84e7d3924c45d4c18dceaf367b977ac61eaaa3e1dd9c492c76f356"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/BD_n0.012_dx0.08.npz",
+      "bytes": 1542738,
+      "sha256": "6450a5e1ebe40d75527141d74ca6b88cc2b76591e15e489b59987c3b934cdde1"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/BS_n0.008_dx0.08.npz",
+      "bytes": 1527835,
+      "sha256": "650e2919edafa12b131c2946f520d798c391852dbe5ceb369190e917c05e81b4"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/BS_n0.012_dx0.08.npz",
+      "bytes": 1527825,
+      "sha256": "1b8e12a66610bb117a38f73de410dfcc3862466a2668b54338b060576a2228bc"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/BU_n0.008_dx0.08.npz",
+      "bytes": 1550371,
+      "sha256": "32f77786da59d516de9c69330812c0b592e394b224cc60ff0c0bcb3e804e946e"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/BU_n0.012_dx0.08.npz",
+      "bytes": 1550357,
+      "sha256": "5ced508ec09755738c9d3c210ff3e22a5f83c18a468abe9416caa5b62f895026"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CE_n0.008_dx0.08.npz",
+      "bytes": 1634298,
+      "sha256": "f9daeb847cb54cc97a054ac5fb9d969e309a4d978f4377494eb8abac83aaed84"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CE_n0.012_dx0.08.npz",
+      "bytes": 1634190,
+      "sha256": "78e59ca5c0a83b86c10fadb2c844b49a89a0d579d774d8d2014a219eab4210ce"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CO_n0.008_dx0.04.npz",
+      "bytes": 5076577,
+      "sha256": "2b00002fb1c98ec3cfe30940a1cbc822e883131ebcd9aa5d6db4f184f4ac91d2"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CO_n0.008_dx0.08.npz",
+      "bytes": 1247090,
+      "sha256": "b8fcab8a9f0e7d7ecf9acd5c0cc4e3cca2da4db1313641e2407f9af3d580e8c8"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CO_n0.008_dx0.08_dt0.5_cfl0.8.npz",
+      "bytes": 2476997,
+      "sha256": "9f39d16895a513fcc93fbb9e8897869f88a79105c7cd7d6228b88f8a12c3cbef"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CO_n0.008_dx0.08_dt1_cfl0.4.npz",
+      "bytes": 1246980,
+      "sha256": "afe604e85b0821b788e0f6c490d21e69721ce219079e9bb557fcd2e308b16ff0"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/CO_n0.012_dx0.08.npz",
+      "bytes": 1247125,
+      "sha256": "a3ef8a71cebd5b0c90f29f35932416e9278f346ee2eac68e4d5c8c3335d2fa68"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/Px5_n0.008_dx0.08.npz",
+      "bytes": 1545796,
+      "sha256": "07119bf4c8edac34b7a6627dc2d14d32b0d0c6aa48a2425a4438f17edf27dcf5"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/Px5_n0.012_dx0.08.npz",
+      "bytes": 1545731,
+      "sha256": "4ff7d371021bb482cd67c2aed5e064280523f3f687a28b9a8d20e4cf0a63a14d"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/Py5_n0.008_dx0.08.npz",
+      "bytes": 1502519,
+      "sha256": "4e8c25604d04e6e1f8cdd0ecd282602d7b5ec22c23624f7d3d689ee15f7d1f7d"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/Py5_n0.012_dx0.08.npz",
+      "bytes": 1502414,
+      "sha256": "fe5e36b7a6e25f4219da200d404013ec4c2cf9c1043edb252ab49053c5f16d02"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/Ref_n0.008_dx0.08.npz",
+      "bytes": 1370089,
+      "sha256": "07f150d9b9eb2d3cb1b40b00ff191b294c9aa7eded3ee7204967e78a4be99cb4"
+    },
+    {
+      "path": "experiments/hydrodynamics/liege/Ref_n0.012_dx0.08.npz",
+      "bytes": 1370164,
+      "sha256": "0a7d8e39359c46b6779a7b45d2ae42fd99c3708e1ea195673722fa6b9180be11"
+    },
+    {
+      "path": "tables/bfh_model_metrics.csv",
+      "bytes": 6250,
+      "sha256": "1f6ab961e7576074f11fea8f6ffac9173586f91bfd6e56b43efc58a31625b9d3"
+    },
+    {
+      "path": "tables/liege_selected_holdout_metrics.csv",
+      "bytes": 5898,
+      "sha256": "9836596f27a799104539c5d42e9ec475c14518e6c2edde92b2b18a41cc8650b9"
+    },
+    {
+      "path": "tables/physical_numerical_sensitivity.csv",
+      "bytes": 1055,
+      "sha256": "f63e22817c43e4576e5a7deb5fb2ef8578de640c631ababa838544452d7d5942"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

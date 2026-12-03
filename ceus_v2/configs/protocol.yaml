@@ -1,0 +1,73 @@
+version: CEUS-v2-1
+frozen_utc: '2026-12-03T05:18:53Z'
+historical_base: df26e186bf7e43d5eda494932d98697cfa4da176
+branch: ceus-v2
+seed: 20261203
+workers: 3
+download_budget_gb: 10
+source_priority:
+- TWEED
+- VGC2020_USGS_SAME_VIDEO_GROUP
+- LIEGE
+- BFHGO3
+- FAGOUR
+- BODART
+- RIVE
+splits:
+  synthetic_development:
+  - C_H02
+  - C_H04
+  synthetic_exposed_regression:
+  - C_H05
+  synthetic_new_test:
+  - CEUS_H06
+  - CEUS_H07
+  real: group by survey/layout/hydraulic history; prior published test results are
+    exposed regression, not blind
+modes:
+- ORACLE
+- MAP_ASSISTED
+- OPERATIONAL_PROXY
+physics:
+  surface_depth_relation: estimate only from eligible co-located vertical profiles;
+    otherwise keep variables separate
+  reference_wet_mask: evaluation and Oracle only; map/background geometry for operational
+  physical_penalty: only when depth, boundary and support are identifiable
+fusion:
+  graph_neighbors: 6
+  temporal_lengths_s:
+  - 2
+  - 10
+  - 30
+  spatial_lengths_m:
+  - 3
+  - 8
+  - 15
+  graph_regularization:
+  - 0.01
+  - 0.1
+  - 1.0
+  candidate_selection: development only, grouped holdout; no test-target mask, speed
+    or future pose in Operational inputs
+  observation_covariance: development residual/quality model plus acquisition-level
+    shared terms
+  sparse_time_step_s: 2
+  max_nodes: 160
+ablation_labels:
+- BACKGROUND
+- NO_RELIABILITY
+- NO_TIME_SUPPORT
+- NO_TOPOLOGY
+- NO_PHYSICS
+- SPATIAL_INTERPOLATION
+- COVERAGE_REVISIT
+- BACKGROUND_ERROR
+- MODE
+- SURFACE_DEPTH
+statistics: independent survey/layout/hydraulic history units; no pixel bootstrap
+  or claimed significance from two events
+forbidden:
+- positive-gain-driven test filtering
+- source/algorithm duplicates counted independent
+- new artificial human annotation
+- surface=depth-average as a real observation relation

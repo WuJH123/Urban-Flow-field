@@ -1,0 +1,15 @@
+{
+  "status": "PASS_LIMITED",
+  "profiles": 65,
+  "sections": 5,
+  "alpha_median": 1.1078648602225647,
+  "alpha_p05": 0.777483319723877,
+  "alpha_p95": 2.0215722925294997,
+  "limits": [
+    "measured U header says U(m), source readme describes velocity",
+    "steady profiles only",
+    "bed-to-first-level and top extrapolation assumptions",
+    "not transferable universal conversion; no exact free-surface measurement",
+    "no alpha=1 for real city validation"
+  ]
+}

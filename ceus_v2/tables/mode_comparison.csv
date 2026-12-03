@@ -1,0 +1,7 @@
+﻿case,mode,EPE_m_s,gain_fraction,scope
+CEUS_H06,MAP_ASSISTED,0.1694599440025811,-0.0006120674879053212,initial supplied metric map and segmentation; actual image NCC estimates
+CEUS_H07,MAP_ASSISTED,0.1308023738354514,-0.0002994422230657712,initial supplied metric map and segmentation; actual image NCC estimates
+CEUS_H06,ORACLE_OPERATOR_CAPACITY,0.16362376471604465,0.03384888702558353,operator-consistent known-noise reference control; not image algorithm
+CEUS_H07,ORACLE_OPERATOR_CAPACITY,0.1267511029394881,0.0306822892141988,operator-consistent known-noise reference control; not image algorithm
+CEUS_H06,OPERATIONAL_PROXY_RENDER_ONLY,0.1694343195560802,-0.0004607625258836734,supplied initial metric pixel-map correspondences; render-specific color segmentation; covariance from map-assisted development; not field ready
+CEUS_H07,OPERATIONAL_PROXY_RENDER_ONLY,0.13084081396996391,-0.0005934097099267177,supplied initial metric pixel-map correspondences; render-specific color segmentation; covariance from map-assisted development; not field ready

@@ -1,0 +1,9 @@
+{
+  "mode": "MAP_ASSISTED_SYNTHETIC_PROXY",
+  "camera_focus": "background-speed-based, not target velocity",
+  "surface_depth": "unit relation is an explicit synthetic rendering control only",
+  "initial_water_segmentation": "rendered initial segmentation; not field-trained or independently inferred",
+  "future_pose": "reference only in ORACLE evaluation",
+  "source_estimator": "reused frozen v1.1 NCC/KLT/PnP, no test tuning",
+  "real_mobile_truth": false
+}

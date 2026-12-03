@@ -1,0 +1,5 @@
+{
+  "n": 589,
+  "coarse_operator_vs_render_material_EPE_m_s": 0.3110860524930093,
+  "interpretation": "actual footprint/material vs coarse operator difference; capacity experiments below use operator-consistent synthetic observations"
+}

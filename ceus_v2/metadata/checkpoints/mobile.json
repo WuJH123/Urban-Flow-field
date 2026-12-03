@@ -1,0 +1,233 @@
+{
+  "fingerprint": "89ea0383762d808259d2c5166ae1234938bd94205cdd2c4839514d2869aefe9c",
+  "stage": "mobile",
+  "files": [
+    {
+      "path": "data_processed/standardized_observations.parquet",
+      "bytes": 4290327,
+      "sha256": "ca0948e92ee098764e403f3a4c4f18ef1ec4bb3d8c1f5257b672b9e445a4171e"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_ACCURATE.npz",
+      "bytes": 274836,
+      "sha256": "3b84ddcda19655a7209207565d5988e073275c80ad3ae32087fc0ffe2831b913"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_ACCURATE_input.parquet",
+      "bytes": 32056,
+      "sha256": "9231c219b365b238735742ec8e8f6569c464644aadf80542ff50415fcc71b1c3"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_ASYNC.npz",
+      "bytes": 265762,
+      "sha256": "5a22ac1ef2e8b5c8eb8baa4fca167d451e67b020b8d1e2678fd677a96b681c86"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_ASYNC_input.parquet",
+      "bytes": 11071,
+      "sha256": "8d19ee85911b0733bb6015083d3fbb5734272ac2c450450009f151d850fe2caa"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_BASE.npz",
+      "bytes": 818879,
+      "sha256": "938aa0b31fd919144575bca1ffed82890e395a2abe0c56732292333e57ba9646"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_BASE_input.parquet",
+      "bytes": 32056,
+      "sha256": "8906045b0c8402705bed5898379b873b0c3cf3f86db0af5ac1e3abd5b8097b0c"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_FIXED.npz",
+      "bytes": 271715,
+      "sha256": "6df41056e5907fb8453347072d764f8c46fe1c4489fad9f23fc0f2d29f735514"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_FIXED_input.parquet",
+      "bytes": 14631,
+      "sha256": "657709940e3965ebe334b47ac47b37f8e5a5228aa32465c2bf94303ebbf15917"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_HALF_COVERAGE.npz",
+      "bytes": 268782,
+      "sha256": "25f3413c3579e5b75292ab33a863586d3162a442a12378788eec8f6b179ccd8d"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_HALF_COVERAGE_input.parquet",
+      "bytes": 20374,
+      "sha256": "571c38a2aba3e3625ebbcaf22f517e06300d9b17d1aeaf2891163cae34ec6082"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_LARGE_BG_ERROR.npz",
+      "bytes": 274441,
+      "sha256": "4bfdf2764741b01e9c65efbcdc065f992725917af94bbc5dd69a7aa1ed5c8fd4"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_LARGE_BG_ERROR_input.parquet",
+      "bytes": 32056,
+      "sha256": "8906045b0c8402705bed5898379b873b0c3cf3f86db0af5ac1e3abd5b8097b0c"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_LOW_COVERAGE.npz",
+      "bytes": 267345,
+      "sha256": "3d84e6c1e85a4ef95f3370053442bc54f02a5c4412ac1037a0da8540d88da829"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_LOW_COVERAGE_input.parquet",
+      "bytes": 10582,
+      "sha256": "f1f0a3e68c63421236076050bde3e2b6975acd333a579bb9f498658332b9f8db"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_NOISY.npz",
+      "bytes": 267592,
+      "sha256": "a0c6c749ec8c3822e1196855a7ae0a50cb405611cde676096e485ecd12b5efb7"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_NOISY_input.parquet",
+      "bytes": 32056,
+      "sha256": "62006dd6191a3a22fd14211bcfa77c5a87450ccdef6cec389bf7767a18b26c6d"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_oracle_footprint_input.parquet",
+      "bytes": 28028,
+      "sha256": "d512c1af4d0474227602f816ebd4f0e761868bd324d9295c7526ffb64a5c4883"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_REVISIT.npz",
+      "bytes": 272678,
+      "sha256": "d971bb3534ab5e1ea99e6cb497935dcfcc1ad685a7e5aed317530c538ba00594"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_REVISIT_input.parquet",
+      "bytes": 14673,
+      "sha256": "ad5b2e97f5c67934f8422b10a43d5c97ee43f41b62127be1281d72a56105962f"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_SMALL_BG_ERROR.npz",
+      "bytes": 274233,
+      "sha256": "95e2b2760986373505791384fb21c510ce9b9616ff28c68965d5d8772e3cddd0"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H06_SMALL_BG_ERROR_input.parquet",
+      "bytes": 32056,
+      "sha256": "8906045b0c8402705bed5898379b873b0c3cf3f86db0af5ac1e3abd5b8097b0c"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_ACCURATE.npz",
+      "bytes": 272542,
+      "sha256": "e4c45a5299735f1bf36fcca67add1c561f880b828fd741d7a9b179d433589a22"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_ACCURATE_input.parquet",
+      "bytes": 32437,
+      "sha256": "e8ea1256286203a82345ba32685bc3888f420fb714c13071110f0cc8681e4aca"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_ASYNC.npz",
+      "bytes": 268454,
+      "sha256": "0c24e4a992b4c4528821c383b3b062b981e3fbc3984b5cfc81d0182fbc031d51"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_ASYNC_input.parquet",
+      "bytes": 10927,
+      "sha256": "259b17b1918faf076b7e1876cdb80c8ec5fb0525ca72820d55809fce689716bf"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_BASE.npz",
+      "bytes": 820122,
+      "sha256": "552d9e06750a759c4c4e388f54dc1671bc9af752f6aa46f5cf0a97da70377ed3"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_BASE_input.parquet",
+      "bytes": 32437,
+      "sha256": "d16e0f3ce793a8deb274e12041198abd4d82a2c7705063e4344030e9ea049186"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_FIXED.npz",
+      "bytes": 272108,
+      "sha256": "dc1cd15fcb87d4ee519f5c7171ab41ee3ac1b317aac2737bf623efa1046573f6"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_FIXED_input.parquet",
+      "bytes": 14427,
+      "sha256": "e6250b33451110f634e128abcebf39c48082207edbb66cd2c124162a7ab46071"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_HALF_COVERAGE.npz",
+      "bytes": 270221,
+      "sha256": "6626925aea31a08f41a9a5b81f53f9f8b2ea9cb00ee36fcbdb44863ffe61dc40"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_HALF_COVERAGE_input.parquet",
+      "bytes": 20611,
+      "sha256": "18c32e670327ee210f7993cb82fa90cf1d36f94552e0e83c1c31435d13cbdbaa"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_LARGE_BG_ERROR.npz",
+      "bytes": 273858,
+      "sha256": "c0bbdab72698f124d5a9a1579e376dd0ab30fdc08c3f65b1995517eadac6b419"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_LARGE_BG_ERROR_input.parquet",
+      "bytes": 32437,
+      "sha256": "d16e0f3ce793a8deb274e12041198abd4d82a2c7705063e4344030e9ea049186"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_LOW_COVERAGE.npz",
+      "bytes": 269278,
+      "sha256": "eb7a75dd86b8b98c9bf7fa219f3955f00de878150e5d89209f9962ca90cec8b3"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_LOW_COVERAGE_input.parquet",
+      "bytes": 10644,
+      "sha256": "18a83a826c037f267fe98b4c6d8a6e5d4b14479762f4235e45d5b674c19c4528"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_NOISY.npz",
+      "bytes": 269495,
+      "sha256": "e175658d12154b51c90c6b4e09de29e748d595fc8c3c6edd36055c2d46719a1a"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_NOISY_input.parquet",
+      "bytes": 32437,
+      "sha256": "b4d1a892ef4d4c1fcd858c64b03822861026b5d7f581e198bd17aaca3ffc1274"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_oracle_footprint_input.parquet",
+      "bytes": 27824,
+      "sha256": "f03efdadc4d97527707d6c675544f9b1bae5cb1ee4e72720dab22167ac15c67b"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_REVISIT.npz",
+      "bytes": 272140,
+      "sha256": "8247411c4edb42c3545c3c4ed54e4c4a29c7e612c3a211e9c0627da76f971200"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_REVISIT_input.parquet",
+      "bytes": 14412,
+      "sha256": "3d0e29a97ccc99159b6f35e1eb52d2c7385e3010049006c6bac586d497c64f31"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_SMALL_BG_ERROR.npz",
+      "bytes": 273997,
+      "sha256": "ffac90f92f88159481eb5b83ed0b65e870f8033b49b35c6064246d5f97fa6140"
+    },
+    {
+      "path": "experiments/mobile_sensing/CEUS_H07_SMALL_BG_ERROR_input.parquet",
+      "bytes": 32437,
+      "sha256": "d16e0f3ce793a8deb274e12041198abd4d82a2c7705063e4344030e9ea049186"
+    },
+    {
+      "path": "tables/bodart_common_support_metrics.csv",
+      "bytes": 2745,
+      "sha256": "be311afc5c7a836a18ca54d5c1c9c3c1f41a88d629266c67761887a2950282e1"
+    },
+    {
+      "path": "tables/mobile_capacity_metrics.csv",
+      "bytes": 7541,
+      "sha256": "43edfeea435e15521d3a8af50b1e85beaf530f8762f522aac18955a62c95d045"
+    }
+  ],
+  "source_identity": "raw source checksum registries + preflight historical manifest",
+  "scope": "numeric artifacts; acquisition separately validates raw-file repository checksums"
+}

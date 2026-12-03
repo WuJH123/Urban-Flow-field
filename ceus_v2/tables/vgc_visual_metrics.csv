@@ -1,0 +1,5 @@
+﻿video,algorithm,n,bias_m_s,MAE_m_s,RMSE_m_s,coverage,interpretation
+2,Farneback,44,-0.6701349974065853,1.056537158876375,1.36913248576028,1.0,limited-support visual agreement diagnostic
+2,NCC,40,-0.13966858965845735,0.7290209335866898,0.9801735356922059,0.9130434782608695,limited-support visual agreement diagnostic
+4,Farneback,28,-0.4088765269096937,0.5265210080269059,0.759481766649393,1.0,limited-support visual agreement diagnostic
+4,NCC,28,-0.12709354920246135,0.3067385420024813,0.554927521727716,1.0,limited-support visual agreement diagnostic
