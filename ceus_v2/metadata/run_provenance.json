@@ -1,6 +1,6 @@
 {
   "frozen_historical_commit": "df26e186bf7e43d5eda494932d98697cfa4da176",
-  "current_commit": "df26e186bf7e43d5eda494932d98697cfa4da176",
+  "current_commit": "b758e7a1fd86da504d74c28dc561bbcbec77a4c8",
   "branch": "ceus-v2",
   "code_input_configuration_hashes": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "path": "ceus_v2/src/bfh_worker.py",
-      "bytes": 2905,
-      "sha256": "4c8933c0d44d22b6ccf3c3ca5625aaa370ad1b35de51d50728d78710723d13b2"
+      "bytes": 2883,
+      "sha256": "4b16445b250f8abb36298f2a44b01360f9f422a20bd5754e8ff75ec4153fdfd1"
     },
     {
       "path": "ceus_v2/src/checkpoint.py",
@@ -30,13 +30,13 @@
     },
     {
       "path": "ceus_v2/src/city_holdout_worker.py",
-      "bytes": 5037,
-      "sha256": "55c178edda31a469e8facbb0ce507b63cf1f025fb74a5a954aa720774694feb2"
+      "bytes": 4986,
+      "sha256": "5db0190c505386f1cad43d7dc0bc5b94897919f4e076a142c49acd7c5d32930d"
     },
     {
       "path": "ceus_v2/src/common.py",
-      "bytes": 2012,
-      "sha256": "6b050762441ca8cf95af2a9154c3ea2bbc1773c186ee9d9def660dba5bf3b6cc"
+      "bytes": 2045,
+      "sha256": "52c379e65472568fdda40eb5cb9b1fa0f0b5790c101dc1a2596341050c6d4247"
     },
     {
       "path": "ceus_v2/src/diagnostics.py",
@@ -60,8 +60,8 @@
     },
     {
       "path": "ceus_v2/src/figures.py",
-      "bytes": 10250,
-      "sha256": "46a064024c8e267ecc88b38d9f6d0f41d314c9ccab4e5cef5e4bcf3caea72409"
+      "bytes": 10194,
+      "sha256": "43d2b067bff188c12340dacbeb4c181d1460b682955df07cbc8bdd7f61f16e76"
     },
     {
       "path": "ceus_v2/src/fusion.py",
@@ -85,8 +85,8 @@
     },
     {
       "path": "ceus_v2/src/liege_worker.py",
-      "bytes": 2933,
-      "sha256": "f0135522468e179989ec21e7aea7dd210f4c2fa99c42a4f6e24debf3adeaddc6"
+      "bytes": 2907,
+      "sha256": "c8952ea546ec9e792e571b41d2eb8b36f2c62445c31b35d74012ecddb80d639f"
     },
     {
       "path": "ceus_v2/src/mobile.py",
@@ -130,8 +130,8 @@
     },
     {
       "path": "ceus_v2/src/report.py",
-      "bytes": 34581,
-      "sha256": "7218161f21792eb2d6aa2a83148631af29ecafaeaa664677a7cc5b0143cb28f1"
+      "bytes": 34615,
+      "sha256": "188366971df887b5053c0c99f9ef27caf854607a9b5f30bb1189196f26f94069"
     },
     {
       "path": "ceus_v2/src/sensitivity.py",
@@ -155,43 +155,43 @@
     },
     {
       "path": "ceus_v2/configs/bfh_model_inputs.json",
-      "bytes": 35942,
-      "sha256": "70714e9212b9f15f55b16c4c24f7ca6fed248ff3ff40c1738cabc9fe7407e3c4"
+      "bytes": 34010,
+      "sha256": "364408dbabd21b770a32f863f1a7ade4ad2284a7d438172205059ab1072d2fbe"
     },
     {
       "path": "ceus_v2/configs/frozen_fusion_model.json",
-      "bytes": 940,
-      "sha256": "5419108fb8c447aade0c5f0abe3e770ff6dee44a9ac7d70de26de495d23594e5"
+      "bytes": 893,
+      "sha256": "e76d92605589e4e6c0f033966293b53e945b37b581c3a67f4138288b71d7c8a0"
     },
     {
       "path": "ceus_v2/configs/liege_model_inputs.json",
-      "bytes": 28040,
-      "sha256": "fb96668ebb20c44a38c72a0e2cb64997a3037462ca318d48eed218a9b1834e67"
+      "bytes": 26365,
+      "sha256": "90343ad5499c159b90bdc83c44fa11d137472b3a6ad220c95feac7fafd453061"
     },
     {
       "path": "ceus_v2/configs/liege_selected_roughness.json",
-      "bytes": 129,
-      "sha256": "79aad77bd04af81ddff9f70c7a70346028f70ec0c7d5e8386d5b912d02aa4e96"
+      "bytes": 125,
+      "sha256": "110669cb8b6e7507f86a0e9903e91cf85b48393b237c8385e9383d40ab2a3084"
     },
     {
       "path": "ceus_v2/configs/mechanism_diagnostics.json",
-      "bytes": 1332,
-      "sha256": "70cea634bf308f504438874c86bd0f1eff579cbb259e8f0a8265855ec0e6a46c"
+      "bytes": 1254,
+      "sha256": "3771eb18ecf5e991d8fc3dfc876961a7e6e058989cd73b2ca07b302cd220b40f"
     },
     {
       "path": "ceus_v2/configs/new_hydraulic_holdouts.json",
-      "bytes": 481,
-      "sha256": "f86513ef55b3c8327f2de52097ef3d5ca639f4d64045ff9bf69aad52c97874ed"
+      "bytes": 732,
+      "sha256": "35fe3f7d0a8c8b1eed8527da1a7804591b3aa5312f66392e16fcfbf63c0a1451"
     },
     {
       "path": "ceus_v2/configs/protocol.yaml",
-      "bytes": 1873,
-      "sha256": "1f6112b71b10e559fb52f9d42439c29d55e4be788689d0f5ff4a5ae3048e826f"
+      "bytes": 1800,
+      "sha256": "2dd0d1dbba22ede77adc7eb3b32f35cf308d3ad111de62fcc2dfe0eba4bcc922"
     },
     {
       "path": "ceus_v2/configs/spatial_temporal_exclusion_protocol.json",
-      "bytes": 417,
-      "sha256": "3a931fd2eb439fb69d64b09eedca1d0f826a2d216774d81602c325419cea5500"
+      "bytes": 410,
+      "sha256": "ed1031ef6eec546493d35b3cec8d0898692dcaa6b5b5f045bf5f4ebc0cde920d"
     },
     {
       "path": "city_production_v11/rive_de_gier/spatial/model_domain.json",
