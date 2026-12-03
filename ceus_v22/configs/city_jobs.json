@@ -1,0 +1,614 @@
+[
+  {
+    "id": "H06_ref",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_amplitude_m0",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.8,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_amplitude_m1",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.7,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_amplitude_m2",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.9,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_delay_m0",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 12,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_delay_m1",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 8,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_delay_m2",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 16,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_roughness_m0",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_roughness_m1",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.04,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H06_roughness_m2",
+    "history": "H06",
+    "dx": 3,
+    "n": 0.06,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_ref",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_amplitude_m0",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.8,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_amplitude_m1",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.7,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_amplitude_m2",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.9,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_delay_m0",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 12,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_delay_m1",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 8,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_delay_m2",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 16,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_roughness_m0",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_roughness_m1",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.04,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H07_roughness_m2",
+    "history": "H07",
+    "dx": 3,
+    "n": 0.06,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_ref",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_amplitude_m0",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.8,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_amplitude_m1",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.7,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_amplitude_m2",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.9,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_delay_m0",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 12,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_delay_m1",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 8,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_delay_m2",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 16,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_roughness_m0",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_roughness_m1",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.04,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_roughness_m2",
+    "history": "H08",
+    "dx": 3,
+    "n": 0.06,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_ref",
+    "history": "H08",
+    "dx": 1.5,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_roughness_m0",
+    "history": "H08",
+    "dx": 1.5,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_ref",
+    "history": "H08",
+    "dx": 1,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H08_roughness_m0",
+    "history": "H08",
+    "dx": 1,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_ref",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_amplitude_m0",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.8,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_amplitude_m1",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.7,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_amplitude_m2",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.9,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_delay_m0",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 12,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_delay_m1",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 8,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_delay_m2",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 16,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_roughness_m0",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_roughness_m1",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.04,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_roughness_m2",
+    "history": "H09",
+    "dx": 3,
+    "n": 0.06,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_ref",
+    "history": "H09",
+    "dx": 1.5,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_roughness_m0",
+    "history": "H09",
+    "dx": 1.5,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_ref",
+    "history": "H09",
+    "dx": 1,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H09_roughness_m0",
+    "history": "H09",
+    "dx": 1,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_ref",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_amplitude_m0",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.8,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_amplitude_m1",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.7,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_amplitude_m2",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.9,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_delay_m0",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 12,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_delay_m1",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 8,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_delay_m2",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 16,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_roughness_m0",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_roughness_m1",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.04,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H10_roughness_m2",
+    "history": "H10",
+    "dx": 3,
+    "n": 0.06,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "original"
+  },
+  {
+    "id": "H11_ref",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_amplitude_m0",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.8,
+    "lag": 0.0,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_amplitude_m1",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.7,
+    "lag": 0.0,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_amplitude_m2",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 0.9,
+    "lag": 0.0,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_delay_m0",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 12,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_delay_m1",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 8,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_delay_m2",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.03,
+    "amplitude": 1.0,
+    "lag": 16,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_roughness_m0",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.05,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_roughness_m1",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.04,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "barrier"
+  },
+  {
+    "id": "H11_roughness_m2",
+    "history": "H11",
+    "dx": 3,
+    "n": 0.06,
+    "amplitude": 1.0,
+    "lag": 0.0,
+    "geometry": "barrier"
+  }
+]

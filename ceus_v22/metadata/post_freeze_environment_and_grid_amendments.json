@@ -1,0 +1,16 @@
+[
+  {
+    "file": "city_experiments.py",
+    "old_sha256": "fe0c677c359038638a3dce396e1d80d2cc0c61f3491043825c807ab79ea56727",
+    "new_sha256": "36caa53a362acb0e9f6ead2b515c4209d4794bd5958c0d6bc17686ed35f65676",
+    "reason": "city_models: move identical static geometry preprocessing outside ANUGA-only runtime (shapely unavailable there); city_experiments: freeze coarse planning support and observation schedule across grid refinements; dx3 inference and all model weights unchanged",
+    "no_independent_metric_tuning": true
+  },
+  {
+    "file": "city_models.py",
+    "old_sha256": "1a0ab4de7e2bb6c16b8e27d06ac9ebd98a79591ff16542668d1c597f02c6b1d1",
+    "new_sha256": "222d6ac934409179827cac72d9df1db9b4122e0b058e689104e05d4c9bc56f64",
+    "reason": "city_models: move identical static geometry preprocessing outside ANUGA-only runtime (shapely unavailable there); city_experiments: freeze coarse planning support and observation schedule across grid refinements; dx3 inference and all model weights unchanged",
+    "no_independent_metric_tuning": true
+  }
+]

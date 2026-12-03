@@ -1,0 +1,65 @@
+{
+  "required_tables": {
+    "real_experiment_full_support.csv": {
+      "path": "tables/real_experiment_full_support.csv",
+      "exists": true,
+      "rows": 6144
+    },
+    "surface_conversion_robustness.csv": {
+      "path": "tables/surface_conversion_robustness.csv",
+      "exists": true,
+      "rows": 384
+    },
+    "shared_bias_identifiability.csv": {
+      "path": "tables/shared_bias_identifiability.csv",
+      "exists": true,
+      "rows": 13
+    },
+    "signal_retention_metrics.csv": {
+      "path": "tables/signal_retention_metrics.csv",
+      "exists": true,
+      "rows": 13
+    },
+    "predictive_observation_value.csv": {
+      "path": "tables/predictive_observation_value.csv",
+      "exists": true,
+      "rows": 1296
+    },
+    "observation_value_calibration.csv": {
+      "path": "tables/observation_value_calibration.csv",
+      "exists": true,
+      "rows": 75
+    },
+    "observation_selection_regret.csv": {
+      "path": "tables/observation_selection_regret.csv",
+      "exists": true,
+      "rows": 900
+    },
+    "hydraulic_topology_stratified_metrics.csv": {
+      "path": "tables/hydraulic_topology_stratified_metrics.csv",
+      "exists": true,
+      "rows": 624
+    },
+    "mobile_static_factorial_comparison.csv": {
+      "path": "tables/mobile_static_factorial_comparison.csv",
+      "exists": true,
+      "rows": 1296
+    },
+    "observation_age_response.csv": {
+      "path": "tables/observation_age_response.csv",
+      "exists": true,
+      "rows": 108
+    },
+    "grid_robustness_paired_metrics.csv": {
+      "path": "tables/grid_robustness_paired_metrics.csv",
+      "exists": true,
+      "rows": 18
+    },
+    "final_independent_validation.csv": {
+      "path": "tables/final_independent_validation.csv",
+      "exists": true,
+      "rows": 648
+    }
+  },
+  "not_a_pass_certificate": true
+}

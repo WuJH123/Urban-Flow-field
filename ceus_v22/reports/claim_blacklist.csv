@@ -1,0 +1,9 @@
+﻿claim,reason
+Reliable deployable observation-value prediction,Real-reference sign/calibration transfer fails; numerical class imbalance makes raw accuracy misleading
+V2 predictor generally superior to V1,Independent V1 ranks better and has lower selection regret
+True state and measurement bias fully identifiable,Design remains rank deficient without an independent bias anchor
+Raw0.04s BFH rows are independent instantaneous velocities,Source PIV support2s; prespecified2s targets explicitly thinned
+Missing forcing is measured zero,Zero/hold are bracketed conditional continuations
+Actual vehicle-path or cross-city validation,Controlled map trajectories and modified obstacle in one geographic model
+Source/estimated velocity is dense instrument truth,B visual references or C numerical controls; no new dense instrument measurements
+No source coordinate uncertainty,CE array extent unresolved; include/exclude sensitivity retained

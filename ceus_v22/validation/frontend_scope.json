@@ -1,0 +1,7 @@
+{
+  "OpenPIV": "two-pass symmetric deformation, native rejection, axis convention checked on known2px/1px translation",
+  "Farneback": "mature dense OpenCV baseline; finite outputs not automatically accurate",
+  "RAFT": "NOT_APPLICABLE: torch and legally verified pretrained weights absent in working environment; no new training or large model download",
+  "Bodart": "actual fixed crop, source camera matrix, forward/next/center reference hypotheses; no best-error time selection",
+  "pose": "fixed same estimated camera poses across frontends; H06 phase45 and H07 phase80 chosen by known forcing schedule, not image error; first-phase15 identical initial controls retained separately"
+}

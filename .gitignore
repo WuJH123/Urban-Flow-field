@@ -28,3 +28,13 @@ pilot_v01/
 /ceus_v21/metadata/checkpoints/
 /ceus_v21/reports/git_sync.json
 /ceus_v21/validation/package_verification.json
+/ceus_v22/experiments/
+/ceus_v22/figures/
+/ceus_v22/release/
+/ceus_v22/logs/
+/ceus_v22/metadata/checkpoints/
+/ceus_v22/reports/git_sync.json
+/ceus_v22/validation/package_verification.json
+/ceus_v22/configs/current_city_job.json
+/ceus_v22/validation/readback_execution.json
+/ceus_v22/references/

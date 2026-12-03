@@ -1,0 +1,18 @@
+from .common import *
+def run():
+ init();protocol=OUT/'configs/protocol.yaml'
+ if not protocol.exists():
+  protocol.write_text(yaml.safe_dump(dict(version='CEUS-v22-focused-final',frozen_utc=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),base_commit='6b4700854ddede2d3155bfc03706015d14e1ac45',scope='E01 full support;E02 identifiability;E03 predictive value;E04 topology;E05 factorial;E06 new histories; frontend and paper',development=['CO fusion','H04 visual residual models','H06..H09 exposed regression'],final_test=['new H10 long recession','new H11 double pulse plus controlled obstacle geometry','Phi75 HLSS not previously used in fusion'],full_BFH={'forcing_missing_tail':['zero after recorded inflow, justified as a conditional no-base-flow continuation','hold measured endpoint sensitivity'],'reference_never_filled':True,'anchor_offsets_s':[-1,0,1],'phase_rule':'per-location source peak +/-10s; reference only for evaluation','blocks_s':40,'revisit_s':10},value={'inputs':['background ensemble','static fluid geometry','timestamps/support','observed y','quality correlation','H04 development error model'],'forbidden':['test reference velocity','test errors','reference wetness','error injection label','reference Pi_e'],'methods':['V0 coverage','V1 diagonal reliability','V2 topology interval shared-error robust risk'],'score':'expected reduction in target weighted squared speed-component error, not EPE','rho_sensitivity':[-.5,0,.5],'selection':'rank candidate sets; accept only predicted positive value; zero-value background option; no test-based threshold'},topology={'strata_geodesic_ratio':[1.25,1.75],'distance_scales_m':[.2,.4,.8],'support':'nominal2cm source IA; actual per-view supports audited'},city={'history':['H06','H07','H08','H09'],'background_errors':['amplitude','delay','roughness'],'strategies':['fixed','moving','multipath'],'revisit_s':[8,24,48],'budgets':['120 retained vectors','120 attempts with observable rejection'],'quality':['ideal','H04 empirical block errors'],'grid_dx_m':[3,1.5,1.0],'grid_histories':['H08','H09'],'independent_freeze_before_generation':True},uncertainty='Working second moments, source uncertainty and boundary sensitivity; no calibrated probability or universal threshold',preserve_history=True),allow_unicode=True,sort_keys=False),encoding='utf8')
+  rows=[]
+  for p in OLD.rglob('*'):
+   if p.is_file() and not any(x in p.parts for x in ['__pycache__','release','logs','checkpoints']):rows.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p),bytes=p.stat().st_size))
+  table(OUT/'metadata/history_manifest.csv',rows)
+ from ceus_v21.src.readback import run as readback
+ # The old verifier writes under its argument; run on a minimal link-free numerical copy of its validation outputs is unnecessary.
+ # Independently recompute key source rows here without invoking any old writer.
+ d=pd.read_csv(OLD/'tables/liege_layout_fusion_metrics.csv');rows=[]
+ for name in ['BD','BS','BU','CE','Px5','Py5','Ref']:
+  z=load(OLD/f'experiments/liege_fusion/{name}_spatial_block_unit.npz');m=z['test_mask'];base=errors(z['background'],z['reference'],z['area']*m)[0];e=errors(z['topology_fusion'],z['reference'],z['area']*m)[0];rows.append(dict(layout=name,EPE=e,background_EPE=base,gain=1-e/base))
+ table(OUT/'metadata/v21_independent_audit.csv',rows)
+ dump(OUT/'metadata/input_contract.json',dict(prediction_reference_access=False,truth_allowed_only_in=['development calibration on named H04/CO','evaluation after predictions saved','explicit oracle identifiability controls'],historical_physical_limitations_preserved=True))
+if __name__=='__main__':run()

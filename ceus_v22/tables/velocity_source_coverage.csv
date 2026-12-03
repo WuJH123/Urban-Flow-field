@@ -1,0 +1,7 @@
+﻿phi,location,source_rows,prespecified_2s_targets,raw_first_s,raw_last_s,target_first_s,target_last_s,trailing_center_gap_s,scope
+0,0,6261,126,45.84,296.24,45.84,295.84,0.4000000000000341,"every50th actual0.04s row; 2s averaging supports overlap heavily in raw table; all retained targets modeled, no claims of all rows as independent measurements"
+0,1,6061,122,57.24,299.64,57.24,299.24,0.39999999999997726,"every50th actual0.04s row; 2s averaging supports overlap heavily in raw table; all retained targets modeled, no claims of all rows as independent measurements"
+50,0,6766,136,64.36,334.96,64.36,334.36,0.5999999999999659,"every50th actual0.04s row; 2s averaging supports overlap heavily in raw table; all retained targets modeled, no claims of all rows as independent measurements"
+50,1,6504,131,74.2,334.32,74.2,334.2,0.12000000000000455,"every50th actual0.04s row; 2s averaging supports overlap heavily in raw table; all retained targets modeled, no claims of all rows as independent measurements"
+100,0,6991,140,51.0,330.6,51.0,329.0,1.6000000000000227,"every50th actual0.04s row; 2s averaging supports overlap heavily in raw table; all retained targets modeled, no claims of all rows as independent measurements"
+100,1,6762,136,59.92,330.36,59.92,329.92,0.4399999999999977,"every50th actual0.04s row; 2s averaging supports overlap heavily in raw table; all retained targets modeled, no claims of all rows as independent measurements"

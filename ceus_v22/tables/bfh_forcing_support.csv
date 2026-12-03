@@ -1,0 +1,4 @@
+﻿phi,inflow_start,inflow_end,velocity_end,missing_tail_s,tail_not_measured,source_sha256,source_basis
+0,39.5,216.34,299.64,83.29999999999998,True,ccf54549776fd7081af7f933367eb5fec2b20e0a0dc691c007a62290bedcfd90,"original paper2.4 no baseflow, almost nil residual velocity; both extrapolation hypotheses explicitly conditional"
+50,55.74,231.52,334.96,103.43999999999997,True,f7b72b02ed442c973aa2e8e0d5d165f9b630d2a2f1a4b2cee1c172ef4d306a7d,"original paper2.4 no baseflow, almost nil residual velocity; both extrapolation hypotheses explicitly conditional"
+100,44.04,221.3,330.6,109.30000000000001,True,1a28e863db68d116786ed9d2fd418ae3eaa24a4d079b2f6c5d85a782dc857fe5,"original paper2.4 no baseflow, almost nil residual velocity; both extrapolation hypotheses explicitly conditional"

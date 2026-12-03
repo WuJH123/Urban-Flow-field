@@ -20,3 +20,15 @@ ceus_v21/**/*.csv text eol=lf
 ceus_v21/**/*.md text eol=lf
 ceus_v21/**/*.bib text eol=lf
 ceus_v21/**/*.txt text eol=lf
+run_ceus_v22.py text eol=lf
+ceus_v22/**/*.py text eol=lf
+ceus_v22/**/*.yaml text eol=lf
+ceus_v22/**/*.json text eol=lf
+ceus_v22/**/*.csv text eol=lf
+ceus_v22/**/*.md text eol=lf
+ceus_v22/**/*.bib text eol=lf
+ceus_v22/**/*.txt text eol=lf
+# Preserve the exact bytes signed before testing; Python accepts these frozen CRLF files on all platforms.
+ceus_v22/src/city_experiments.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+ceus_v22/src/city_models.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+ceus_v22/configs/protocol.yaml -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

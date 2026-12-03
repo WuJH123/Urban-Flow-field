@@ -1,0 +1,83 @@
+{
+  "figures": [
+    {
+      "figure": 1,
+      "png_shape": [
+        729,
+        2127,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 671
+    },
+    {
+      "figure": 2,
+      "png_shape": [
+        727,
+        2159,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 417
+    },
+    {
+      "figure": 3,
+      "png_shape": [
+        837,
+        1962,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 401
+    },
+    {
+      "figure": 4,
+      "png_shape": [
+        815,
+        1969,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 399
+    },
+    {
+      "figure": 5,
+      "png_shape": [
+        1308,
+        1968,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 692
+    },
+    {
+      "figure": 6,
+      "png_shape": [
+        812,
+        1969,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 312
+    },
+    {
+      "figure": 7,
+      "png_shape": [
+        770,
+        2188,
+        4
+      ],
+      "nonblank": true,
+      "pdf_pages": 1,
+      "pdf_text_chars": 539
+    }
+  ],
+  "passed": true,
+  "visual_QA": "Contact sheet visually inspected; negative evidence, source units and claim limits remain visible"
+}

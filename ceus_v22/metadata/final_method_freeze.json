@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-12-03T10:42:17Z",
+  "source_sha256": {
+    "value_core.py": "895c499ac36d915f4e91537104b633e80341fbdbb18b633374eed85924b02ece",
+    "city_experiments.py": "fe0c677c359038638a3dce396e1d80d2cc0c61f3491043825c807ab79ea56727",
+    "city_models.py": "1a0ab4de7e2bb6c16b8e27d06ac9ebd98a79591ff16542668d1c597f02c6b1d1",
+    "lab_value.py": "1a56b2a4376cb8b5dcc2fe7715aefeb36d6a60fa8ba911a4d34cfa436dbd615d"
+  },
+  "model_sha256": "498d4ac51ec95414e17d34d8b115f365b4a885145a15e4f432f7ae5cb4ddb000",
+  "protocol_sha256": "c6a6451cc7f4e53e4d782faea8075f02fa6c9382b139882b2ba19b74ddcd141a",
+  "new_histories_not_yet_generated": true,
+  "independent_cases": [
+    "H10",
+    "H11 controlled geometry modification"
+  ],
+  "Phi75": "BLOCKED: no independently digitized storage geometry; not substitute Phi50 or100",
+  "earlier_H06_H09": "exposed regression only",
+  "pre_freeze_fixes": [
+    "equal trace acceleration",
+    "same-fluid field interpolation",
+    "undefined dry-cell age handled as unknown",
+    "matched effective budgets use minimum physically available across strategies"
+  ]
+}

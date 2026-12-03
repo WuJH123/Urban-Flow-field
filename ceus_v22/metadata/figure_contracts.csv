@@ -1,0 +1,8 @@
+﻿figure,source_tables,conclusion,backend,statistics
+1,tables/predictive_value_summary.csv,"Ranking, calibration and safe acceptance require separate evidence.",Python matplotlib,descriptive grouped results; designs are not independent floods
+2,tables/bfh_forcing_support.csv;tables/source_PIV_support_audit.csv,Source availability and geometry constraints remain visible.,Python matplotlib,descriptive grouped results; designs are not independent floods
+3,tables/surface_conversion_robustness.csv;tables/bfh_full_support.csv,No single time block or conversion scenario stands for all experiments.,Python matplotlib,descriptive grouped results; designs are not independent floods
+4,tables/shared_bias_identifiability.csv;tables/visual_frontend_comparison.csv,Multiple image frontends do not remove geometric uncertainty or rank deficiency.,Python matplotlib,descriptive grouped results; designs are not independent floods
+5,tables/predictive_value_summary.csv;tables/observation_value_calibration.csv,V2 does not reliably identify detrimental real-reference updates or exceed V1 ranking.,Python matplotlib,descriptive grouped results; designs are not independent floods
+6,tables/paired_mobile_static_effects.csv;tables/observation_age_response.csv,Hydrograph shape alone cannot explain fixed/mobile ranking reversals.,Python matplotlib,descriptive grouped results; designs are not independent floods
+7,tables/grid_robustness_paired_metrics.csv;tables/observation_selection_regret.csv,Robust rankings in this grid test do not certify field velocity or predictive calibration.,Python matplotlib,descriptive grouped results; designs are not independent floods

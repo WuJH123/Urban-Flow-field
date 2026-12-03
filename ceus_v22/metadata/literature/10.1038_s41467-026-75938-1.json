@@ -1,0 +1,919 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          28
+        ]
+      ],
+      "date-time": "2026-08-28T00:17:11Z",
+      "timestamp": 1787876231715,
+      "version": "build-2784847793"
+    },
+    "reference-count": 92,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              29
+            ]
+          ],
+          "date-time": "2026-07-29T00:00:00Z",
+          "timestamp": 1785283200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              28
+            ]
+          ],
+          "date-time": "2026-08-28T00:00:00Z",
+          "timestamp": 1787875200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 30,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nat Commun"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Flooding poses a significant and growing challenge globally, threatening infrastructure, livelihoods, and public safety. However, current methods for detecting floods are limited in their spatiotemporal granularity and inequitable in their coverage. Here, we propose BayFlood, a method for fine-grained urban flood detection that identifies flooded street scenes in large-scale dashboard camera datasets using a vision-language model. We leverage the ability of modern vision-language models to identify floods even without large labeled datasets, which are typically unavailable. We comprehensively validate our approach using 1,440,184 images, showing that our model provides strong signal for floods across multiple cities and time periods and that our flood detections correlate with known external predictors of flood risk. We show our approach can be used to improve flood detection in New York City: our analysis detects floods in neighborhoods overlooked by current methods, identifies demographic biases in existing methods, and suggests locations for new flood sensors. This work underscores the potential of leveraging dense street-level imagery to significantly improve the understanding, detection, and management of flooding, and is more broadly applicable to detecting other objects and incidents from street scene data even when no labeled data is available.</jats:p>",
+    "DOI": "10.1038/s41467-026-75938-1",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          29
+        ]
+      ],
+      "date-time": "2026-07-29T13:16:00Z",
+      "timestamp": 1785330960000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Improving flood detection with large-scale dashboard camera data"
+    ],
+    "prefix": "10.1038",
+    "volume": "17",
+    "author": [
+      {
+        "given": "Matt",
+        "family": "Franchi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1988-792X",
+        "authenticated-orcid": false,
+        "given": "Nikhil",
+        "family": "Garg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wendy",
+        "family": "Ju",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6149-5567",
+        "authenticated-orcid": false,
+        "given": "Emma",
+        "family": "Pierson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          29
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "75938_CR1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-023-41888-1",
+        "volume": "14",
+        "author": "R Newman",
+        "year": "2023",
+        "unstructured": "Newman, R. & Noy, I. The global costs of extreme weather that are attributable to climate change. Nature Communications 14, 6103 (2023).",
+        "journal-title": "Nature Communications"
+      },
+      {
+        "key": "75938_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "3292",
+        "DOI": "10.1073/pnas.1222469111",
+        "volume": "111",
+        "author": "J Hinkel",
+        "year": "2014",
+        "unstructured": "Hinkel, J. et al. Coastal flood damage and adaptation costs under 21st century sea-level rise. Proceedings of the National Academy of Sciences 111, 3292–3297 (2014).",
+        "journal-title": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "key": "75938_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "330",
+        "DOI": "10.1080/01944360708977981",
+        "volume": "73",
+        "author": "SD Brody",
+        "year": "2007",
+        "unstructured": "Brody, S. D., Zahran, S., Maghelal, P., Grover, H. & Highfield, W. E. The Rising Costs of Floods: Examining the Impact of Planning and Development Decisions on Property Damage in Florida. Journal of the American Planning Association 73, 330–345 (2007).",
+        "journal-title": "Journal of the American Planning Association"
+      },
+      {
+        "key": "75938_CR4",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Evaluating the Economic Cost of Coastal Flooding. National Bureau of Economic Research https://doi.org/10.3386/w24918 (2018).",
+        "DOI": "10.3386/w24918"
+      },
+      {
+        "key": "75938_CR5",
+        "unstructured": "UN Office for Disaster Risk Reduction Human cost of disasters: An overview of the last 20 years. Technical report https://www.undrr.org/media/48008/download?startDownload=20250208 (2020)."
+      },
+      {
+        "key": "75938_CR6",
+        "unstructured": "Ritchie, H., Rosado, P., Roser, M. Natural Disasters. Our World in Data (2022)."
+      },
+      {
+        "key": "75938_CR7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-023-38297-9",
+        "volume": "14",
+        "author": "L Devitt",
+        "year": "2023",
+        "unstructured": "Devitt, L., Neal, J., Coxon, G., Savage, J. & Wagener, T. Flood hazard potential reveals global floodplain settlement patterns. Nature Communications 14, 2801 (2023).",
+        "journal-title": "Nature Communications"
+      },
+      {
+        "key": "75938_CR8",
+        "unstructured": "U.S. Congress Joint Economic Committee: JEC Report on Economic Cost of Flooding. Technical report (June 2024). https://www.jec.senate.gov/public/_cache/files/bc171a7e-2829-462d-8193-7b7c4d59a6e3/jec-report-on-economic-cost-of-flooding.pdf."
+      },
+      {
+        "key": "75938_CR9",
+        "unstructured": "National Weather Service Weather Related Fatality and Injury Statistics. Technical report https://www.weather.gov/media/hazstat/80year_2024.pdf (2024)."
+      },
+      {
+        "key": "75938_CR10",
+        "unstructured": "Kevin Duggan ’Cutting Corners’: City Juices Stats for Intersection Safety Upgrades - Streetsblog New York City https://nyc.streetsblog.org/2024/10/25/cutting-corners-city-juices-stats-for-intersection-safety-upgrades (2024)."
+      },
+      {
+        "key": "75938_CR11",
+        "unstructured": "NYU Tandon School of Engineering: FloodNet tracking system set for large expansion across all five boroughs thanks to $7.2 million from New York City (2023)."
+      },
+      {
+        "key": "75938_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "211",
+        "DOI": "10.1177/1078087415577796",
+        "volume": "52",
+        "author": "SL Minkoff",
+        "year": "2016",
+        "unstructured": "Minkoff, S. L. NYC 311: A Tract-Level Analysis of Citizen-Government Contacting in New York City. Urban Affairs Review 52, 211–246 (2016).",
+        "journal-title": "Urban Affairs Review"
+      },
+      {
+        "key": "75938_CR13",
+        "unstructured": "NYC OpenData: 311 Service Requests from 2010 to Present https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9 (2025)."
+      },
+      {
+        "key": "75938_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "101854",
+        "DOI": "10.1016/j.compenvurbsys.2022.101854",
+        "volume": "97",
+        "author": "C Agonafir",
+        "year": "2022",
+        "unstructured": "Agonafir, C. et al. A machine learning approach to evaluate the spatial variability of New York City’s 311 street flooding complaints. Computers, Environment and Urban Systems 97, 101854 (2022).",
+        "journal-title": "Computers, Environment and Urban Systems"
+      },
+      {
+        "key": "75938_CR15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu, Z., Garg, N. Equity in Resident Crowdsourcing: Measuring Under-reporting without Ground Truth Data. In: Proceedings of the 23rd ACM Conference on Economics and Computation, pp. 1016–1017. ACM, Boulder CO USA (2022).",
+        "DOI": "10.1145/3490486.3538283"
+      },
+      {
+        "key": "75938_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "21888",
+        "DOI": "10.1609/aaai.v38i20.30190",
+        "volume": "38",
+        "author": "G Agostini",
+        "year": "2024",
+        "unstructured": "Agostini, G., Pierson, E. & Garg, N. A Bayesian Spatial Model to Correct Under-Reporting in Urban Crowdsourcing. Proceedings of the AAAI Conference on Artificial Intelligence 38, 21888–21896 (2024).",
+        "journal-title": "Proceedings of the AAAI Conference on Artificial Intelligence"
+      },
+      {
+        "key": "75938_CR17",
+        "first-page": "025008",
+        "volume": "5",
+        "author": "J Lee",
+        "year": "2025",
+        "unstructured": "Lee, J., Berkelhammer, M., Park, S. Y. & Wilson, M. D. Analysis of urban flooding in Chicago based on crowdsourced data: drivers and the need for community-based mitigation strategies. Environmental Research: Infrastructure and Sustainability 5, 025008 (2025).",
+        "journal-title": "Environmental Research: Infrastructure and Sustainability"
+      },
+      {
+        "key": "75938_CR18",
+        "unstructured": "Balachandar, S., Sadhuka, S., Berger, B., Pierson, E., Garg, N.: Using gnns to model biased crowdsourced data for urban applications."
+      },
+      {
+        "key": "75938_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "7968",
+        "DOI": "10.1002/2017WR020917",
+        "volume": "53",
+        "author": "OEJ Wing",
+        "year": "2017",
+        "unstructured": "Wing, O. E. J. et al. Validation of a 30 m resolution flood hazard model of the conterminous United States. Water Resources Research 53, 7968–7986 (2017).",
+        "journal-title": "Water Resources Research"
+      },
+      {
+        "key": "75938_CR20",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Noh, S.J., Lee, J.-H., Lee, S., Seo, D.-J.: Retrospective Dynamic Inundation Mapping of Hurricane Harvey Flooding in the Houston Metropolitan Area Using High-Resolution Modeling and High-Performance Computing. Water 11 https://doi.org/10.3390/w11030597 (2019).Company: Multidisciplinary Digital Publishing Institute Distributor: Multidisciplinary Digital Publishing Institute Institution: Multidisciplinary Digital Publishing Institute Label: Multidisciplinary Digital Publishing Institute.",
+        "DOI": "10.3390/w11030597"
+      },
+      {
+        "key": "75938_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "2843",
+        "DOI": "10.5194/hess-25-2843-2021",
+        "volume": "25",
+        "author": "K Guo",
+        "year": "2021",
+        "unstructured": "Guo, K., Guan, M. & Yu, D. Urban surface water flood modelling - a comprehensive review of current models and future challenges. Hydrology and Earth System Sciences 25, 2843–2860 (2021).",
+        "journal-title": "Hydrology and Earth System Sciences"
+      },
+      {
+        "key": "75938_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "2021",
+        "DOI": "10.1029/2021WR031279",
+        "volume": "58",
+        "author": "JE Schubert",
+        "year": "2022",
+        "unstructured": "Schubert, J. E., Luke, A., AghaKouchak, A. & Sanders, B. F. A Framework for Mechanistic Flood Inundation Forecasting at the Metropolitan Scale. Water Resources Research 58, 2021–031279 (2022).",
+        "journal-title": "Water Resources Research"
+      },
+      {
+        "key": "75938_CR23",
+        "unstructured": "Environmental Protection, E. 2024 Stormwater Analysis. Technical report. https://www.nyc.gov/assets/dep/downloads/pdf/water/stormwater/2024-stormwater-analysis-report.pdf."
+      },
+      {
+        "key": "75938_CR24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ivanov, V.Y. et al. Breaking Down the Computational Barriers to Real-Time Urban Flood Forecasting. Geophysical Research Letters 48, 2021-093585 (2021).",
+        "DOI": "10.1029/2021GL093585"
+      },
+      {
+        "key": "75938_CR25",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Baumann, H., Ravn, N.H. & Schaum, A. Efficient Hydrodynamic Modelling of Urban Stormwater Systems for Real-Time Applications. Modelling 3, 464-480 (2022).",
+        "DOI": "10.3390/modelling3040030"
+      },
+      {
+        "key": "75938_CR26",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Trenberth, K.E. Changes in precipitation with climate change. Climate Research 47, 123-138 (2011).",
+        "DOI": "10.3354/cr00953"
+      },
+      {
+        "key": "75938_CR27",
+        "doi-asserted-by": "crossref",
+        "unstructured": "O’Keeffe, K.P., Anjomshoaa, A., Strogatz, S.H., Santi, P. & Ratti, C. Quantifying the sensing power of vehicle fleets. Proceedings of the National Academy of Sciences of the United States of America 116, 12752-12757 (2019).",
+        "DOI": "10.1073/pnas.1821667116"
+      },
+      {
+        "key": "75938_CR28",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Berland, A. & Lange, D.A. Google Street View shows promise for virtual street tree surveys. Urban Forestry & Urban Greening 21, 11-15 (2017).",
+        "DOI": "10.1016/j.ufug.2016.11.006"
+      },
+      {
+        "key": "75938_CR29",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Li, X., Ratti, C. & Seiferling, I. Quantifying the shade provision of street trees in urban landscape: A case study in Boston, USA, using Google Street View. Landscape and Urban Planning 169, 81-91 (2018).",
+        "DOI": "10.1016/j.landurbplan.2017.08.011"
+      },
+      {
+        "key": "75938_CR30",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Branson, S. et al. From Google Maps to a fine-grained catalog of street trees. ISPRS Journal of Photogrammetry and Remote Sensing 135, 13-30 (2018).",
+        "DOI": "10.1016/j.isprsjprs.2017.11.008"
+      },
+      {
+        "key": "75938_CR31",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Campbell, A., Both, A. & Sun, Q.C. Detecting and mapping traffic signs from Google Street View images using deep learning and GIS. Computers, Environment and Urban Systems 77, 101350 (2019).",
+        "DOI": "10.1016/j.compenvurbsys.2019.101350"
+      },
+      {
+        "key": "75938_CR32",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hara, K., Sun, J., Moore, R., Jacobs, D. & Froehlich, J. Tohme: detecting curb ramps in google street view using crowdsourcing, computer vision, and machine learning. In: Proceedings of the 27th Annual ACM Symposium on User Interface Software and Technology. UIST ’14, pp. 189–204. Association for Computing Machinery, New York, NY, USA https://doi.org/10.1145/2642918.2647403 (2014).",
+        "DOI": "10.1145/2642918.2647403"
+      },
+      {
+        "key": "75938_CR33",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Vishnani, V., Adhya, A., Bajpai, C., Chimurkar, P. & Khandagle, K. Manhole Detection using Image Processing on Google Street View imagery. In: 2020 Third International Conference on Smart Systems and Inventive Technology (ICSSIT), pp. 684–688 https://doi.org/10.1109/ICSSIT48917.2020.9214219 (2020).",
+        "DOI": "10.1109/ICSSIT48917.2020.9214219"
+      },
+      {
+        "key": "75938_CR34",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Franchi, M., Zamfirescu-Pereira, J.D., Ju, W. & Pierson, E. Detecting disparities in police deployments using dashcam data. In: Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency. FAccT ’23, pp. 534–544. Association for Computing Machinery, New York, NY, USA https://doi.org/10.1145/3593013.3594020 (2023).",
+        "DOI": "10.1145/3593013.3594020"
+      },
+      {
+        "key": "75938_CR35",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Franchi, M., Dey, D. & Ju, W. Towards Instrumented Fingerprinting of Urban Traffic: A Novel Methodology using Distributed Mobile Point-of-View Cameras. In: Proceedings of the 16th International Conference on Automotive User Interfaces and Interactive Vehicular Applications. AutomotiveUI ’24, pp. 53–62. Association for Computing Machinery, New York, NY, USA https://doi.org/10.1145/3640792.3675740 (2024).",
+        "DOI": "10.1145/3640792.3675740"
+      },
+      {
+        "key": "75938_CR36",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sheng, H., Yao, K. & Goel, S. Surveilling surveillance: Estimating the prevalence of surveillance cameras with street view data. In: Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society, pp. 221–230 (2021).",
+        "DOI": "10.1145/3461702.3462525"
+      },
+      {
+        "key": "75938_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "13108",
+        "DOI": "10.1073/pnas.1700035114",
+        "volume": "114",
+        "author": "T Gebru",
+        "year": "2017",
+        "unstructured": "Gebru, T. et al. Using deep learning and Google Street View to estimate the demographic makeup of neighborhoods across the United States. Proceedings of the National Academy of Sciences 114, 13108–13113 (2017).",
+        "journal-title": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "key": "75938_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "337",
+        "DOI": "10.1016/j.apgeog.2015.07.010",
+        "volume": "63",
+        "author": "L Yin",
+        "year": "2015",
+        "unstructured": "Yin, L., Cheng, Q., Wang, Z. & Shao, Z. ‘Big data’ for pedestrian volume: Exploring the use of Google Street View images for pedestrian counts. Applied Geography 63, 337–345 (2015).",
+        "journal-title": "Applied Geography"
+      },
+      {
+        "key": "75938_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "94",
+        "DOI": "10.1016/j.amepre.2010.09.034",
+        "volume": "40",
+        "author": "AG Rundle",
+        "year": "2011",
+        "unstructured": "Rundle, A. G., Bader, M. D. M., Richards, C. A., Neckerman, K. M. & Teitler, J. O. Using Google Street View to Audit Neighborhood Environments. American Journal of Preventive Medicine 40, 94–100 (2011).",
+        "journal-title": "American Journal of Preventive Medicine"
+      },
+      {
+        "key": "75938_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "147",
+        "DOI": "10.1016/j.apgeog.2016.09.024",
+        "volume": "76",
+        "author": "L Yin",
+        "year": "2016",
+        "unstructured": "Yin, L. & Wang, Z. Measuring visual enclosure for street walkability: Using machine learning algorithms and Google Street View imagery. Applied Geography 76, 147–153 (2016).",
+        "journal-title": "Applied Geography"
+      },
+      {
+        "key": "75938_CR41",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Franchi, M., Parreira, M.T., Bu, F. & Ju, W. The Robotability Score: Enabling Harmonious Robot Navigation on Urban Streets. In: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems. CHI ’25, pp. 1–17. Association for Computing Machinery, New York, NY, USA https://doi.org/10.1145/3706598.3714009 (2025).",
+        "DOI": "10.1145/3706598.3714009"
+      },
+      {
+        "key": "75938_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "0212814",
+        "DOI": "10.1371/journal.pone.0212814",
+        "volume": "14",
+        "author": "L Ilic",
+        "year": "2019",
+        "unstructured": "Ilic, L., Sawada, M. & Zarzelli, A. Deep mapping gentrification in a large Canadian city using deep learning and Google Street View. PLOS ONE 14, 0212814 (2019).",
+        "journal-title": "PLOS ONE"
+      },
+      {
+        "key": "75938_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "7571",
+        "DOI": "10.1073/pnas.1619003114",
+        "volume": "114",
+        "author": "N Naik",
+        "year": "2017",
+        "unstructured": "Naik, N., Kominers, S. D., Raskar, R., Glaeser, E. L. & Hidalgo, C. A. Computer vision uncovers predictors of physical urban change. Proceedings of the National Academy of Sciences 114, 7571–7576 (2017).",
+        "journal-title": "Proceedings of the National Academy of Sciences"
+      },
+      {
+        "key": "75938_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "177",
+        "DOI": "10.1561/0600000071",
+        "volume": "10",
+        "author": "A Kovashka",
+        "year": "2016",
+        "unstructured": "Kovashka, A., Russakovsky, O., Fei-Fei, L. & Grauman, K. Crowdsourcing in computer vision. Foundations and Trends®in computer graphics and Vision 10, 177–243 (2016).",
+        "journal-title": "Foundations and Trends®in computer graphics and Vision"
+      },
+      {
+        "key": "75938_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "429",
+        "DOI": "10.3233/IDA-2002-6504",
+        "volume": "6",
+        "author": "N Japkowicz",
+        "year": "2002",
+        "unstructured": "Japkowicz, N. & Stephen, S. The class imbalance problem: A systematic study1. Intelligent Data Analysis 6, 429–449 (2002).",
+        "journal-title": "Intelligent Data Analysis"
+      },
+      {
+        "key": "75938_CR46",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Radford, A. et al. Learning Transferable Visual Models From Natural Language Supervision. arXiv. arXiv:2103.00020 [cs] https://doi.org/10.48550/arXiv.2103.00020 (2021).",
+        "DOI": "10.48550/arXiv.2103.00020"
+      },
+      {
+        "key": "75938_CR47",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Li, J., Li, D., Savarese, S. & Hoi, S. BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models. arXiv. arXiv:2301.12597 [cs] https://doi.org/10.48550/arXiv.2301.12597 (2023).",
+        "DOI": "10.48550/arXiv.2301.12597"
+      },
+      {
+        "key": "75938_CR48",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Tong, S. et al. Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs. arXiv. arXiv:2406.16860 https://doi.org/10.48550/arXiv.2406.16860 (2024).",
+        "DOI": "10.48550/arXiv.2406.16860"
+      },
+      {
+        "key": "75938_CR49",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Yang, T.-H., Wijaya, O.T., Ardianto, S. & Christian, A.B. A Novel Multimodal Large Language Model-Based Approach for Urban Flood Detection Using Open-Access Closed Circuit Television in Bandung, Indonesia. Water 17 https://doi.org/10.3390/w17182739 (2025).",
+        "DOI": "10.3390/w17182739"
+      },
+      {
+        "key": "75938_CR50",
+        "unstructured": "Liu, Z., Mohammadi, N. & Taylor, J.E. FloodVision: Urban Flood Depth Estimation Using Foundation Vision-Language Models and Domain Knowledge Graph. arXiv preprint arXiv:2509.04772 (2025)."
+      },
+      {
+        "key": "75938_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "2024",
+        "DOI": "10.1029/2024WR039494",
+        "volume": "61",
+        "author": "H Lyu",
+        "year": "2025",
+        "unstructured": "Lyu, H., Zhou, S., Wang, Z., Fu, G. & Zhang, C. Assessing Large Multimodal Models for Urban Floodwater Depth Estimation. Water Resources Research 61, 2024–039494 (2025).",
+        "journal-title": "Water Resources Research"
+      },
+      {
+        "key": "75938_CR52",
+        "unstructured": "Vivian Camacho: Flood Event Review - New York City, September 2023 https://previsico.com/insights/flood-event-review--new-york-city-september-2023 (2023)."
+      },
+      {
+        "key": "75938_CR53",
+        "unstructured": "NBC New York: LaGuardia Airport’s Terminal A reopens after flooding, travelers walking in inches of water. NBC New York (2023)."
+      },
+      {
+        "key": "75938_CR54",
+        "unstructured": "News, A.B.C.: 28 rescued in ’historic’ New York storm, state of emergency to remain: Gov. Hochul. https://abcnews.go.com/US/28-rescued-historic-new-york-storm-state-emergency/story?id=103624543."
+      },
+      {
+        "key": "75938_CR55",
+        "unstructured": "The Associated Press New York swamped by record-breaking rainfall as more downpours expected Saturday : NPR https://www.npr.org/2023/09/30/1202824340/new-york-swamped-by-record-breaking-rainfall-as-more-downpours-expected-saturday (2023)."
+      },
+      {
+        "key": "75938_CR56",
+        "unstructured": "Spectrum News Staff New York City Live updates: Heavy rain soaks New York City https://ny1.com/nyc/all-boroughs/weather/2023/12/18/new-york-city-rain-live-blog-december-18-2023 (2023)."
+      },
+      {
+        "key": "75938_CR57",
+        "unstructured": "Wikipedia: January 10–13, 2024 North American storm complex https://en.wikipedia.org/w/index.php?title=January_10 (2026)."
+      },
+      {
+        "key": "75938_CR58",
+        "unstructured": "Potent Storm Drenches California - NASA Science. Section: Earth Observatory https://science.nasa.gov/earth/earth-observatory/potent-storm-drenches-california-152414/ (2024)."
+      },
+      {
+        "key": "75938_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "2023",
+        "DOI": "10.1029/2023WR036806",
+        "volume": "60",
+        "author": "C Mydlarz",
+        "year": "2024",
+        "unstructured": "Mydlarz, C. et al. FloodNet: Low-Cost Ultrasonic Sensors for Real-Time Measurement of Hyperlocal, Street-Level Floods in New York City. Water Resources Research 60, 2023–036806 (2024).",
+        "journal-title": "Water Resources Research"
+      },
+      {
+        "key": "75938_CR60",
+        "unstructured": "NYC OpenData: NYCDEP Citywide Catch Basins https://data.cityofnewyork.us/Environment/NYCDEP-Citywide-Catch-Basins/2w2g-fk3i/about_data (2026)."
+      },
+      {
+        "key": "75938_CR61",
+        "unstructured": "NYC OpenData: 1 foot Digital Elevation Model (DEM) Integer Raster ∣ NYC Open Data https://data.cityofnewyork.us/City-Government/1-foot-Digital-Elevation-Model-DEM-Integer-Raster/7kuu-zah7/about_data (2024)."
+      },
+      {
+        "key": "75938_CR62",
+        "unstructured": "U.S. Census Bureau, U.S.D.O.C. ACS Demographic and Housing Estimates. U.S. Census Bureau."
+      },
+      {
+        "key": "75938_CR63",
+        "unstructured": "U.S. Census Bureau, U.S.D.O.C.: Educational Attainment. U.S. Census Bureau."
+      },
+      {
+        "key": "75938_CR64",
+        "unstructured": "U.S. Census Bureau, U.S.D.O.C.: Limited English Speaking Households. U.S. Census Bureau."
+      },
+      {
+        "key": "75938_CR65",
+        "unstructured": "U.S. Census Bureau, U.S.D.O.C.: Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars). U.S. Census Bureau."
+      },
+      {
+        "key": "75938_CR66",
+        "unstructured": "U.S. Census Bureau, U.S.D.O.C.: Types of Computers and Internet Subscriptions. U.S. Census Bureau."
+      },
+      {
+        "key": "75938_CR67",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-024-50347-4",
+        "volume": "15",
+        "author": "SK Balaian",
+        "year": "2024",
+        "unstructured": "Balaian, S. K., Sanders, B. F. & Abdolhosseini Qomi, M. J. How urban form impacts flooding. Nature Communications 15, 6911 (2024).",
+        "journal-title": "Nature Communications"
+      },
+      {
+        "key": "75938_CR68",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1038/s43588-023-00572-6",
+        "volume": "4",
+        "author": "Z Liu",
+        "year": "2024",
+        "unstructured": "Liu, Z., Bhandaram, U. & Garg, N. Quantifying spatial under-reporting disparities in resident crowdsourcing. Nature Computational Science 4, 57–65 (2024).",
+        "journal-title": "Nature Computational Science"
+      },
+      {
+        "key": "75938_CR69",
+        "doi-asserted-by": "publisher",
+        "first-page": "102503",
+        "DOI": "10.1016/j.scs.2020.102503",
+        "volume": "64",
+        "author": "CE Kontokosta",
+        "year": "2021",
+        "unstructured": "Kontokosta, C. E. & Hong, B. Bias in smart city governance: How socio-spatial disparities in 311 complaint behavior impact the fairness of data-driven decisions. Sustainable Cities and Society 64, 102503 (2021).",
+        "journal-title": "Sustainable Cities and Society"
+      },
+      {
+        "key": "75938_CR70",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Kontokosta, C., Hong, B. & Korsberg, K.: Equity in 311 Reporting: Understanding Socio-Spatial Differentials in the Propensity to Complain. arXiv. arXiv:1710.02452 [cs] https://doi.org/10.48550/arXiv.1710.02452 (2017).",
+        "DOI": "10.48550/arXiv.1710.02452"
+      },
+      {
+        "key": "75938_CR71",
+        "unstructured": "Jung, J., Corbett-Davies, S., Gaebler, J.D., Shroff, R. & Goel, S. Mitigating Included- and Omitted-Variable Bias in Estimates of Disparate Impact (2018)."
+      },
+      {
+        "key": "75938_CR72",
+        "doi-asserted-by": "publisher",
+        "first-page": "177",
+        "DOI": "10.1287/moor.3.3.177",
+        "volume": "3",
+        "author": "GL Nemhauser",
+        "year": "1978",
+        "unstructured": "Nemhauser, G. L. & Wolsey, L. A. Best Algorithms for Approximating the Maximum of a Submodular Set Function. Mathematics of Operations Research 3, 177–188 (1978).",
+        "journal-title": "Mathematics of Operations Research"
+      },
+      {
+        "key": "75938_CR73",
+        "unstructured": "Ceferino, L. et al. Connected Cities for Smart Mobility toward Accessible and Resilient Transportation Center (C2SMART), New York University Developing a Framework to Optimize Floodnet Sensor Deployments around NYC for Equitable and Impact-Based Hyper-Local Street-Level Flood Monitoring and Data Collection. Technical report (June 2023). https://rosap.ntl.bts.gov/view/dot/68526."
+      },
+      {
+        "key": "75938_CR74",
+        "unstructured": "C.J. Driscoll & Associates: U.S. Mobile Resource Management Systems Market Study. Technical Report 8 http://www.cjdriscoll.com/services/ (2025)."
+      },
+      {
+        "key": "75938_CR75",
+        "first-page": "406",
+        "volume": "1",
+        "author": "C Canel",
+        "year": "2019",
+        "unstructured": "Canel, C. et al. Scaling Video Analytics on Constrained Edge Nodes. Proceedings of Machine Learning and Systems 1, 406–417 (2019).",
+        "journal-title": "Proceedings of Machine Learning and Systems"
+      },
+      {
+        "key": "75938_CR76",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Shapira, D.R., Franchi, M. & Ju, W. Fingerprinting NYC’s Scaffolding Problem with Longitudinal Dashcam Data. In: Goodspeed, R., Suel, E., Chen, H., Barros, J., Pettit, C. (eds.) Digital-Era Urban Transformations, pp. 155–178. Springer, Cham https://doi.org/10.1007/978-3-031-98300-9_10 (2025).",
+        "DOI": "10.1007/978-3-031-98300-9_10"
+      },
+      {
+        "key": "75938_CR77",
+        "unstructured": "NYC DOT: Survey ∣ Pedestrian Ramp Program https://www.nycpedramps.info/survey (2022)."
+      },
+      {
+        "key": "75938_CR78",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Franchi, M. et al. Privacy of Groups in Dense Street Imagery. In: Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency. FAccT ’25, pp. 2874–2891. Association for Computing Machinery, New York, NY, USA https://doi.org/10.1145/3715275.3732185 (2025).",
+        "DOI": "10.1145/3715275.3732185"
+      },
+      {
+        "key": "75938_CR79",
+        "doi-asserted-by": "publisher",
+        "first-page": "104217",
+        "DOI": "10.1016/j.landurbplan.2021.104217",
+        "volume": "215",
+        "author": "F Biljecki",
+        "year": "2021",
+        "unstructured": "Biljecki, F. & Ito, K. Street view imagery in urban analytics and GIS: A review. Landscape and Urban Planning 215, 104217 (2021).",
+        "journal-title": "Landscape and Urban Planning"
+      },
+      {
+        "key": "75938_CR80",
+        "doi-asserted-by": "publisher",
+        "unstructured": "See, L. A Review of Citizen Science and Crowdsourcing in Applications of Pluvial Flooding. Frontiers in Earth Science https://doi.org/10.3389/feart.2019.00044 (2019).",
+        "DOI": "10.3389/feart.2019.00044"
+      },
+      {
+        "key": "75938_CR81",
+        "doi-asserted-by": "publisher",
+        "first-page": "240",
+        "DOI": "10.1016/j.healthplace.2018.07.001",
+        "volume": "52",
+        "author": "A Rzotkiewicz",
+        "year": "2018",
+        "unstructured": "Rzotkiewicz, A., Pearson, A. L., Dougherty, B. V., Shortridge, A. & Wilson, N. Systematic review of the use of Google Street View in health research: Major themes, strengths, weaknesses and possibilities for future research. Health & Place 52, 240–246 (2018).",
+        "journal-title": "Health & Place"
+      },
+      {
+        "key": "75938_CR82",
+        "unstructured": "Liu, H. et al. Llava-next: Improved reasoning, ocr, and world knowledge https://hliu.cc/publications/(2024)."
+      },
+      {
+        "key": "75938_CR83",
+        "doi-asserted-by": "publisher",
+        "unstructured": "OpenAI: GPT-4 Technical Report. arXiv. arXiv:2303.08774 [cs] https://doi.org/10.48550/arXiv.2303.08774 (2024).",
+        "DOI": "10.48550/arXiv.2303.08774"
+      },
+      {
+        "key": "75938_CR84",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Landis, J.R. & Koch, G.G.: The measurement of observer agreement for categorical data. biometrics, 159–174 (1977).",
+        "DOI": "10.2307/2529310"
+      },
+      {
+        "key": "75938_CR85",
+        "doi-asserted-by": "publisher",
+        "first-page": "276",
+        "DOI": "10.11613/BM.2012.031",
+        "volume": "22",
+        "author": "ML McHugh",
+        "year": "2012",
+        "unstructured": "McHugh, M. L. Interrater reliability: the kappa statistic. Biochemia medica 22, 276–282 (2012).",
+        "journal-title": "Biochemia medica"
+      },
+      {
+        "key": "75938_CR86",
+        "doi-asserted-by": "publisher",
+        "first-page": "100301",
+        "DOI": "10.1016/j.sste.2019.100301",
+        "volume": "31",
+        "author": "M Morris",
+        "year": "2019",
+        "unstructured": "Morris, M. et al. Bayesian hierarchical spatial models: Implementing the besag york mollié model in stan. Spatial and spatio-temporal epidemiology 31, 100301 (2019).",
+        "journal-title": "Spatial and spatio-temporal epidemiology"
+      },
+      {
+        "key": "75938_CR87",
+        "first-page": "733",
+        "volume": "82",
+        "author": "J Besag",
+        "year": "1995",
+        "unstructured": "Besag, J. & Kooperberg, C. On conditional and intrinsic autoregressions. Biometrika 82, 733–746 (1995).",
+        "journal-title": "Biometrika"
+      },
+      {
+        "key": "75938_CR88",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Brooks, S., Gelman, A., Jones, G., & Meng, X.-L. Handbook of Markov Chain Monte Carlo. (Chapman and Hall/CRC, New York, 2011). https://doi.org/10.1201/b10905.",
+        "DOI": "10.1201/b10905"
+      },
+      {
+        "key": "75938_CR89",
+        "unstructured": "Chen, T., Fox, E. & Guestrin, C. Stochastic gradient hamiltonian monte carlo. In: International Conference on Machine Learning, pp. 1683–1691 (2014)."
+      },
+      {
+        "key": "75938_CR90",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Carpenter, B. et al. Stan: A probabilistic programming language. Journal of statistical software 76 (2017).",
+        "DOI": "10.18637/jss.v076.i01"
+      },
+      {
+        "key": "75938_CR91",
+        "unstructured": "NYC Department of Environmental Protection: NYC Stormwater Flood Model Viewer - Moderate Flood (2.13in/hr) with Current Sea Levels. NYC OpenData https://experience.arcgis.com/experience/6f5482ced986448a8ba86a0e9bb8ad88/page/Page-1?views=Moderate-2.13-2 (2024)."
+      },
+      {
+        "key": "75938_CR92",
+        "unstructured": "FloodNet NYC: FloodNet Data Download Survey https://docs.google.com/forms/d/e/1FAIpQLSegcOon4Dv5WZMBKJuh3qWco8ugR4qntl6ri0EsS-qG7nFs4Q/viewform (2025)."
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-75938-1",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-75938-1.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-75938-1.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ],
+      "date-time": "2026-08-27T23:20:00Z",
+      "timestamp": 1787872800000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41467-026-75938-1"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          29
+        ]
+      ]
+    },
+    "references-count": 92,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "75938"
+    ],
+    "URL": "https://doi.org/10.1038/s41467-026-75938-1",
+    "relation": {},
+    "ISSN": [
+      "2041-1723"
+    ],
+    "issn-type": [
+      {
+        "value": "2041-1723",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          29
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "5 September 2025",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "13 July 2026",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "29 July 2026",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "label": "Competing interests",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics"
+        }
+      }
+    ],
+    "article-number": "9208"
+  }
+}

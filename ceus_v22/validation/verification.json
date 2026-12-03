@@ -1,0 +1,13 @@
+{
+  "numeric": {
+    "checks": 20486,
+    "failed": 0,
+    "primary_losses_recomputed": 2394,
+    "scope": "Stored predictions, realized losses, ranks, supports, source scalar sequences and frontend common masks; forecaster implementation covered by separate algebra/no-truth tests, not independently reimplemented here"
+  },
+  "checks": 46,
+  "failed": 0,
+  "engineering_verified": true,
+  "scientific_prediction_claim_determined_separately": true,
+  "no_physical_truth_certificate": true
+}

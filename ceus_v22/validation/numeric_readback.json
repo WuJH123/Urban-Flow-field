@@ -1,0 +1,6 @@
+{
+  "checks": 20486,
+  "failed": 0,
+  "primary_losses_recomputed": 2394,
+  "scope": "Stored predictions, realized losses, ranks, supports, source scalar sequences and frontend common masks; forecaster implementation covered by separate algebra/no-truth tests, not independently reimplemented here"
+}

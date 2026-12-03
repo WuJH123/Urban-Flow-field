@@ -1,0 +1,10 @@
+﻿stage,status,scope
+P00,PASS,Freeze v2.1 and independently audit original arrays
+P01,PASS_LIMITED,Full prescribed laboratory support with explicit limits
+P02,PASS_LIMITED,Controlled identifiability and signal retention
+P03,FAIL,Implementation executed; reliable predictive-use scientific claim fails
+P04,PASS_LIMITED,Predefined geometry-stratified ablations
+P05,PASS_LIMITED,Crossed background types and age-only controls
+P06,PASS_LIMITED,Two fresh histories and paired grid experiments
+P07,PASS_LIMITED,Three existing image frontends and external synthetic crop
+P08,PASS_LIMITED,"Updated figures, evidence manuscript and local reproducible research bundle; no formal DOI"

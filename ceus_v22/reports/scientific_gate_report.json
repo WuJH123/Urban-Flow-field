@@ -1,0 +1,61 @@
+{
+  "research_decision": "PREDICTIVE_CORE_NOT_SUPPORTED",
+  "mechanism_evidence": "SUPPORTED_LIMITED",
+  "predictive_deployment_authorized": false,
+  "publication_readiness": "NOT_READY_FOR_RELIABLE_PREDICTIVE_METHOD_CLAIMS",
+  "engineering_verified": true,
+  "historical_v21_decision": "MECHANISM_SUPPORTED preserved",
+  "gates": [
+    {
+      "gate": "G1",
+      "status": "PASS_LIMITED",
+      "task": "真实实验全预定支持",
+      "reason": "全部八布局/六留出/四转换完整汇总；BFH三HLSS完整2s稀疏目标；CE来源矛盾未唯一修复、尾部Q为条件假设",
+      "evidence": "tables/real_experiment_full_support.csv"
+    },
+    {
+      "gate": "G2",
+      "status": "PASS_LIMITED",
+      "task": "共享误差可辨识性",
+      "reason": "四受控条件确认全局偏移秩亏；经验先验和多片段不足以替代独立几何偏差锚点",
+      "evidence": "tables/shared_bias_identifiability.csv"
+    },
+    {
+      "gate": "G3",
+      "status": "FAIL",
+      "task": "可靠价值预测",
+      "reason": "无真值计算与独立排名已实现，但V2未超越V1且真实视觉参考负例识别不成立；不是调低阈值即可通过",
+      "evidence": "tables/predictive_value_summary.csv"
+    },
+    {
+      "gate": "G4",
+      "status": "PASS_LIMITED",
+      "task": "水力空间机制",
+      "reason": "几何预定义分层、路径和欧氏消融完成；未发现可外推的统一拓扑领先规律",
+      "evidence": "tables/hydraulic_topology_stratified_metrics.csv"
+    },
+    {
+      "gate": "G5",
+      "status": "PASS_LIMITED",
+      "task": "固定/移动优势转换",
+      "reason": "同一过程交叉背景误差、同预算对照、同位置同数量年龄干预完成；路径非实地车辆路线",
+      "evidence": "tables/paired_mobile_static_effects.csv"
+    },
+    {
+      "gate": "G6",
+      "status": "PASS_LIMITED",
+      "task": "冻结独立与网格稳健性",
+      "reason": "H10/H11新增过程含一个受控新障碍布局；H08/H09三网格实际配对重算；非跨真实城市",
+      "evidence": "tables/final_independent_validation.csv"
+    },
+    {
+      "gate": "G7",
+      "status": "PASS_LIMITED",
+      "task": "视觉前端依赖",
+      "reason": "NCC/Farneback/两级变形PIV同图像同位姿比较及Bodart外部固定裁剪；RAFT环境/权重不具备，不宣称测试",
+      "evidence": "tables/visual_frontend_comparison.csv"
+    }
+  ],
+  "not_new_dataset_release": true,
+  "no_score_based_acceptance": true
+}

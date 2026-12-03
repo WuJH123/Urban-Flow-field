@@ -1,0 +1,10 @@
+﻿method,reference_time_hypothesis,native_n,native_EPE,coverage,common_n,common_EPE,source,time_index_not_selected_by_error
+NCC,forward,196,0.07726489057244941,1.0,58,0.06423995464609324,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+Farneback,forward,196,0.6257666190817924,1.0,58,0.7163484084618259,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+two_pass_PIV,forward,58,0.06592612416103107,0.29591836734693877,58,0.06592612416103107,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+NCC,next,196,0.10846238535985324,1.0,58,0.08193214258688825,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+Farneback,next,196,0.628214121883122,1.0,58,0.7159133459385858,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+two_pass_PIV,next,58,0.0786771209672163,0.29591836734693877,58,0.0786771209672163,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+NCC,center,196,0.09151627176014743,1.0,58,0.07195809369163396,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+Farneback,center,196,0.6259137545439211,1.0,58,0.7158574222767096,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True
+two_pass_PIV,center,58,0.07018576275400482,0.29591836734693877,58,0.07018576275400482,"Bodart6956608,01_particles fixed512x512 crop frame0->1; not a full-video reproduction",True

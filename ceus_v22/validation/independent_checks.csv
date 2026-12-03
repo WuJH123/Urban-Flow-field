@@ -1,0 +1,47 @@
+﻿check,passed,detail
+frozen value parameters unchanged,True,
+frozen scientific protocol unchanged,True,
+method source frozen or explicitly amended,True,value_core.py
+method source frozen or explicitly amended,True,city_experiments.py
+method source frozen or explicitly amended,True,city_models.py
+method source frozen or explicitly amended,True,lab_value.py
+new history generated after initial method freeze,True,H10
+new history generated after initial method freeze,True,H11
+algebra and no-truth intervention tests executed,True,
+v2.1 historical files unchanged,True,[]
+grid fixed coordinates,True,"('H08', 'fixed')"
+grid fixed area-time target weights,True,"('H08', 'fixed')"
+grid fixed measurement schedule,True,"('H08', 'fixed')"
+grid fixed coordinates,True,"('H08', 'fixed')"
+grid fixed area-time target weights,True,"('H08', 'fixed')"
+grid fixed measurement schedule,True,"('H08', 'fixed')"
+grid fixed coordinates,True,"('H08', 'moving')"
+grid fixed area-time target weights,True,"('H08', 'moving')"
+grid fixed measurement schedule,True,"('H08', 'moving')"
+grid fixed coordinates,True,"('H08', 'moving')"
+grid fixed area-time target weights,True,"('H08', 'moving')"
+grid fixed measurement schedule,True,"('H08', 'moving')"
+grid fixed coordinates,True,"('H08', 'multipath')"
+grid fixed area-time target weights,True,"('H08', 'multipath')"
+grid fixed measurement schedule,True,"('H08', 'multipath')"
+grid fixed coordinates,True,"('H08', 'multipath')"
+grid fixed area-time target weights,True,"('H08', 'multipath')"
+grid fixed measurement schedule,True,"('H08', 'multipath')"
+grid fixed coordinates,True,"('H09', 'fixed')"
+grid fixed area-time target weights,True,"('H09', 'fixed')"
+grid fixed measurement schedule,True,"('H09', 'fixed')"
+grid fixed coordinates,True,"('H09', 'fixed')"
+grid fixed area-time target weights,True,"('H09', 'fixed')"
+grid fixed measurement schedule,True,"('H09', 'fixed')"
+grid fixed coordinates,True,"('H09', 'moving')"
+grid fixed area-time target weights,True,"('H09', 'moving')"
+grid fixed measurement schedule,True,"('H09', 'moving')"
+grid fixed coordinates,True,"('H09', 'moving')"
+grid fixed area-time target weights,True,"('H09', 'moving')"
+grid fixed measurement schedule,True,"('H09', 'moving')"
+grid fixed coordinates,True,"('H09', 'multipath')"
+grid fixed area-time target weights,True,"('H09', 'multipath')"
+grid fixed measurement schedule,True,"('H09', 'multipath')"
+grid fixed coordinates,True,"('H09', 'multipath')"
+grid fixed area-time target weights,True,"('H09', 'multipath')"
+grid fixed measurement schedule,True,"('H09', 'multipath')"

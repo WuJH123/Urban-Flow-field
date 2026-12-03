@@ -1,0 +1,4 @@
+﻿claim,status,statement,evidence
+C1,SUPPORTED_LIMITED,Source-supported laboratory information and actual-image losses have bounded physical evidence,real_experiment_full_support.csv;visual_frontend_comparison.csv
+C2,NOT_SUPPORTED_FOR_RELIABLE_ACCEPT_REJECT,"Truth-free rankings exist, but calibrated value and harmful-observation detection are unproven",predictive_value_summary.csv;observation_selection_regret.csv
+C3,SUPPORTED_LIMITED,Background-error type and controlled observation age change fixed/mobile trade-offs; no universal rule,paired_mobile_static_effects.csv;observation_age_response.csv

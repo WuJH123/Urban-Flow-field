@@ -1,0 +1,9 @@
+﻿layout,n_inputs,mean_blockage_ratio,reachable_reference_grid_area_within_04m,component_coverage,effective_covariance_rank,local_fluid_inscribed_diameter_m,definition
+BD,60,1.088049826983238,1.6500000000000001,1.0,33.22891872786958,0.13999999999999968,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+BS,60,1.0951365257817183,1.665,1.0,32.21592974183991,0.13999999999999968,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+BU,60,1.0748775303667093,1.6775,1.0,35.80618111596098,0.13999999999999968,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+CE,60,1.0603233651835313,1.8800000000000001,1.0,35.12272526027973,0.2580624847486569,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+CO,60,1.0424184283826676,1.3625,1.0,28.40541462727841,0.10000000000000009,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+Px5,60,1.0774860436108462,1.6300000000000001,1.0,32.06561701168872,0.11999999999999987,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+Py5,60,1.0760450240338661,1.5275,1.0,32.85212225717158,0.11186064220396955,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage
+Ref,60,1.0815224482251025,1.405,1.0,31.05438470299121,0.10000000000000009,sampled reference-valid fluid graph and geometry; not vehicle graph or full city building coverage

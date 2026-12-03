@@ -1,0 +1,7 @@
+{
+  "candidate_update": "EPE columns describe potential candidate updates even if the decision is BACKGROUND; actual policy utility uses zero incremental value for retained background",
+  "aggregate_predicted_value": "mean of componentwise worst-case sensitivity values",
+  "lower_upper": "loose component-envelope bounds; not calibrated confidence intervals",
+  "decision_timing": "before assimilation, after acquisition quality known",
+  "all_use_not_success": true
+}

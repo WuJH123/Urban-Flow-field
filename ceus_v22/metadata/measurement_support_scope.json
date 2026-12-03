@@ -1,0 +1,7 @@
+{
+  "full_support": "all prespecified source-valid2s-thinned velocity targets over full original observation period; not all raw0.04s rows or unknown water domain",
+  "BFH_missing_forcing": "below-meter-range leading/trailing missing values: zero/hold conditional continuations, never labeled measured",
+  "LIEGE": "steady visual means from separate views, source-missing values excluded; CE not uniquely registered",
+  "city": "selected fixed geographic state locations, native coarse area × endpoint-corrected time weights, background wet support; numerical dry velocity0 is a state convention not observed zero water velocity",
+  "prediction_timing": "truth-free after acquisition and before assimilation, conditional on available image quality; not prediction of unknown future image quality or field vehicle route safety"
+}

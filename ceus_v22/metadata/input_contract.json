@@ -1,0 +1,9 @@
+{
+  "prediction_reference_access": false,
+  "truth_allowed_only_in": [
+    "development calibration on named H04/CO",
+    "evaluation after predictions saved",
+    "explicit oracle identifiability controls"
+  ],
+  "historical_physical_limitations_preserved": true
+}
