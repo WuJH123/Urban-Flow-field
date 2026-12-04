@@ -1,0 +1,9 @@
+{
+  "n_material": 17841,
+  "n_operator": 17841,
+  "material_EPE": 0.5352905162095563,
+  "operator_EPE": 0.6011745891320334,
+  "mean_operator_minus_material": 0.19917849792740486,
+  "training_history": "H04",
+  "test_used": false
+}

@@ -66,3 +66,9 @@ pilot_v01/
 /ceus_final/engineering_implications/tables/street_segment_reconstruction_metrics.csv
 /ceus_final/engineering_implications/maps/*.gpkg
 /ceus_final/engineering_implications/maps/*_corridors_local.geojson
+/ceus_final/visual_bridge/experiments/
+/ceus_final/visual_bridge/release/
+/ceus_final/visual_bridge/figures/*.png
+/ceus_final/visual_bridge/validation/independent_readback.json
+/ceus_final/visual_bridge/validation/package_verification.json
+/ceus_final/visual_bridge/reports/git_sync.json

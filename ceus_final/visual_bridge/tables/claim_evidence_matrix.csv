@@ -1,0 +1,7 @@
+claim,status,evidence
+Empirical-error high gain is demonstrated visual engineering performance,UNSUPPORTED,"matched matrix, no-image controls and strategy rank reversals"
+Actual rendered-image measurements can improve numerical flow estimates,SUPPORTED_LIMITED,12/16 retrospective matched conditions improve over background; only two hydraulic histories
+Image-specific information adds value beyond bias-only correction,SUPPORTED_LIMITED,"mean positive for delay and roughness, negative for source and amplitude; table image_specific_summary"
+Empirical replay predicts best fixed/mobile allocation,NOT_ESTABLISHED,5/8 ranking mismatches in this accepted-vector budget and selected replay realization
+Bias calibration and observation covariance are field validated,UNSUPPORTED,"H04 rendered-image numerical development only, no new field validation"
+Source-grid representation error is negligible,CONTRADICTED,material vs H-consistent discrepancy 0.264-0.309 m/s in selected test supports; not localization error alone

@@ -1,0 +1,4 @@
+panel,source,filter
+a,tables/bridge_stage_comparison.csv,
+"b,c",tables/image_specific_increment.csv,"group=matched, support=full"
+d,tables/actual_image_strategy_comparison.csv,H06 roughness full

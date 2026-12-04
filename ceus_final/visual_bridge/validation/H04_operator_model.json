@@ -1,0 +1,57 @@
+{
+  "bias": [
+    -0.20006224237010994,
+    -0.028689435120112516
+  ],
+  "variance": [
+    0.9362698843968461,
+    0.20601984959523356
+  ],
+  "shared": [
+    0.0030821244559851666,
+    0.0032390478396463317
+  ],
+  "bias_uncertainty": [
+    0.07009858899988662,
+    0.05237991434431971
+  ],
+  "bins": [
+    {
+      "lo": 0,
+      "hi": 0.6,
+      "n": 462,
+      "variance": [
+        9.92098969440654,
+        0.8293373079610059
+      ]
+    },
+    {
+      "lo": 0.6,
+      "hi": 0.8,
+      "n": 2900,
+      "variance": [
+        0.6930237492414916,
+        0.28178984167522936
+      ]
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.01,
+      "n": 14479,
+      "variance": [
+        0.6983027070866764,
+        0.1709548835895036
+      ]
+    }
+  ],
+  "training": "H04 O5 operator-consistent residual only; retrospective additive diagnostic",
+  "spatial_length_m": 8.0,
+  "time_length_s": 10.0,
+  "ensemble_shrinkage": 0.25,
+  "correlation_sensitivity": [
+    -0.5,
+    0,
+    0.5
+  ],
+  "assumption": "independent zero-mean prior nominal; unknown background/observation correlation sensitivity; no certified probability"
+}

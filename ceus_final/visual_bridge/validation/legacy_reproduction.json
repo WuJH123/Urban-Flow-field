@@ -1,0 +1,38 @@
+[
+  {
+    "history": "H06",
+    "N": 60,
+    "max_abs_legacy_difference": 2.3434983953407595e-09,
+    "cg_info": [
+      0,
+      0
+    ]
+  },
+  {
+    "history": "H06",
+    "N": 120,
+    "max_abs_legacy_difference": 4.405251234949811e-09,
+    "cg_info": [
+      0,
+      0
+    ]
+  },
+  {
+    "history": "H07",
+    "N": 60,
+    "max_abs_legacy_difference": 1.1924684018005394e-09,
+    "cg_info": [
+      0,
+      0
+    ]
+  },
+  {
+    "history": "H07",
+    "N": 120,
+    "max_abs_legacy_difference": 2.6306391596317825e-09,
+    "cg_info": [
+      0,
+      0
+    ]
+  }
+]

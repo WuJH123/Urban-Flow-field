@@ -1,0 +1,15 @@
+{
+  "version": "visual-bridge-1.2-additive",
+  "status": "retrospective mechanism extension after inspecting bridge matrix, not blind strategy validation",
+  "question": "Does an allocation comparison survive when using actual rendered-image velocities instead of transplanted residuals?",
+  "histories": ["H06", "H07"],
+  "accepted_vector_budget": 60,
+  "mobile_fractions": [0, 0.5, 1],
+  "selection": "fixed seed 23051 nested order within existing fixed and moving clip pools, without reference access",
+  "observations": ["image_O5", "ideal_unbiased", "H04_operator_replay"],
+  "updater": "same interval H, support-integrated ensemble prior and H04 operator-consistent working error model for every strategy",
+  "oracle": "ideal_unbiased sets y=H reference and zero bias correction, while retaining working R. This is a noise-free intervention, not a theoretical ceiling",
+  "evaluation": "same full source reference-wet area weights, plus nodes never represented by any of the three compared H operators",
+  "limits": "Equal accepted vectors, not equal camera time, optical footprint, attempts, financial cost or independent measurements. Mobile pools combine historical forward, turn and revisit clips; no new route optimization",
+  "claim": "Compare rankings and negative results; do not select the best strategy using test reference for deployment"
+}

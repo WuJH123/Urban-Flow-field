@@ -1,0 +1,10 @@
+{
+  "version": "visual-bridge-1.1-additive",
+  "context": "Follow-up after initial matched matrix, explicitly retrospective; preserves v1.0 protocol and results",
+  "question": "Does calibrating H04 errors against the actual assimilation operator repair transfer?",
+  "training": "H04 O5 only, fixed existing four-neighbor interval H on the same 115-node grid",
+  "model": "same median bias, three correlation bins, variance of clip means, variance floors 1e-6; no H06/H07 fitting or hyperparameter search",
+  "test": "H06/H07 x N60/N120 x four fixed backgrounds, same H, weights and ensemble covariances as v1.0",
+  "observations": ["image_O5", "ideal_H_reference", "H04_operator_replay"],
+  "caution": "Operator-consistent error includes representation error; recalibration is not a guarantee of useful visual information or independent field validation"
+}

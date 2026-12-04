@@ -1,0 +1,21 @@
+{
+  "version": "visual-bridge-1.0",
+  "status": "retrospective matched diagnostic, not blind confirmation",
+  "histories": ["H06", "H07"],
+  "counts": [60, 120],
+  "selection_seed": 23051,
+  "reference": "exact existing 115-node, 91-time source-image numerical targets; verify native reference equality",
+  "evaluation": "fixed source reference-wet cell-area weights for all treatments; full 0-180 s plus observation-near time sensitivity; no claim of field truth",
+  "backgrounds": ["source", "amplitude", "delay", "roughness"],
+  "engines": ["source_sparse", "sparse_common_R", "ensemble_common_R"],
+  "observations": ["image_O5", "ideal_H_reference", "H04_material_replay", "actual_error_permuted_diagnostic"],
+  "controls": "O0 source material velocity at true image coordinates; ideal H-reference differs from O0 by representation/support error",
+  "noise": "historical source model for source_sparse; frozen H04 V2 model for common_R; never calibrate on H06/H07",
+  "ensemble": "existing three-member perturbations for each corresponding background. Source background uses centered nine-member union perturbations as explicit prior sensitivity only",
+  "operator": "same source four-neighbor obstacle-aware spatial and interval-linear temporal H for every matched treatment. Ensemble uses support-integrated separable covariance, not historical node-snapped H",
+  "replay": "fixed H04 clip-block material residual replay preserving within-block order, relocated to actual image supports; not actual image sensing at new locations",
+  "permuted_error": "test-reference-dependent diagnostic only; never a deployable correction or training input",
+  "mechanism": "weighted squared-error change equals twice error-update alignment minus update energy. EPE gain reported separately",
+  "claims": "No guaranteed positive gain; high empirical allocation gain remains conditional unless same-support actual images transfer. New results cannot establish real-world operational performance",
+  "preserve": "all original ceus_final/engineering_implications and upstream results immutable"
+}

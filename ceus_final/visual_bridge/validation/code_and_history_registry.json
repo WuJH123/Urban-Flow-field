@@ -1,0 +1,19 @@
+{
+  "baseline_commit": "75a48e8941821776317aefe910cea031aa2b368e",
+  "files": {
+    "negative_controls.py": "8f5ffe237b8127b4a1801986c03b853e0326111fa3784119ab42bd677e59f668",
+    "operator_extension.py": "df91503aec25e469df2dd8cde29275fa2aa2ea7cbed9280473462f0826cd571a",
+    "package.py": "c17508538a267517802feca171bef1d7b9c69b1c592ef6935ec8e0b4cb149c1f",
+    "plot.py": "612b3a10fa1c8607915be6b76c36ea7b20c41f27f941bdf952f0b878fd9cb361",
+    "report.py": "20c3642ae6592cb2fb66017b953cea52aa9db277426b8cc9e2dc04de7d834171",
+    "run.py": "fb9796d2bde806f02615b135b44831b75d70ff3e03f68cab92f298770f35a5a5",
+    "strategy_extension.py": "5ffb3934d11f023c95027e0207c63dfc27108b775eae0df9e0fcdcf229804bc6",
+    "test_bridge.py": "a3c098a3eab95ea8a989eb1666e940ccc084f53142c79f3cb3155dd81afab849",
+    "verify.py": "05e777450c8201a5d31fb4098cfd9ef488b0c9265e0af0f3e08d417a452f4eb5",
+    "protocol.json": "384847039ad03ff265cbafc7a0269104a5fd169658f6703ed8b7d9f7e088f9dd",
+    "protocol_negative_controls.json": "89f50fdb02bcb9098d45497f239706568ca080dc9dbb58720bce6f4d886378f5",
+    "protocol_strategy_extension.json": "271296166c06016fb885483b9c5625c29d7662feb897bbb652245fb7ae9055e8",
+    "protocol_support_extension.json": "3afd6197016d66a30fbae415f8dea99c14b53a1b796d906addde73afa47e3b6a"
+  },
+  "original_scientific_paths_unchanged": true
+}

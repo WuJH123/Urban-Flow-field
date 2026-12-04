@@ -48,3 +48,8 @@ ceus_final/engineering_implications/configs/frozen_BFH_model.json -text whitespa
 ceus_final/engineering_implications/figures/*.svg text eol=lf -whitespace
 ceus_final/engineering_implications/manuscript/*.bib text eol=lf
 ceus_final/engineering_implications/maps/*.geojson text eol=lf
+ceus_final/visual_bridge/**/*.py text eol=lf
+ceus_final/visual_bridge/**/*.json text eol=lf
+ceus_final/visual_bridge/**/*.csv text eol=lf
+ceus_final/visual_bridge/**/*.md text eol=lf
+ceus_final/visual_bridge/figures/*.svg text eol=lf -whitespace

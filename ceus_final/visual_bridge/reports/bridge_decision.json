@@ -1,0 +1,21 @@
+{
+  "decision": "CONDITIONAL_VISUAL_TRANSFER_ONLY",
+  "field_engineering_benefit_demonstrated": false,
+  "experiments": 408,
+  "metric_rows": 1104,
+  "histories": 2,
+  "independent_field_acquisitions_added": 0,
+  "posthoc_matched_diagnostic": true,
+  "calibration": "H04 only; no H06/H07 fitting; exposed test design",
+  "strategy_ranking_mismatches": 5,
+  "strategy_conditions": 8,
+  "image_increment_positive_MSE": 7,
+  "image_increment_conditions": 16,
+  "unresolved": [
+    "Two exposed hydraulic histories and one accepted-support selection/replay realization do not establish generalization",
+    "No field validation of H04 bias, covariance or resource-allocation ranking",
+    "Source background ensemble is a centered nine-member prior sensitivity, not its independently calibrated forecast ensemble",
+    "Four-node spatial operator representation error may alias local high gradients; need operator-compatible calibration",
+    "No reliable truth-free accept/reject decision for every case has been established"
+  ]
+}

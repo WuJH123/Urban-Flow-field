@@ -1,0 +1,12 @@
+{
+  "version": "visual-bridge-1.3-additive",
+  "context": "Retrospective negative controls following H04 recalibration. No additional fitting or selection",
+  "question": "Is recalibrated gain due to image-specific innovations, or a deterministic prior correction?",
+  "controls": {
+    "bias_only_no_image": "Supply y=H background, keep learned bias correction: update=-K bias. Uses actual support and correlation proxies, but no measured velocity values",
+    "image_value_permuted": "Permute the actual measured 2D velocity vectors with seed 23051 without reference access; same marginals, working quality and H",
+    "ideal_unbiased": "Supply y=H reference with zero bias correction and same working R; noise-free intervention, not a certified upper bound"
+  },
+  "scope": "All matched actual-image supports and all equal-N strategy supports; ideal_unbiased needed only for original matched supports because strategy stage already has it",
+  "interpretation": "A positive actual EPE gain alone does not prove image-specific benefit. Report excess loss reduction relative to bias-only control and shuffled-value control without choosing test-optimal model"
+}
