@@ -1,0 +1,4 @@
+contribution,status,claim,evidence,scope
+C1,SUPPORTED_LIMITED,"Measurement quality, representativeness, support transfer and update suppression limit usable visual information",mechanism_decomposition_all_cases.csv;visual_information_loss_summary.csv,real B visual experiments plus C controlled image chain
+C2,SUPPORTED_LIMITED,Same-source repetitions preserve common state/bias ambiguity; suitable independent constraints remove specific null modes but noise limits recovery,identifiability_anchor_experiments.csv,controlled additive velocity-bias capacity study
+C3,SUPPORTED_LIMITED,"Fixed/mobile and observation-age benefits depend on the process, background residual and available spatial support",observation_age_alignment.csv;mobile_static_tradeoffs_full.csv;independent_geospatial_validation.csv;grid_robustness_final.csv,exposed numerical urban model plus new controlled street geometry; no universal law

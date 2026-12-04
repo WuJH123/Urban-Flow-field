@@ -32,3 +32,7 @@ ceus_v22/**/*.txt text eol=lf
 ceus_v22/src/city_experiments.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 ceus_v22/src/city_models.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 ceus_v22/configs/protocol.yaml -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Preserve final signed producer and protocol bytes; invalidate caches by content, not line-ending conversion.
+ceus_final/src/*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+ceus_final/metadata/final_research_protocol.yaml -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+run_ceus_final.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

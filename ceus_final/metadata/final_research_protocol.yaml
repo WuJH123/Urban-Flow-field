@@ -1,0 +1,80 @@
+version: CEUS-v23-FINAL
+frozen_utc: '2026-12-04T07:58:02.139517+00:00'
+base_commit: 49056170d816d72b8ad86c8f976375e0c4b81cd0
+hypotheses:
+- Matched support age effects depend on historical versus current background residual
+  alignment
+- Matched acquisition budget does not establish universal mobile superiority
+- Same-source repetitions leave common state-bias null modes; independent constraints
+  must project onto these modes
+exposed: All H04-H11 and existing physical experiments
+independent:
+  geometry: Controlled independent street network, not second real city if public
+    geographic retrieval fails
+  holes:
+  - - - 20
+      - 12
+    - - 34
+      - 12
+    - - 34
+      - 25
+    - - 20
+      - 25
+  - - - 44
+      - 30
+    - - 58
+      - 30
+    - - 58
+      - 46
+    - - 44
+      - 46
+  - - - 16
+      - 39
+    - - 29
+      - 39
+    - - 29
+      - 50
+    - - 16
+      - 50
+  domain_m:
+  - 80
+  - 60
+  bed: 100 - .003*x + .0005*y
+  processes:
+  - 'J01 broad pulse: .03+.26 triangular(center65,width45)'
+  - 'J02 double pulse: .03+.18 triangular(45,25)+.28 triangular(125,30)'
+  backgrounds:
+  - amplitude .8
+  - roughness .05 versus reference .03
+  dx_m: 3
+  output_dt_s: 1
+  finaltime_s: 180
+  seed: 2304
+  strategies:
+  - fixed
+  - moving
+  quality:
+  - ideal
+  - H04 empirical block
+  budget: equal retained observations after geometry/background screening; up to60
+  evaluation: frozen coarse background-derived supports; area*time weighted; offline
+    reconstruction
+  image_chain: single preselected J01 t65, translating orthographic camera, NCC
+anchors:
+  seed: 2302
+  noise_s_m_s:
+  - 0.001
+  - 0.01
+  - 0.05
+  - 0.1
+  repetitions:
+  - 1
+  - 4
+  - 16
+  scalar_anchor: one component only
+  two_component: independent vector anchor
+  interpretation: controlled numerical capacity only; not real instrument
+statistics: paired effects within process; layouts/processes/geography are units,
+  no pixel p-values
+no_new_predictor: true
+no_new_human_annotation: true

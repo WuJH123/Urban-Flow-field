@@ -1,0 +1,12 @@
+[
+  {
+    "source": "liege",
+    "url": "https://zenodo.org/api/records/5254164",
+    "http_status": 200
+  },
+  {
+    "source": "bfh",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi:10.57745/BFHGO3",
+    "http_status": 200
+  }
+]

@@ -1,0 +1,3 @@
+method,n,EPE,array_file,scope
+uncompensated,157,0.43187667318896317,experiments\independent\image_chain.npz,actual NCC raster pipeline; translating orthographic known-camera control; not estimated PnP or field imagery
+known_camera_compensated,157,0.06090507912269217,experiments\independent\image_chain.npz,actual NCC raster pipeline; translating orthographic known-camera control; not estimated PnP or field imagery

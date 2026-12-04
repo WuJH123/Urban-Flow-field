@@ -1,0 +1,11 @@
+{
+  "original_result_verifier": "v2.2 standalone implementation, isolated output directory",
+  "result": {
+    "checks": 20486,
+    "failed": 0,
+    "primary_losses_recomputed": 2394,
+    "scope": "Stored predictions, realized losses, ranks, supports, source scalar sequences and frontend common masks; forecaster implementation covered by separate algebra/no-truth tests, not independently reimplemented here"
+  },
+  "historical_files": 3598,
+  "protocol_sha256": "09545609158a0143869976c2125e4e22aa5d35ff915f001e6eba8cc039a08a9d"
+}

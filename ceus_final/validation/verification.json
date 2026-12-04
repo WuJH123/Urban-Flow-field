@@ -1,0 +1,20 @@
+{
+  "numeric_readback": {
+    "checks": 42417,
+    "failed": 0,
+    "actual_losses": 8694,
+    "run_id": "92d86a1eacc54b478b9a13b767cef8b6",
+    "pid": 69684,
+    "time_unix_s": 1796372755.4678993,
+    "root": "E:\\城市流量场重建",
+    "scope": "independent loss/identity/rank/anchor/image readback; no claim of independent physical truth or predictor reimplementation"
+  },
+  "contract_tests": "6 passed",
+  "historical_files": 3598,
+  "changed_history": 0,
+  "native_models_audited": 18,
+  "grid_support_exact": true,
+  "image_known_pose_only": true,
+  "scientific_decision": "LIMITED_MECHANISM_MANUSCRIPT",
+  "note": "Engineering/numerical consistency does not certify physical accuracy"
+}

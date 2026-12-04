@@ -1,0 +1,25 @@
+{
+  "Liège": {
+    "source": "10.5281/zenodo.5254164",
+    "license": "CC-BY-4.0",
+    "verified": "official Zenodo API, HTTP200",
+    "changes": "support transformations and derived reconstruction arrays"
+  },
+  "BFHGO3": {
+    "source": "10.57745/BFHGO3",
+    "license": "Etalab-2.0",
+    "verified": "official Dataverse export, HTTP200",
+    "changes": "2s target thinning, conditional model and reconstruction derivatives"
+  },
+  "MARV2025": {
+    "license": "CC0-1.0",
+    "verified": "source XML useconst",
+    "bundle": "raw tables omitted; reference registry retained"
+  },
+  "image_kernel": {
+    "license": "MIT",
+    "notice": "LICENSE-image-kernels-origin.txt",
+    "source": "scripts/city_production_v11/image_math.py exact copy"
+  },
+  "research_candidate": "Local bundle only, formal deposit and final author/AI/data statements not completed"
+}

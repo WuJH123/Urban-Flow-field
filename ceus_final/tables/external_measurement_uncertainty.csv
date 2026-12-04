@@ -1,0 +1,2 @@
+source,status,surface_vs_depth,timing,uncertainty_m_s
+MARV2025,SOURCE_METADATA_ONLY,requires author/source conversion and distinct calibration/evaluation supports,"image and ADCP source times must be paired, not assumed simultaneous",

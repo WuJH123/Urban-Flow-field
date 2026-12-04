@@ -1,0 +1,14 @@
+task,status,scope
+P00,PASS,历史复算与冻结
+E1-1,PASS_LIMITED,全部合格数组含O0-O5与交互
+E1-2,PASS_LIMITED,方向及幅度联合解释，含反例
+E1-3,PASS_LIMITED,失败归因与共同更新器；不重写预测FAIL
+E2-1,PASS,实际设计矩阵与二维零空间
+E2-2,PASS_LIMITED,合成独立锚与32次有噪控制
+E3,BLOCKED,已取仪器/目录，未取合格影像对
+E4-1,PASS_LIMITED,全部预算/背景/过程配对
+E4-2,PASS_LIMITED,独立受控几何，真实地理获取406
+E4-3,PASS_LIMITED,真实原生细网格，幅度敏感
+P05,PASS_LIMITED,三项贡献与既有理论边界
+P06,PASS_LIMITED,完整论文和七图；作者责任/官方格式待确认
+P07,PASS_LIMITED,研究证据包与数值复算；非正式公共DOI发布

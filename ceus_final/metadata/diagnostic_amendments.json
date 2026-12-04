@@ -1,0 +1,15 @@
+{
+  "original_protocol_sha256": "09545609158a0143869976c2125e4e22aa5d35ff915f001e6eba8cc039a08a9d",
+  "extensions": [
+    "32 controlled noise draws per anchor setting at repetition4; original single-draw results retained in same arrays",
+    "Native amplitude grid sensitivity uses fixed coarse-source observations and coarse covariance; explicitly not an independent sensor record"
+  ],
+  "new_geography_access": {
+    "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A15%5D%3Bway%5B%22building%22%5D%2845.529%2C4.608%2C45.531%2C4.611%29%3Bout+geom%3B",
+    "status": 406,
+    "bytes": 156,
+    "body_prefix": "<html>\r\n<head><title>406 Not Acceptable</title></head>\r\n<body>\r\n<center><h1>406 Not Acceptable</h1><",
+    "fallback": "controlled geometry, no claimed new real-city generalization"
+  },
+  "interpretation": "diagnostic extensions, not unseen confirmatory hypotheses; no parameter tuning based on gain"
+}

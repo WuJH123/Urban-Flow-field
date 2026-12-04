@@ -1,0 +1,5 @@
+- Observation coverage alone does not establish flood reconstruction value.
+- Matched age controls reveal process-dependent temporal information transfer.
+- Independent constraints remove specific shared state–measurement ambiguities.
+- Mobile–static advantages reverse across controlled flood processes.
+- External mobile validation and real-domain value prediction remain limited.

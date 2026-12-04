@@ -1,0 +1,34 @@
+{
+  "decision": "LIMITED_MECHANISM_MANUSCRIPT",
+  "gates": [
+    {
+      "gate": "F1",
+      "status": "PASS_LIMITED",
+      "evidence": "tables/mechanism_decomposition_all_cases.csv;tables/observation_age_alignment.csv",
+      "limitation": "Reference-dependent decomposition is explanatory, not proof by identity; real B visual references; O0-O5 interactions not independent error contributions"
+    },
+    {
+      "gate": "F2",
+      "status": "PASS_LIMITED",
+      "evidence": "tables/identifiability_anchor_experiments.csv;tables/anchor_uncertainty_sensitivity.csv",
+      "limitation": "Controlled additive-velocity bias model and synthetic anchors; not independent camera-calibration or field-instrument certification"
+    },
+    {
+      "gate": "F3",
+      "status": "BLOCKED",
+      "evidence": "tables/external_access_requests.csv;tables/external_measurement_qualification.csv",
+      "limitation": "Actual ADCP and catalogue acquired; 2025 ZIP requests returned HTML; 2021 separate EarthExplorer imagery absent; dates and surface/depth mapping need source-supported pairing"
+    },
+    {
+      "gate": "F4",
+      "status": "PASS_LIMITED",
+      "evidence": "tables/mobile_static_tradeoffs_full.csv;tables/independent_geospatial_validation.csv;tables/grid_robustness_final.csv",
+      "limitation": "Second geometry controlled, not real city; observational schedules map-assisted; few histories, no universal connectivity superiority; independent geography request HTTP406"
+    }
+  ],
+  "scientific_status": "Conditional mechanism evidence, with explicit negative controls",
+  "submission_authorized": false,
+  "reason": "External mobile validation blocked and second geometry controlled; author judgement and final official-format/author/data-deposit review remain necessary",
+  "historical_V2_predictive_gate": "FAIL retained; no new predictor or thresholds",
+  "formal_publication": false
+}
