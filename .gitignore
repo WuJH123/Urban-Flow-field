@@ -53,3 +53,16 @@ pilot_v01/
 /ceus_final/validation/recomputed_losses.csv
 /ceus_final/src/__pycache__/
 /ceus_final/tests/__pycache__/
+/ceus_final/engineering_implications/experiments/
+/ceus_final/engineering_implications/figures/*.png
+/ceus_final/engineering_implications/logs/
+/ceus_final/engineering_implications/release/
+/ceus_final/engineering_implications/metadata/*_completed.json
+/ceus_final/engineering_implications/validation/independent_checks.csv
+/ceus_final/engineering_implications/validation/recomputed_configuration_losses.csv
+/ceus_final/engineering_implications/validation/independent_readback.json
+/ceus_final/engineering_implications/validation/package_verification.json
+/ceus_final/engineering_implications/reports/git_sync.json
+/ceus_final/engineering_implications/tables/street_segment_reconstruction_metrics.csv
+/ceus_final/engineering_implications/maps/*.gpkg
+/ceus_final/engineering_implications/maps/*_corridors_local.geojson

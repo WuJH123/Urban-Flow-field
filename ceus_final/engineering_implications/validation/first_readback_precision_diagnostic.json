@@ -1,0 +1,10 @@
+{
+  "checks": 134495,
+  "failed": 1,
+  "actual_config_losses": 2667,
+  "street_rows": 34920,
+  "matched_street_rows": 4960,
+  "run_id": "d42610b3e85344a9a11fad5838fcb8d2",
+  "completed_unix_s": 1796376814.3792222,
+  "scope": "independent actual-array losses, street supports, counts, regrets, grouped exclusion, discrete equivalent quantities and GIS; not new physical truth or covariance calibration"
+}

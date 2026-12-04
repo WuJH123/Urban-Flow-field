@@ -1,0 +1,146 @@
+frozen_utc: '2026-12-04T09:05:00.109345+00:00'
+base_commit: d93ea2c742af6becef410185ada7e8371bed6621
+scope: Retrospective engineering resource comparison; no new predictor, human annotation
+  or hydraulic simulation
+cases:
+- history: H06
+  kind: amplitude
+  id: H06_amplitude
+- history: H06
+  kind: delay
+  id: H06_delay
+- history: H06
+  kind: roughness
+  id: H06_roughness
+- history: H07
+  kind: amplitude
+  id: H07_amplitude
+- history: H07
+  kind: delay
+  id: H07_delay
+- history: H07
+  kind: roughness
+  id: H07_roughness
+- history: H08
+  kind: amplitude
+  id: H08_amplitude
+- history: H08
+  kind: delay
+  id: H08_delay
+- history: H08
+  kind: roughness
+  id: H08_roughness
+- history: H09
+  kind: amplitude
+  id: H09_amplitude
+- history: H09
+  kind: delay
+  id: H09_delay
+- history: H09
+  kind: roughness
+  id: H09_roughness
+- history: H10
+  kind: amplitude
+  id: H10_amplitude
+- history: H10
+  kind: delay
+  id: H10_delay
+- history: H10
+  kind: roughness
+  id: H10_roughness
+- history: H11
+  kind: amplitude
+  id: H11_amplitude
+- history: H11
+  kind: delay
+  id: H11_delay
+- history: H11
+  kind: roughness
+  id: H11_roughness
+- history: J01
+  kind: amplitude
+  id: J01_amplitude
+- history: J01
+  kind: roughness
+  id: J01_roughness
+- history: J02
+  kind: amplitude
+  id: J02_amplitude
+- history: J02
+  kind: roughness
+  id: J02_roughness
+allocation:
+  budgets:
+  - 30
+  - 60
+  - 120
+  mobile_fraction:
+  - 0
+  - 0.25
+  - 0.5
+  - 0.75
+  - 1
+  resource:
+  - effective
+  - attempts
+  quality:
+  - ideal
+  - empirical
+  methods:
+  - V1
+  - V2
+  revisit_s: 24
+  max_J_budget: 60
+  nesting: seed23051 permutation within each source pool, nested prefixes
+  fixed_layout: published frozen source fixed location, not claimed optimized
+  cost: vector budget is a proxy, not equal device/capital/travel cost
+quality:
+  observations:
+  - 15
+  - 30
+  - 60
+  - 120
+  image_cases:
+  - CEUS_H06
+  - CEUS_H07
+  tiers:
+  - O0
+  - O1
+  - O2
+  - O3
+  - O5
+  - X_idealmotion_estpose
+  - X_idealmotion_bg
+  - X_truepose_bg
+  comparison: same common query IDs, source operators and frozen updater; oracle improvements
+    are capacity bounds
+anchors:
+  histories:
+  - H08
+  - H09
+  - J01
+  - J02
+  kinds:
+  - amplitude
+  - roughness
+  base_N: 30
+  additional_N: 8
+  independent_sd_m_s:
+  - 0.001
+  - 0.01
+  - 0.05
+  visual_noise_sd_m_s: 0.01
+  common_bias: sqrt H04 shared variance, common controlled camera group
+  seed: 23053
+  same_source_repeat: exact repeated errors, correlated likelihood; no fake independent
+    noise
+  independence: ordinary fixed camera retains shared error; independent anchor has
+    separate error
+street:
+  source: actual IGN road centerlines clipped to model; controlled corridors for J
+    geometry
+  reference_error_groups: post-evaluation only, P75 high-error street group
+  direction_speed_floor_m_s: 0.001
+  selection: map/background only, no test reference selection
+statistics: hydraulic process/layout groups, not vector-level independent flood events
+no_new_field_certification: true

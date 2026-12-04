@@ -1,0 +1,7 @@
+{
+  "development_case": "Phi0_HLSS",
+  "temporal_length_s": 30.0,
+  "working_R_ratio": 0.1,
+  "causal_available_time": "t+2s conservatively covers unknown source time anchor",
+  "cross_location_covariance": "working hydraulic-corridor proxy .12; Euclidean baseline .4; not calibrated sensor covariance"
+}

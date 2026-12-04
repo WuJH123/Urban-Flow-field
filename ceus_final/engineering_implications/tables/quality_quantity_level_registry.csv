@@ -1,0 +1,6 @@
+quality,meaning
+Q0/O0,"source ideal material motion, oracle capacity"
+Q1/O5,actual rendered-image operational estimator
+Q2/X_idealmotion_bg,"ideal image displacement at estimated pose/background surface; compare O3, not automatically O5"
+Q3/O1,"true pose/reference surface, actual displacement; compare O2 for pose and O3/O2 for surface"
+Q4/independent_anchor,"separate controlled numerical field experiment, declared noise/covariance; not same curve or real instrument"

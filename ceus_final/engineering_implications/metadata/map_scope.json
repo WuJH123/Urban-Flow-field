@@ -1,0 +1,26 @@
+{
+  "case": "H08_roughness",
+  "method": "V2",
+  "quality": "empirical",
+  "budget": 60,
+  "resource": "effective",
+  "hybrid_mobile_fraction": 0.5,
+  "selection": "predeclared representative condition, not highest gain",
+  "CRS": "EPSG2154; GeoJSON exported EPSG4326",
+  "local_to_epsg2154_rotation": [
+    [
+      0.6531031446574638,
+      -0.7572689630762189
+    ],
+    [
+      0.7572689630762189,
+      0.6531031446574638
+    ]
+  ],
+  "origin": [
+    825819.5056226992,
+    6493193.099364723
+  ],
+  "geometry": "source-road visible corridors; polygonization1m; not surveyed street widths",
+  "quantities": "controlled flow reconstruction error, not real-event observed velocity or safety rating"
+}

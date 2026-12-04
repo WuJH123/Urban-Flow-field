@@ -1,0 +1,43 @@
+configuration_id: SHA-derived identifier including hydraulic case, budgets, source
+  quality and updater; no case collision
+gain: 1 - EPE/background_EPE on the identical target; dimensionless, keep absolute
+  EPE near zero background error
+mean_gain: background cases averaged within each hydraulic history, then histories
+  weighted equally
+regret: retrospective best tested mobile fraction in the same case minus realized
+  gain; not deployment oracle
+node_ever_observed_fraction: unique queried sampled target nodes / all sampled target
+  nodes; NOT whole wet-domain area
+target_area_ever_represented_fraction: sampled target support area associated with
+  ever-queried nodes / sampled target support area
+target_area_time_support_fraction: area weighted union of actual observation intervals,
+  not duplicated duration
+actual_optical_footprint_area_fraction: unknown; NaN, no inferred optical footprint
+unobserved_street_gain: pooled area-time absolute errors within unobserved streets;
+  never mean of small-denominator individual ratios
+common_unobserved_all_mixtures: same street mask unobserved by every mixture in the
+  matched group
+fixed_blind_streets: street mask unobserved by pure fixed; held fixed for all compared
+  mixtures
+area_m2: geometric visible corridor area, not optical measurement area or surveyed
+  width
+support_weight_sum: actual historical sampled node area*time evaluation weight; used
+  to pool losses
+street_error_p90: quantile across street unit EPEs; spatial heterogeneity, not a confidence
+  interval
+direction_error_deg: reference and prediction speed exceed0.001m/s for angle definition;
+  reporting floor not scientific gate
+quality: source-defined O0-O5/interactions or ideal/empirical; no forced monotone
+  ranking
+independent_velocity_anchor: controlled independent errors at fixed supports, not
+  new field instrumentation
+noise_id: same ID preserves exactly repeated random error; avoids artificial independent
+  information
+geometry: Rive products EPSG2154, GeoJSON WGS84; J controlled local metres
+reference_semantics: H/J and rendered imagery C numerical; Liège B steady visual means
+  logical0..1; BFH B source2s local visual velocities
+offline_age: age computed from available past supports; offline estimates can also
+  use future observations, not real-time performance
+evaluation_domain: frozen sampled background-wet supports; new flooding in background-dry or unrepresented streets remains unverified, not zero error
+graph_component_ids: component IDs from archived sampled hydraulic-node geodesic graph; UNKNOWN without target support; not a complete road or vehicle network
+junction_flag: source centerline endpoint-degree proxy within0.2m, not a complete surveyed intersection inventory

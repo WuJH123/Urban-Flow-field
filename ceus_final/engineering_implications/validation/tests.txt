@@ -1,0 +1,13 @@
+test_J_metadata_identity_recovered (test_engineering.EngineeringTests.test_J_metadata_identity_recovered) ... ok
+test_global_index_no_case_collision (test_engineering.EngineeringTests.test_global_index_no_case_collision) ... ok
+test_historical_J_full_pool_reproduction (test_engineering.EngineeringTests.test_historical_J_full_pool_reproduction) ... ok
+test_nested_prefixes (test_engineering.EngineeringTests.test_nested_prefixes) ... ok
+test_overlapping_intervals_not_double_counted (test_engineering.EngineeringTests.test_overlapping_intervals_not_double_counted) ... ok
+test_street_component_ids_portable_in_public_parquet (test_engineering.EngineeringTests.test_street_component_ids_portable_in_public_parquet) ... ok
+test_true_input_reference_not_in_updater_contract (test_engineering.EngineeringTests.test_true_input_reference_not_in_updater_contract) ... ok
+test_updater_frozen_V1_V2_exact (test_engineering.EngineeringTests.test_updater_frozen_V1_V2_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.224s
+
+OK

@@ -1,0 +1,48 @@
+{
+  "training_scenario": "C_H04",
+  "bias": [
+    -0.0587537478144986,
+    -0.012205377201564033
+  ],
+  "bins": [
+    {
+      "lo": 0,
+      "hi": 0.6,
+      "n": 483,
+      "variance": [
+        10.122863089994624,
+        0.8499837359691492
+      ]
+    },
+    {
+      "lo": 0.6,
+      "hi": 0.8,
+      "n": 3079,
+      "variance": [
+        0.8120084297499913,
+        0.2834665999982559
+      ]
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.01,
+      "n": 14789,
+      "variance": [
+        0.7418973737888817,
+        0.16966510949246802
+      ]
+    }
+  ],
+  "background_variance": 0.03745393827557564,
+  "shared_variance": [
+    0.09998821305607801,
+    0.02064994116509638
+  ],
+  "calibrated_probability": false,
+  "hyperparameters": {
+    "ls": 8,
+    "lt": 10,
+    "lambda_g": 0.1
+  },
+  "hyperparameter_status": "frozen protocol candidates, fixed central values; no test optimization"
+}

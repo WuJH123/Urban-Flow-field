@@ -1,0 +1,20 @@
+[
+  {
+    "source_file": "ceus_v22/configs/frozen_value_model.json",
+    "copied_config": "configs/frozen_H04_value_model.json",
+    "sha256": "498d4ac51ec95414e17d34d8b115f365b4a885145a15e4f432f7ae5cb4ddb000",
+    "status": "read-only inherited source, protected by upstream3598-file freeze"
+  },
+  {
+    "source_file": "ceus_v2/configs/frozen_fusion_model.json",
+    "copied_config": "configs/frozen_source_sparse_model.json",
+    "sha256": "e76d92605589e4e6c0f033966293b53e945b37b581c3a67f4138288b71d7c8a0",
+    "status": "read-only inherited source, protected by upstream3598-file freeze"
+  },
+  {
+    "source_file": "ceus_v21/configs/bfh_frozen_fusion.json",
+    "copied_config": "configs/frozen_BFH_model.json",
+    "sha256": "31425ffef907ff3807f54d261234d70e18e4f2a50ff0c4adf77f30bb46d4a4de",
+    "status": "read-only inherited source, protected by upstream3598-file freeze"
+  }
+]

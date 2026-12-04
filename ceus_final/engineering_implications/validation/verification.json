@@ -1,0 +1,19 @@
+{
+  "readback": {
+    "checks": 135345,
+    "failed": 0,
+    "actual_config_losses": 2667,
+    "street_rows": 34920,
+    "matched_street_rows": 4960,
+    "run_id": "6bcb11dacc2c43dbb93344ae05239d50",
+    "completed_unix_s": 1796378964.5506637,
+    "scope": "independent actual-array losses, street supports, counts, regrets, grouped exclusion, discrete equivalent quantities and GIS; not new physical truth or covariance calibration"
+  },
+  "tests": "8 passed",
+  "historical_files": 306,
+  "upstream_historical_files": 3598,
+  "historical_changes": 0,
+  "no_new_hydraulic_solver": true,
+  "no_field_accuracy_upgrade": true,
+  "unknown_optical_footprint_preserved": true
+}

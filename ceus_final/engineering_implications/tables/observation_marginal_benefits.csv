@@ -1,0 +1,97 @@
+history,intervention,quality,N_original,N_improved,gain_difference,gain_per_extra_vector,absolute_EPE_improvement,scope,improved_quality,factor
+CEUS_H06,quantity,O0,15,30,1.5226192212502987e-05,1.0150794808335324e-06,2.596543015348507e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O0,30,60,0.00017224124476289404,5.741374825429802e-06,2.937253088636238e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O0,60,120,0.0003452211394393556,5.753685657322594e-06,5.887102473492445e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O1,15,30,-6.442748830770562e-06,-4.2951658871803746e-07,-1.0986906143484187e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O1,30,60,1.3767498509120735e-05,4.5891661697069117e-07,2.3477900182589106e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O1,60,120,0.00013811598031188144,2.301933005198024e-06,2.355310369009378e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O2,15,30,1.3224827496216562e-05,8.816551664144375e-07,2.255247601307131e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O2,30,60,-4.070867693206637e-05,-1.3569558977355455e-06,-6.9421053718876635e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O2,60,120,-8.653487680021499e-05,-1.4422479466702498e-06,-1.4756908805785285e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O3,15,30,9.602998379820704e-06,6.401998919880469e-07,1.6376122159711404e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O3,30,60,-7.766721263546827e-05,-2.5889070878489425e-06,-1.3244694121533618e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O3,60,120,-7.249822683097484e-05,-1.2083037805162474e-06,-1.2363220027400423e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O5,15,30,-4.497477015141804e-05,-2.998318010094536e-06,-7.669607980348436e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O5,30,60,-0.00016804575057860482,-5.601525019286827e-06,-2.865706762622544e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,O5,60,120,0.00011161186180874694,1.860197696812449e-06,1.903332075181563e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_idealmotion_bg,15,30,3.357285994909365e-05,2.23819066327291e-06,5.725224914349125e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_idealmotion_bg,30,60,6.0755981577287343e-05,2.025199385909578e-06,1.0360799167857815e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_idealmotion_bg,60,120,0.0001257897260092955,2.096495433488258e-06,2.1451090982782528e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_idealmotion_estpose,15,30,3.712086911322743e-05,2.474724607548495e-06,6.3302716841184825e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_idealmotion_estpose,30,60,9.821905445550616e-05,3.2739684818502053e-06,1.6749427319773247e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_idealmotion_estpose,60,120,7.676937730005662e-05,1.2794896216676103e-06,1.3091585055469146e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_truepose_bg,15,30,2.5257399056899388e-05,1.6838266037932924e-06,4.307178196077954e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_truepose_bg,30,60,-7.237591244657615e-06,-2.4125304148858717e-07,-1.2342361591088924e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quantity,X_truepose_bg,60,120,0.0001321927046985527,2.2032117449758787e-06,2.2542999541463882e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O0,15,30,0.00019693418049782085,1.312894536652139e-05,2.584483778228508e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O0,30,60,0.00014083758071148367,4.694586023716122e-06,1.8482949064174692e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O0,60,120,0.00019113062523712365,3.1855104206187274e-06,2.508320288530097e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O1,15,30,0.0001521266681645539,1.0141777877636926e-05,1.9964482809081696e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O1,30,60,0.00014722011509882282,4.907337169960761e-06,1.9320566817804252e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O1,60,120,2.758553930470864e-05,4.5975898841181065e-07,3.6202135488272447e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O2,15,30,0.0001522682466785774,1.0151216445238494e-05,1.9983062995221346e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O2,30,60,0.0001562970833215438,5.209902777384793e-06,2.0511791066823992e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O2,60,120,-8.346172258644202e-05,-1.3910287097740337e-06,-1.0953175704819795e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O3,15,30,0.00015538997058328619,1.0359331372219078e-05,2.039274529472279e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O3,30,60,0.00016776393005868417,5.592131001956139e-06,2.2016653214412818e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O3,60,120,2.0114003055349272e-05,3.352333842558212e-07,2.639679637150838e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O5,15,30,0.00019558636775096616,1.3039091183397745e-05,2.5667956340402753e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O5,30,60,0.00025396101580865693,8.465367193621898e-06,3.3328806812532585e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,O5,60,120,2.4207316346225305e-05,4.034552724370884e-07,3.1768693607714393e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_idealmotion_bg,15,30,0.0001855003415913714,1.236668943942476e-05,2.4344307447632385e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_idealmotion_bg,30,60,-0.0006261074628846064,-2.0870248762820214e-05,-8.216778708308725e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_idealmotion_bg,60,120,0.0002563038753173874,4.27173125528979e-06,3.363627412875103e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_idealmotion_estpose,15,30,0.0001818397385415782,1.2122649236105213e-05,2.386390484931944e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_idealmotion_estpose,30,60,-0.0006435607096280105,-2.1452023654267016e-05,-8.445827992548116e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_idealmotion_estpose,60,120,0.0002025796399807156,3.3763273330119268e-06,2.658572483485444e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_truepose_bg,15,30,0.00017285776731146285,1.1523851154097524e-05,2.268514761774587e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_truepose_bg,30,60,0.00015142680213831028,5.04756007127701e-06,1.9872635249301718e-05,same nested common query IDs; same frozen source updater,,
+CEUS_H07,quantity,X_truepose_bg,60,120,2.2050478201807167e-05,3.6750797003011947e-07,2.893814728899269e-06,same nested common query IDs; same frozen source updater,,
+CEUS_H06,quality,O3,15,15,8.582436861059861e-05,,1.4635744889635038e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H06,quality,O2,15,15,7.349133147660503e-05,,1.253257549690967e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H06,quality,O2,15,15,9.194320200189843e-05,,1.567919776884752e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H06,quality,O3,15,15,1.3193746132289519e-05,,2.2499472545900456e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H06,quality,O3,15,15,0.0001038599769493942,,1.7711381411600335e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H06,quality,O5,15,15,6.555990116208221e-05,,1.1180018029022243e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H06,quality,O3,30,30,0.00010979423017987155,,1.8723357588013023e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H06,quality,O2,30,30,9.738737309361589e-05,,1.6607599579721022e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H06,quality,O2,30,30,7.22756256749113e-05,,1.232525955319197e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H06,quality,O3,30,30,1.6815575248685377e-05,,2.8675826399260362e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H06,quality,O3,30,30,0.00011951437762647288,,2.038094739170715e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H06,quality,O5,30,30,0.00010409192248272969,,1.775093539502226e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H06,quality,O3,60,60,0.00024821742439262717,,4.2328850877404456e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H06,quality,O2,60,60,0.00023631510448118842,,4.029913227138193e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H06,quality,O2,60,60,0.0001267518011160984,,2.1615154943338544e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H06,quality,O3,60,60,5.3774110952087284e-05,,9.17017138957199e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H06,quality,O3,60,60,0.00018994399901728354,,3.2391405354131875e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H06,quality,O5,60,60,0.00028590517157045525,,4.875579303950661e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H06,quality,O3,120,120,0.0004465053772328975,,7.614316188758741e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H06,quality,O2,120,120,0.00039961935858146,,6.814762613263636e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H06,quality,O2,120,120,0.00035140265822819483,,5.992516743921761e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H06,quality,O3,120,120,3.973746098284714e-05,,6.776482611187129e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H06,quality,O3,120,120,0.0003946349305468111,,6.729762492299618e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H06,quality,O5,120,120,0.00031240929007358975,,5.327557597778476e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H07,quality,O3,15,15,0.00012139435650415642,,1.593129970431373e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H07,quality,O2,15,15,0.0001243251808871193,,1.6315929130011897e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H07,quality,O2,15,15,0.0002013902134614387,,2.6429629354812745e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H07,quality,O3,15,15,-1.0982288141558882e-05,,-1.441270655905269e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H07,quality,O3,15,15,0.000196740138754814,,2.581937253617883e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H07,quality,O5,15,15,0.0002710590017580561,,3.5572676678863324e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H07,quality,O3,30,30,0.00015150472751224164,,1.9882861857223322e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H07,quality,O2,30,30,0.0001538966727501201,,2.019677098410999e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H07,quality,O2,30,30,0.00020124863494741518,,2.6411049168673095e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H07,quality,O3,30,30,-1.4104012046267655e-05,,-1.850952955406715e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H07,quality,O3,30,30,0.00021420793548299066,,2.811177485920191e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H07,quality,O5,30,30,0.00022759930217164381,,2.9869203147542267e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H07,quality,O3,60,60,-0.0006423666654310489,,-8.430157844027675e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H07,quality,O2,60,60,-0.0006459611201994342,,-8.477330000819516e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H07,quality,O2,60,60,0.0001921716667246942,,2.5219824919653355e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H07,quality,O3,60,60,-2.5570858783408035e-05,,-3.3558151029955408e-06,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H07,quality,O3,60,60,0.00019787080756261677,,2.596775689409081e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H07,quality,O5,60,60,0.0001208584014618097,,1.5860963152813934e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
+CEUS_H07,quality,O3,120,120,-0.0004061767931690108,,-5.3304983948676554e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_bg,image_motion_at_estimated_pose_and_background_surface
+CEUS_H07,quality,O2,120,120,-0.00035991975763227657,,-4.723439946852093e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_idealmotion_estpose,image_motion_at_estimated_pose_and_reference_surface
+CEUS_H07,quality,O2,120,120,0.0003032189286158449,,3.9793214173300395e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,camera_pose_at_reference_surface
+CEUS_H07,quality,O3,120,120,-0.00012914658442519933,,-1.6948670444966174e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O2,water_surface_at_estimated_pose
+CEUS_H07,quality,O3,120,120,0.00019980728270907466,,2.622189198583924e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",X_truepose_bg,camera_pose_at_background_surface
+CEUS_H07,quality,O5,120,120,0.00012423662442029304,,1.630430734086974e-05,"controlled replacement with source interaction; oracle is capacity bound, not achieved operational calibration",O1,joint_oracle_pose_surface_mapping_not_single_factor
